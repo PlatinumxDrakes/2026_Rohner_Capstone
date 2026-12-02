@@ -8315,6 +8315,66 @@
 		)
 		(uuid "1eeb9a9f-16a2-423f-8705-fa0b1c9a23f6")
 	)
+	(text_box "blinking or not blinking idk if we should have that. it helps for if display dies being able to fault codde blink but maybe we can use a different led for that. maybe solid led and derate it. "
+		(exclude_from_sim no)
+		(at 438.15 30.48 0)
+		(size 31.75 27.94)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "40eeafe9-ff93-47f2-9df3-9add41ca0474")
+	)
+	(text_box "make light lens, fire sys, and others maybe before fuse idkthey will need power symbols maybe swap possitions"
+		(exclude_from_sim no)
+		(at 436.88 129.54 0)
+		(size 31.75 27.94)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "8398e689-e3a7-433e-8b3b-1e1b1b5eaff3")
+	)
+	(text_box "make light lens, fire sys, and others maybe before fuse idk"
+		(exclude_from_sim no)
+		(at 436.88 88.9 0)
+		(size 31.75 27.94)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a51302d7-6a53-4908-8c21-e8ffc270208e")
+	)
 	(text_box "this used to be a +3.3VA I switched it to a +3.3V, may need seperate 3.3v power source to isolate ADC signals\n\n\"If you do plan to take precise analog measurements but still want to use your single 3.3V regulator to save board space, the standard practice is to bridge the two nets. You can connect the +3.3V supply to the VREF+ pin through a ferrite bead (or a \n10Ω to \n47Ω series resistor). This creates a simple LC or RC low-pass filter when combined with your existing 100nF decoupling capacitor (C30), which will adequately isolate the analog reference from the digital switching noise.\"\n"
 		(exclude_from_sim no)
 		(at 218.44 59.69 0)
