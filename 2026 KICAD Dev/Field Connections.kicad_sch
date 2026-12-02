@@ -9832,6 +9832,26 @@
 		)
 		(uuid "fcee0f1e-ae75-482e-b010-5c5078c0519d")
 	)
+	(text_box "add mcu status verifacation that solenoid toggled. trigger relay to cut all outputs power"
+		(exclude_from_sim no)
+		(at 441.96 20.32 0)
+		(size 31.75 8.89)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "07d50197-5430-47a1-9722-ef6a9d79e006")
+	)
 	(text_box "Configure the J4 jumper based on the device's position on the RS-485 bus:\n\n• Bus Ends (Terminated - 120 Ω): \nJumper Pins 2-3\n\n• Intermediate Nodes (Unterminated): \nJumper Pins 1-2"
 		(exclude_from_sim no)
 		(at 716.28 151.3608 0)
@@ -9872,6 +9892,26 @@
 		)
 		(uuid "773b0132-69c6-4087-88c5-5b3468c3f6e4")
 	)
+	(text_box "make spry air interlock part of saftey circuit that routs power"
+		(exclude_from_sim no)
+		(at 441.96 72.39 0)
+		(size 31.75 27.94)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "836d996c-f664-47d4-86b2-0ff2a69ce123")
+	)
 	(text_box "Configure the J1 jumper based on the device's position on the RS-485 bus:\n\n• Bus Ends (Terminated - 120 Ω): \nJumper Pins 2-3\n\n• Intermediate Nodes (Unterminated): \nJumper Pins 1-2"
 		(exclude_from_sim no)
 		(at 566.42 142.1915 0)
@@ -9911,6 +9951,26 @@
 			(justify left top)
 		)
 		(uuid "e13fad81-b5be-4269-adf1-f8abd1f62600")
+	)
+	(text_box "add mcu status verifacation that vfd toggled. trigger relay to cut all outputs power"
+		(exclude_from_sim no)
+		(at 443.23 115.57 0)
+		(size 31.75 8.89)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ee65e715-6e5f-4d0e-a431-0f12623104a5")
 	)
 	(junction
 		(at 360.68 73.66)
