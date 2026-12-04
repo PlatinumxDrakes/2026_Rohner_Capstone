@@ -14,145 +14,6 @@
 		(comment 4 "DUCUMENTATION ONE NOTE LINK:")
 	)
 	(lib_symbols
-		(symbol "+24V_1"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+24V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+24V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+24V_1_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+24V_1_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:Screw_Terminal_01x20"
 			(pin_names
 				(offset 1.016)
@@ -1603,6 +1464,148 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Custom Power symbols:+23.3VDC_FIRE_SYS_INT"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+23.3VDC_FIRE_SYS_INT"
+				(at 0 3.556 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+23.3VDC_FIRE_SYS_INT_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+23.3VDC_FIRE_SYS_INT_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Custom_Power_Symbol_Lib:+24VDC_FUSED"
 			(power global)
 			(pin_numbers
@@ -1721,145 +1724,6 @@
 				)
 			)
 			(symbol "+24VDC_FUSED_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Custom_Power_Symbol_Lib:+24VDC_SWITCHED"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+24VDC_SWITCHED"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+24VDC_SWITCHED\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+24VDC_SWITCHED_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+24VDC_SWITCHED_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -2953,121 +2817,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "GND_9"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_9_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GND_9_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4761,6 +4510,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+24V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+24V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+24V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+24V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+24V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:AC"
 			(power global)
 			(pin_numbers
@@ -5053,6 +4941,121 @@
 				)
 			)
 			(symbol "Earth_Clean_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
@@ -49926,28 +49929,26 @@
 		(fields_autoplaced yes)
 		(uuid "01b39e1c-29dc-4b25-9487-c0d87f737c1d")
 		(property "Reference" "SW11"
-			(at 125.7299 242.57 90)
+			(at 127 238.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "ESTOP"
-			(at 128.2699 242.57 90)
+		(property "Value" "SW_Push_Open"
+			(at 127 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_Hahn_HS-400xx_THT"
+		(property "Footprint" ""
 			(at 127 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -50018,7 +50019,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "120VAC TO 24VDC, 60WATT"
+		(property "Value" "HS-40024"
 			(at 48.26 214.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50096,7 +50097,7 @@
 		(fields_autoplaced yes)
 		(uuid "0dc0f9fd-4337-48e1-989c-a309b28fca6c")
 		(property "Reference" "F22"
-			(at 85.09 57.15 90)
+			(at 85.09 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50106,7 +50107,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 85.09 59.69 90)
+			(at 85.09 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50115,7 +50116,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Transistor_Power_Module:Littelfuse_Package_W_XN2MM"
+		(property "Footprint" ""
 			(at 85.09 64.008 90)
 			(hide yes)
 			(show_name no)
@@ -50176,7 +50177,7 @@
 		(fields_autoplaced yes)
 		(uuid "0deaafdf-5833-494f-9a53-0874d15a36aa")
 		(property "Reference" "F21"
-			(at 85.09 49.53 90)
+			(at 85.09 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50186,7 +50187,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 85.09 52.07 90)
+			(at 85.09 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50195,7 +50196,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Transistor_Power_Module:Littelfuse_Package_W_XN2MM"
+		(property "Footprint" ""
 			(at 85.09 56.388 90)
 			(hide yes)
 			(show_name no)
@@ -50335,7 +50336,7 @@
 		(fields_autoplaced yes)
 		(uuid "14ba94e2-dc65-4ece-9a1b-5a8dae765c89")
 		(property "Reference" "F24"
-			(at 90.17 129.54 90)
+			(at 90.17 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50345,7 +50346,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 90.17 132.08 90)
+			(at 90.17 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50354,7 +50355,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Transistor_Power_Module:Littelfuse_Package_W_XN2MM"
+		(property "Footprint" ""
 			(at 90.17 136.398 90)
 			(hide yes)
 			(show_name no)
@@ -50414,7 +50415,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18a5395e-c7e0-4c84-99b2-44e23155daed")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR1"
 			(at 33.02 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -50475,14 +50476,13 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR01")
+					(reference "#PWR1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "GND_9")
 		(lib_id "power:GND")
 		(at 68.58 29.21 180)
 		(unit 1)
@@ -50494,7 +50494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "214b9366-b735-4b4f-a733-81fd968e229a")
-		(property "Reference" "#PWR0155"
+		(property "Reference" "#PWR155"
 			(at 68.58 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -50506,7 +50506,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 68.58 25.4 0)
+			(at 68.58 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50554,7 +50554,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0155")
+					(reference "#PWR155")
 					(unit 1)
 				)
 			)
@@ -50572,7 +50572,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27521826-fb06-4fef-a3cc-b3c8118a2433")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR2"
 			(at 123.19 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -50633,14 +50633,14 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR02")
+					(reference "#PWR2")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Custom_Power_Symbol_Lib:+24VDC_SWITCHED")
+		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
 		(at 139.7 165.1 270)
 		(mirror x)
 		(unit 1)
@@ -50651,7 +50651,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "276eb26d-d9b1-4134-835e-0520f02f8711")
-		(property "Reference" "#PWR0167"
+		(property "Reference" "#PWR167"
 			(at 135.89 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -50662,8 +50662,8 @@
 				)
 			)
 		)
-		(property "Value" "+24VDC_SWITCHED"
-			(at 143.51 165.0999 90)
+		(property "Value" "+23.3VDC_FIRE_SYS_INT"
+			(at 143.256 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50692,10 +50692,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_SWITCHED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
 			(at 139.7 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -50712,14 +50714,13 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0167")
+					(reference "#PWR167")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "+24V_1")
 		(lib_id "power:+24V")
 		(at 175.26 245.11 270)
 		(unit 1)
@@ -50731,7 +50732,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c182ea0-4df1-4e43-b4ac-1f94ae1970cf")
-		(property "Reference" "#PWR0153"
+		(property "Reference" "#PWR153"
 			(at 171.45 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -50792,14 +50793,14 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0153")
+					(reference "#PWR153")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Custom_Power_Symbol_Lib:+24VDC_SWITCHED")
+		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
 		(at 382.27 97.79 270)
 		(mirror x)
 		(unit 1)
@@ -50810,7 +50811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2cbb29cc-66a4-4cd4-9799-f4d52a284cd9")
-		(property "Reference" "#PWR0160"
+		(property "Reference" "#PWR160"
 			(at 378.46 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -50821,8 +50822,8 @@
 				)
 			)
 		)
-		(property "Value" "+24VDC_SWITCHED"
-			(at 386.08 97.7899 90)
+		(property "Value" "+23.3VDC_FIRE_SYS_INT"
+			(at 385.826 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50851,10 +50852,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_SWITCHED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
 			(at 382.27 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -50871,7 +50874,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0160")
+					(reference "#PWR160")
 					(unit 1)
 				)
 			)
@@ -50911,7 +50914,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+		(property "Footprint" ""
 			(at 146.05 143.256 0)
 			(hide yes)
 			(show_name no)
@@ -50971,8 +50974,18 @@
 		(dnp no)
 		(uuid "3c5617ca-cd83-42b8-b703-8f6b1d6808c4")
 		(property "Reference" "SW13"
-			(at 358.14 153.67 0)
-			(hide yes)
+			(at 359.41 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 358.14 162.814 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50981,17 +50994,7 @@
 				)
 			)
 		)
-		(property "Value" "RESET CLOGGED FILTER ALARM BUTTON"
-			(at 358.14 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" ""
 			(at 358.14 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -51051,7 +51054,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "460673c8-f926-40d7-a3e5-3c7884b373d9")
-		(property "Reference" "#PWR0156"
+		(property "Reference" "#PWR156"
 			(at 68.58 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -51063,7 +51066,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 68.453 46.99 0)
+			(at 68.453 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51111,7 +51114,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0156")
+					(reference "#PWR156")
 					(unit 1)
 				)
 			)
@@ -51130,7 +51133,7 @@
 		(fields_autoplaced yes)
 		(uuid "4832e8df-3767-4978-821c-9f35b8b6f3d6")
 		(property "Reference" "F26"
-			(at 90.17 144.78 90)
+			(at 90.17 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51140,7 +51143,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 90.17 147.32 90)
+			(at 90.17 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51149,7 +51152,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Transistor_Power_Module:Littelfuse_Package_W_XN2MM"
+		(property "Footprint" ""
 			(at 90.17 151.638 90)
 			(hide yes)
 			(show_name no)
@@ -51220,7 +51223,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "460/230/208/600 TO 120VAC"
+		(property "Value" "Transformer_1P_1S"
 			(at 52.07 175.2472 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51320,7 +51323,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_NKK_NR01"
+		(property "Footprint" ""
 			(at 45.72 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -51381,7 +51384,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom_Power_Symbol_Lib:+24VDC_SWITCHED")
+		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
 		(at 372.11 142.24 270)
 		(mirror x)
 		(unit 1)
@@ -51392,7 +51395,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fa4b5ab-26a5-4669-a031-1ea9ad7bb5d7")
-		(property "Reference" "#PWR0163"
+		(property "Reference" "#PWR163"
 			(at 368.3 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -51403,8 +51406,8 @@
 				)
 			)
 		)
-		(property "Value" "+24VDC_SWITCHED"
-			(at 375.92 142.2399 90)
+		(property "Value" "+23.3VDC_FIRE_SYS_INT"
+			(at 375.666 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51433,10 +51436,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_SWITCHED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
 			(at 372.11 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -51453,7 +51458,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0163")
+					(reference "#PWR163")
 					(unit 1)
 				)
 			)
@@ -51493,7 +51498,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" ""
 			(at 50.8 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -51553,7 +51558,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6017d4a3-6ae4-490c-ad42-17433ec5a6c8")
-		(property "Reference" "#PWR0152"
+		(property "Reference" "#PWR152"
 			(at 43.18 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -51564,8 +51569,8 @@
 				)
 			)
 		)
-		(property "Value" "L2"
-			(at 43.18 22.86 0)
+		(property "Value" "AC"
+			(at 43.18 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51613,7 +51618,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0152")
+					(reference "#PWR152")
 					(unit 1)
 				)
 			)
@@ -51631,7 +51636,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ed92b60-f8f9-4ac0-a704-c64cfdf10438")
-		(property "Reference" "#PWR0180"
+		(property "Reference" "#PWR180"
 			(at 181.61 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -51643,15 +51648,13 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 184.15 251.4599 90)
-			(hide yes)
+			(at 181.61 251.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -51693,7 +51696,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0180")
+					(reference "#PWR180")
 					(unit 1)
 				)
 			)
@@ -51711,7 +51714,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "721ff590-e980-470e-97af-11868446efa0")
-		(property "Reference" "#PWR0154"
+		(property "Reference" "#PWR154"
 			(at 55.88 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -51722,8 +51725,8 @@
 				)
 			)
 		)
-		(property "Value" "L3"
-			(at 55.88 22.86 0)
+		(property "Value" "AC"
+			(at 55.88 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51771,7 +51774,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0154")
+					(reference "#PWR154")
 					(unit 1)
 				)
 			)
@@ -51790,7 +51793,7 @@
 		(fields_autoplaced yes)
 		(uuid "75557037-be97-449c-9ebe-c4b2dc771d77")
 		(property "Reference" "F23"
-			(at 85.09 64.77 90)
+			(at 85.09 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51800,7 +51803,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 85.09 67.31 90)
+			(at 85.09 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51809,7 +51812,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Transistor_Power_Module:Littelfuse_Package_W_XN2MM"
+		(property "Footprint" ""
 			(at 85.09 71.628 90)
 			(hide yes)
 			(show_name no)
@@ -51858,7 +51861,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom_Power_Symbol_Lib:+24VDC_SWITCHED")
+		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
 		(at 370.84 217.17 270)
 		(mirror x)
 		(unit 1)
@@ -51869,7 +51872,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75e6ba25-b939-41c5-b86d-224233eedd36")
-		(property "Reference" "#PWR0158"
+		(property "Reference" "#PWR158"
 			(at 367.03 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -51880,8 +51883,8 @@
 				)
 			)
 		)
-		(property "Value" "+24VDC_SWITCHED"
-			(at 374.65 217.1699 90)
+		(property "Value" "+23.3VDC_FIRE_SYS_INT"
+			(at 374.396 217.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51910,10 +51913,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_SWITCHED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
 			(at 370.84 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -51930,7 +51935,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0158")
+					(reference "#PWR158")
 					(unit 1)
 				)
 			)
@@ -51949,8 +51954,7 @@
 		(dnp no)
 		(uuid "7ce1b3f9-de83-4a03-9449-e52f4f8dbe04")
 		(property "Reference" "SW14"
-			(at 358.14 166.37 0)
-			(hide yes)
+			(at 358.14 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51959,8 +51963,8 @@
 				)
 			)
 		)
-		(property "Value" "BLOWER ENABLE SWITCH"
-			(at 358.14 182.118 0)
+		(property "Value" "SW_SPDT"
+			(at 358.14 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51969,7 +51973,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_NKK_GW12LJP"
+		(property "Footprint" ""
 			(at 358.14 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -52032,7 +52036,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9030b0bc-f45c-45c8-9fc1-b0fe1ef460bc")
-		(property "Reference" "#PWR0151"
+		(property "Reference" "#PWR151"
 			(at 181.61 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -52093,14 +52097,14 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0151")
+					(reference "#PWR151")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Custom_Power_Symbol_Lib:+24VDC_SWITCHED")
+		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
 		(at 372.11 175.26 270)
 		(mirror x)
 		(unit 1)
@@ -52111,7 +52115,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9209d8c4-4f79-49ed-8bb6-7d1e2000c7cc")
-		(property "Reference" "#PWR0165"
+		(property "Reference" "#PWR165"
 			(at 368.3 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -52122,8 +52126,8 @@
 				)
 			)
 		)
-		(property "Value" "+24VDC_SWITCHED"
-			(at 375.92 175.2599 90)
+		(property "Value" "+23.3VDC_FIRE_SYS_INT"
+			(at 375.666 175.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52152,10 +52156,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_SWITCHED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
 			(at 372.11 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -52172,7 +52178,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0165")
+					(reference "#PWR165")
 					(unit 1)
 				)
 			)
@@ -52191,7 +52197,7 @@
 		(fields_autoplaced yes)
 		(uuid "92349dc2-3d47-4307-bd53-4a679baf4aab")
 		(property "Reference" "F25"
-			(at 90.17 137.16 90)
+			(at 90.17 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52201,7 +52207,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 90.17 139.7 90)
+			(at 90.17 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52210,7 +52216,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Transistor_Power_Module:Littelfuse_Package_W_XN2MM"
+		(property "Footprint" ""
 			(at 90.17 144.018 90)
 			(hide yes)
 			(show_name no)
@@ -52292,7 +52298,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+		(property "Footprint" ""
 			(at 158.75 63.246 0)
 			(hide yes)
 			(show_name no)
@@ -52341,7 +52347,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom_Power_Symbol_Lib:+24VDC_SWITCHED")
+		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
 		(at 372.11 48.26 270)
 		(mirror x)
 		(unit 1)
@@ -52352,7 +52358,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9317d4cb-5a02-4973-b630-cb48c8ef8322")
-		(property "Reference" "#PWR0162"
+		(property "Reference" "#PWR162"
 			(at 368.3 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -52363,8 +52369,8 @@
 				)
 			)
 		)
-		(property "Value" "+24VDC_SWITCHED"
-			(at 375.92 48.2599 90)
+		(property "Value" "+23.3VDC_FIRE_SYS_INT"
+			(at 375.666 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52393,10 +52399,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_SWITCHED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
 			(at 372.11 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -52413,14 +52421,14 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0162")
+					(reference "#PWR162")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Custom_Power_Symbol_Lib:+24VDC_SWITCHED")
+		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
 		(at 372.11 161.29 270)
 		(mirror x)
 		(unit 1)
@@ -52431,7 +52439,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97a9d164-649d-4c16-80ff-8a9d34f4af00")
-		(property "Reference" "#PWR0164"
+		(property "Reference" "#PWR164"
 			(at 368.3 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -52442,8 +52450,8 @@
 				)
 			)
 		)
-		(property "Value" "+24VDC_SWITCHED"
-			(at 375.92 161.2899 90)
+		(property "Value" "+23.3VDC_FIRE_SYS_INT"
+			(at 375.666 161.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52472,10 +52480,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_SWITCHED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
 			(at 372.11 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -52492,7 +52502,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0164")
+					(reference "#PWR164")
 					(unit 1)
 				)
 			)
@@ -52510,8 +52520,7 @@
 		(dnp no)
 		(uuid "a13d943f-8c12-4483-91a6-db39d60bbcc5")
 		(property "Reference" "SW17"
-			(at 101.6 195.58 0)
-			(hide yes)
+			(at 101.6 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52520,7 +52529,7 @@
 				)
 			)
 		)
-		(property "Value" "LIGHT SWITCH"
+		(property "Value" "SW_SPDT"
 			(at 101.6 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52530,7 +52539,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_NKK_GW12LJP"
+		(property "Footprint" ""
 			(at 101.6 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -52582,7 +52591,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom_Power_Symbol_Lib:+24VDC_SWITCHED")
+		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
 		(at 372.11 29.21 270)
 		(mirror x)
 		(unit 1)
@@ -52593,7 +52602,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3c0def7-13ef-4c27-8106-b80c856d03c6")
-		(property "Reference" "#PWR0161"
+		(property "Reference" "#PWR161"
 			(at 368.3 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -52604,8 +52613,8 @@
 				)
 			)
 		)
-		(property "Value" "+24VDC_SWITCHED"
-			(at 375.92 29.2099 90)
+		(property "Value" "+23.3VDC_FIRE_SYS_INT"
+			(at 375.666 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52634,10 +52643,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_SWITCHED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
 			(at 372.11 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -52654,14 +52665,14 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0161")
+					(reference "#PWR161")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Custom_Power_Symbol_Lib:+24VDC_SWITCHED")
+		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
 		(at 369.57 78.74 270)
 		(mirror x)
 		(unit 1)
@@ -52672,7 +52683,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1222209-02d6-4ece-b758-3634ce8fb150")
-		(property "Reference" "#PWR0157"
+		(property "Reference" "#PWR157"
 			(at 365.76 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -52683,8 +52694,8 @@
 				)
 			)
 		)
-		(property "Value" "+24VDC_SWITCHED"
-			(at 373.38 78.7399 90)
+		(property "Value" "+23.3VDC_FIRE_SYS_INT"
+			(at 373.126 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52713,10 +52724,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_SWITCHED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
 			(at 369.57 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -52733,7 +52746,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0157")
+					(reference "#PWR157")
 					(unit 1)
 				)
 			)
@@ -52751,25 +52764,26 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc5d7ef0-b78d-41d7-9d38-f0259fd8e2b6")
-		(property "Reference" "LightingContactor"
-			(at 85.09 196.85 90)
+		(property "Reference" "K?"
+			(at 81.28 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "MiRelay_SIP-HV1Axx"
-			(at 85.09 196.85 90)
-			(hide yes)
+			(at 83.82 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Relay_THT:Relay_SPST_MiRelay_SIP-HV1Axx"
@@ -52821,14 +52835,13 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "LightingContactor")
+					(reference "K?")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "+24V_1")
 		(lib_id "power:+24V")
 		(at 187.96 245.11 90)
 		(mirror x)
@@ -52840,7 +52853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c422ba57-9f64-4938-8801-ac87eb873ce4")
-		(property "Reference" "#PWR0179"
+		(property "Reference" "#PWR179"
 			(at 191.77 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -52852,15 +52865,13 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 184.15 245.1099 90)
-			(hide yes)
+			(at 181.61 245.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -52902,7 +52913,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0179")
+					(reference "#PWR179")
 					(unit 1)
 				)
 			)
@@ -52921,8 +52932,7 @@
 		(dnp no)
 		(uuid "dc5d472b-53d8-452b-b684-6dea7f8472b2")
 		(property "Reference" "SW12"
-			(at 357.632 148.59 0)
-			(hide yes)
+			(at 358.14 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52931,8 +52941,8 @@
 				)
 			)
 		)
-		(property "Value" "MANUAL / OFF / AUTO"
-			(at 357.632 149.098 0)
+		(property "Value" "SW_DP3T"
+			(at 358.14 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52941,7 +52951,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_NKK_GW12LJP"
+		(property "Footprint" ""
 			(at 374.015 137.795 0)
 			(hide yes)
 			(show_name no)
@@ -53008,7 +53018,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom_Power_Symbol_Lib:+24VDC_SWITCHED")
+		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
 		(at 383.54 121.92 270)
 		(mirror x)
 		(unit 1)
@@ -53019,7 +53029,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dcc3343a-469c-4074-833d-a4ae8e5fa241")
-		(property "Reference" "#PWR0166"
+		(property "Reference" "#PWR166"
 			(at 379.73 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -53030,8 +53040,8 @@
 				)
 			)
 		)
-		(property "Value" "+24VDC_SWITCHED"
-			(at 387.35 121.9199 90)
+		(property "Value" "+23.3VDC_FIRE_SYS_INT"
+			(at 387.096 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53060,10 +53070,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_SWITCHED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
 			(at 383.54 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -53080,7 +53092,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0166")
+					(reference "#PWR166")
 					(unit 1)
 				)
 			)
@@ -53110,7 +53122,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "VFD SPEED"
+		(property "Value" "R_Potentiometer"
 			(at 161.29 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53121,7 +53133,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" ""
 			(at 158.75 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -53218,25 +53230,23 @@
 		(dnp no)
 		(uuid "e489c99a-71d9-4297-bab2-74846d9cbb3f")
 		(property "Reference" "D40"
-			(at 103.1876 217.17 90)
+			(at 100.33 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "LED"
-			(at 100.6476 217.17 90)
+			(at 100.33 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -53311,27 +53321,23 @@
 		(dnp no)
 		(uuid "e91736f2-13e2-4748-9aff-545353b0c7f8")
 		(property "Reference" "J33"
-			(at 263.398 155.448 0)
-			(hide yes)
+			(at 266.7 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "Screw_Terminal_01x20"
-			(at 263.398 157.988 0)
-			(hide yes)
+			(at 266.7 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -53448,7 +53454,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9de6a8d-829b-442f-9305-64d6483854dd")
-		(property "Reference" "#PWR0150"
+		(property "Reference" "#PWR150"
 			(at 30.48 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -53459,8 +53465,8 @@
 				)
 			)
 		)
-		(property "Value" "L1"
-			(at 30.48 22.86 0)
+		(property "Value" "AC"
+			(at 30.48 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53508,7 +53514,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR0150")
+					(reference "#PWR150")
 					(unit 1)
 				)
 			)
@@ -53527,28 +53533,26 @@
 		(fields_autoplaced yes)
 		(uuid "ef0a3183-f04d-4524-b386-d50ebada16b6")
 		(property "Reference" "CB3"
-			(at 83.8199 241.3 0)
+			(at 85.09 237.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "CircuitBreaker_1P_US"
-			(at 86.3599 241.3 0)
+			(at 85.09 240.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" ""
 			(at 85.09 245.11 0)
 			(hide yes)
 			(show_name no)

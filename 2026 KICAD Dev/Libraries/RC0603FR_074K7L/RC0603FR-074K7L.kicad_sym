@@ -12,7 +12,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "R"
-			(at 11.176 0 0)
+			(at 0 7.112 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23,7 +23,7 @@
 			)
 		)
 		(property "Value" "4.7 KΩ"
-			(at 14.224 0 0)
+			(at 0 4.826 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -94,7 +94,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-074K7L"
-			(at 22.606 0 0)
+			(at 0 2.794 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

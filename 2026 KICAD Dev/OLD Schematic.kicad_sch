@@ -3014,6 +3014,17 @@
 					)
 				)
 			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "LED diode"
 				(at 0 0 0)
 				(show_name no)
@@ -4353,7 +4364,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 1.905) (xy 2.54 -1.905) (xy 2.54 -1.905)
+						(xy 2.54 1.905) (xy 2.54 -1.905)
 					)
 					(stroke
 						(width 0.508)
@@ -4377,7 +4388,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -1.651) (xy 3.556 -1.143) (xy 4.064 -2.159) (xy 3.048 -1.651) (xy 3.048 -1.651)
+						(xy 3.048 -1.651) (xy 3.556 -1.143) (xy 4.064 -2.159) (xy 3.048 -1.651)
 					)
 					(stroke
 						(width 0)
@@ -4506,24 +4517,26 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U4"
-				(at 0 8.255 0)
+			(property "Reference" "U"
+				(at -5.08 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Value" "TLP291-4"
-				(at 0 5.715 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" "Package_SO:SOIC-16_4.55x10.3mm_P1.27mm"
@@ -4587,7 +4600,7 @@
 			(symbol "TLP291-4_0_1"
 				(rectangle
 					(start -5.08 3.81)
-					(end 7.62 -34.29)
+					(end 5.08 -3.81)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -4610,79 +4623,7 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 -7.62) (xy -2.54 -7.62) (xy -2.54 -9.525)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -17.78) (xy -2.54 -17.78) (xy -2.54 -19.685)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -27.94) (xy -2.54 -27.94) (xy -2.54 -29.845)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
 						(xy -3.175 -0.635) (xy -1.905 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.175 -10.795) (xy -1.905 -10.795)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.175 -20.955) (xy -1.905 -20.955)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.175 -31.115) (xy -1.905 -31.115)
 					)
 					(stroke
 						(width 0.254)
@@ -4718,89 +4659,6 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -9.525) (xy -2.54 -12.7) (xy -5.08 -12.7)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -10.795) (xy -3.175 -9.525) (xy -1.905 -9.525) (xy -2.54 -10.795)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -19.685) (xy -2.54 -22.86) (xy -5.08 -22.86)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -20.955) (xy -3.175 -19.685) (xy -1.905 -19.685) (xy -2.54 -20.955)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -29.845) (xy -2.54 -33.02) (xy -5.08 -33.02)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -31.115) (xy -3.175 -29.845) (xy -1.905 -29.845) (xy -2.54 -31.115)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -1.27 2.54)
-					(radius 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
 						(xy -0.508 0.508) (xy 0.762 0.508) (xy 0.381 0.381) (xy 0.381 0.635) (xy 0.762 0.508)
 					)
 					(stroke
@@ -4825,101 +4683,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.508 -9.652) (xy 0.762 -9.652) (xy 0.381 -9.779) (xy 0.381 -9.525) (xy 0.762 -9.652)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -10.668) (xy 0.762 -10.668) (xy 0.381 -10.795) (xy 0.381 -10.541) (xy 0.762 -10.668)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -19.812) (xy 0.762 -19.812) (xy 0.381 -19.939) (xy 0.381 -19.685) (xy 0.762 -19.812)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -20.828) (xy 0.762 -20.828) (xy 0.381 -20.955) (xy 0.381 -20.701) (xy 0.762 -20.828)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -29.972) (xy 0.762 -29.972) (xy 0.381 -30.099) (xy 0.381 -29.845) (xy 0.762 -29.972)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -30.988) (xy 0.762 -30.988) (xy 0.381 -31.115) (xy 0.381 -30.861) (xy 0.762 -30.988)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.81 -22.86)
-					(radius 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.81 -33.02)
-					(radius 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 1.905) (xy 5.08 -1.905) (xy 5.08 -1.905)
+						(xy 2.54 1.905) (xy 2.54 -1.905)
 					)
 					(stroke
 						(width 0.508)
@@ -4931,7 +4695,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 0.635) (xy 6.985 2.54)
+						(xy 2.54 0.635) (xy 4.445 2.54)
 					)
 					(stroke
 						(width 0)
@@ -4943,79 +4707,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 -8.255) (xy 5.08 -12.065) (xy 5.08 -12.065)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -9.525) (xy 6.985 -7.62)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -18.415) (xy 5.08 -22.225) (xy 5.08 -22.225)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -19.685) (xy 6.985 -17.78)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -28.575) (xy 5.08 -32.385) (xy 5.08 -32.385)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -29.845) (xy 6.985 -27.94)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.588 -1.651) (xy 6.096 -1.143) (xy 6.604 -2.159) (xy 5.588 -1.651) (xy 5.588 -1.651)
+						(xy 3.048 -1.651) (xy 3.556 -1.143) (xy 4.064 -2.159) (xy 3.048 -1.651)
 					)
 					(stroke
 						(width 0)
@@ -5027,43 +4719,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.588 -11.811) (xy 6.096 -11.303) (xy 6.604 -12.319) (xy 5.588 -11.811) (xy 5.588 -11.811)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.588 -21.971) (xy 6.096 -21.463) (xy 6.604 -22.479) (xy 5.588 -21.971) (xy 5.588 -21.971)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.588 -32.131) (xy 6.096 -31.623) (xy 6.604 -32.639) (xy 5.588 -32.131) (xy 5.588 -32.131)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.985 2.54) (xy 7.62 2.54)
+						(xy 4.445 2.54) (xy 5.08 2.54)
 					)
 					(stroke
 						(width 0)
@@ -5075,7 +4731,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.985 -2.54) (xy 5.08 -0.635)
+						(xy 4.445 -2.54) (xy 2.54 -0.635)
 					)
 					(stroke
 						(width 0)
@@ -5087,115 +4743,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.985 -2.54) (xy 7.62 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.985 -7.62) (xy 7.62 -7.62)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.985 -12.7) (xy 5.08 -10.795)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.985 -12.7) (xy 7.62 -12.7)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.985 -17.78) (xy 7.62 -17.78)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.985 -22.86) (xy 5.08 -20.955)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.985 -22.86) (xy 7.62 -22.86)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.985 -27.94) (xy 7.62 -27.94)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.985 -33.02) (xy 5.08 -31.115)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.985 -33.02) (xy 7.62 -33.02)
+						(xy 4.445 -2.54) (xy 5.08 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -5244,223 +4792,7 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 -7.62 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -12.7 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -17.78 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -22.86 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -27.94 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -33.02 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -33.02 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -27.94 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -22.86 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -17.78 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -12.7 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -7.62 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -2.54 180)
+					(at 7.62 -2.54 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -5478,7 +4810,7 @@
 					)
 				)
 				(pin passive line
-					(at 10.16 2.54 180)
+					(at 7.62 2.54 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -5534,7 +4866,7 @@
 					)
 				)
 				(pin passive line
-					(at 10.16 -2.54 180)
+					(at 7.62 -2.54 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -5552,7 +4884,7 @@
 					)
 				)
 				(pin passive line
-					(at 10.16 2.54 180)
+					(at 7.62 2.54 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -5608,7 +4940,7 @@
 					)
 				)
 				(pin passive line
-					(at 10.16 -2.54 180)
+					(at 7.62 -2.54 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -5626,7 +4958,7 @@
 					)
 				)
 				(pin passive line
-					(at 10.16 2.54 180)
+					(at 7.62 2.54 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -5682,7 +5014,7 @@
 					)
 				)
 				(pin passive line
-					(at 10.16 -2.54 180)
+					(at 7.62 -2.54 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -5700,7 +5032,7 @@
 					)
 				)
 				(pin passive line
-					(at 10.16 2.54 180)
+					(at 7.62 2.54 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -5726,24 +5058,26 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U1"
-				(at -16.51 40.005 0)
+			(property "Reference" "U"
+				(at -12.7 36.83 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left bottom)
 				)
 			)
 			(property "Value" "ATmega328P-P"
-				(at -16.51 37.465 0)
+				(at 2.54 -36.83 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
 			(property "Footprint" "Package_DIP:DIP-28_W7.62mm"
@@ -6195,8 +5529,9 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -38.1 90)
+					(at 0 -38.1 90)
 					(length 2.54)
+					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -6569,6 +5904,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "Relay:Relay_SPDT"
+			(pin_names
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -6608,7 +5946,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "~"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6619,7 +5957,7 @@
 					)
 				)
 			)
-			(property "Description" "Monostable Relay SPDT, EN50005"
+			(property "Description" "Relay SPDT, monostable, EN50005"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6630,7 +5968,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Single Pole Relay SPDT"
+			(property "ki_keywords" "1P2T 1-Form-C single pole throw"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6826,7 +6164,7 @@
 				(pin passive line
 					(at 5.08 -7.62 90)
 					(length 2.54)
-					(name ""
+					(name "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6844,7 +6182,7 @@
 				(pin passive line
 					(at 2.54 7.62 270)
 					(length 2.54)
-					(name ""
+					(name "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6862,7 +6200,7 @@
 				(pin passive line
 					(at 7.62 7.62 270)
 					(length 2.54)
-					(name ""
+					(name "14"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6880,7 +6218,7 @@
 				(pin passive line
 					(at -5.08 7.62 270)
 					(length 2.54)
-					(name ""
+					(name "A1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6898,7 +6236,7 @@
 				(pin passive line
 					(at -5.08 -7.62 90)
 					(length 2.54)
-					(name ""
+					(name "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6959,7 +6297,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_BJTs"
 				(at 63.5 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7354,7 +6692,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Q"
-				(at 6.35 1.905 0)
+				(at 5.08 1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -7365,7 +6703,7 @@
 				)
 			)
 			(property "Value" "IRF740"
-				(at 6.35 0 0)
+				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -7376,7 +6714,7 @@
 				)
 			)
 			(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-				(at 6.35 -1.905 0)
+				(at 5.08 -1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -7389,7 +6727,7 @@
 				)
 			)
 			(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-				(at 0 0 0)
+				(at 5.08 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -7660,8 +6998,12 @@
 		)
 		(symbol "power:+24V"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -7775,8 +7117,7 @@
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
-					(hide yes)
-					(name "+24V"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7796,8 +7137,12 @@
 		)
 		(symbol "power:+5V"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -7911,8 +7256,7 @@
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
-					(hide yes)
-					(name "+5V"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7932,8 +7276,12 @@
 		)
 		(symbol "power:GND"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -8023,8 +7371,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(hide yes)
-					(name "GND"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -22323,7 +21670,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "055a40a1-27bc-40b0-8ba4-31803a2bb5f4")
-		(property "Reference" "#PWR0171"
+		(property "Reference" "#PWR171"
 			(at 216.535 196.215 0)
 			(hide yes)
 			(show_name no)
@@ -22335,7 +21682,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 216.535 197.485 0)
+			(at 216.535 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22366,8 +21713,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 216.535 202.565 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22382,7 +21730,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0171")
+					(reference "#PWR171")
 					(unit 1)
 				)
 			)
@@ -22400,7 +21748,7 @@
 		(dnp no)
 		(uuid "09b3bb7b-4a1c-4c5a-a546-bb5e391c9c15")
 		(property "Reference" "R58"
-			(at 262.89 180.975 90)
+			(at 263.525 185.547 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22409,8 +21757,8 @@
 				)
 			)
 		)
-		(property "Value" "1k"
-			(at 262.89 183.515 90)
+		(property "Value" "R"
+			(at 263.525 183.515 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22419,7 +21767,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 263.525 181.737 90)
 			(hide yes)
 			(show_name no)
@@ -22441,8 +21789,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 263.525 183.515 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22478,7 +21827,7 @@
 		(dnp no)
 		(uuid "0a38db64-881f-4bbc-a047-a78d199bbdd6")
 		(property "Reference" "R60"
-			(at 277.495 196.215 90)
+			(at 277.495 195.707 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22487,8 +21836,8 @@
 				)
 			)
 		)
-		(property "Value" "1.5k"
-			(at 276.86 193.675 90)
+		(property "Value" "R"
+			(at 277.495 193.675 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22497,7 +21846,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 277.495 191.897 90)
 			(hide yes)
 			(show_name no)
@@ -22519,8 +21868,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 277.495 193.675 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22558,7 +21908,7 @@
 		(fields_autoplaced yes)
 		(uuid "0ac6bd00-96e4-4133-b759-ca0582336c2e")
 		(property "Reference" "Q19"
-			(at 29.21 156.21 0)
+			(at 29.21 156.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22569,7 +21919,7 @@
 			)
 		)
 		(property "Value" "IRF740"
-			(at 29.21 158.75 0)
+			(at 29.21 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22579,8 +21929,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 29.21 159.385 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 30.48 159.385 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22593,7 +21943,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-			(at 35.56 157.48 0)
+			(at 30.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22604,8 +21954,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10A Id, 400V Vds, N-Channel Power MOSFET, 500mOhm Rds, TO-220AB"
 			(at 35.56 157.48 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22645,28 +21996,26 @@
 		(fields_autoplaced yes)
 		(uuid "0afd94d8-febc-4c12-b34e-fc5e84003521")
 		(property "Reference" "U6"
-			(at 107.95 77.7591 0)
+			(at 107.95 69.1448 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "4028"
-			(at 105.41 77.7591 0)
+			(at 107.95 71.6848 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" ""
 			(at 90.805 75.565 0)
 			(hide yes)
 			(show_name no)
@@ -22688,8 +22037,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Decoder 4 to 10 lines"
 			(at 90.805 75.565 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22767,26 +22117,28 @@
 		(dnp no)
 		(uuid "10754ec2-f530-4c9c-aa63-873073e93ef1")
 		(property "Reference" "C5"
-			(at 248.285 206.375 90)
+			(at 245.745 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "22pF"
-			(at 248.285 203.835 90)
+		(property "Value" "C"
+			(at 250.825 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" ""
 			(at 252.095 209.2198 0)
 			(hide yes)
 			(show_name no)
@@ -22808,8 +22160,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 248.285 210.185 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22846,28 +22199,26 @@
 		(fields_autoplaced yes)
 		(uuid "14f06b8c-9de1-48c5-8fcb-72390574d8a6")
 		(property "Reference" "SW2"
-			(at 263.525 174.625 90)
+			(at 264.795 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 266.065 174.625 90)
+			(at 264.795 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H4.3mm"
+		(property "Footprint" ""
 			(at 264.795 180.975 0)
 			(hide yes)
 			(show_name no)
@@ -22889,8 +22240,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Push button switch, generic, two pins"
 			(at 264.795 175.895 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22926,7 +22278,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "156e15e9-b52c-443a-9506-c038dda499b5")
-		(property "Reference" "#PWR0189"
+		(property "Reference" "#PWR189"
 			(at 317.5 48.895 0)
 			(hide yes)
 			(show_name no)
@@ -22938,7 +22290,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 325.12 48.895 90)
+			(at 325.12 48.8949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22970,8 +22322,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
 			(at 321.31 48.895 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22986,7 +22339,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0189")
+					(reference "#PWR189")
 					(unit 1)
 				)
 			)
@@ -23006,7 +22359,7 @@
 		(fields_autoplaced yes)
 		(uuid "17a1198f-49e9-4718-bdb8-3cc1d933e22c")
 		(property "Reference" "Q17"
-			(at 29.21 129.54 0)
+			(at 29.21 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23017,7 +22370,7 @@
 			)
 		)
 		(property "Value" "IRF740"
-			(at 29.21 132.08 0)
+			(at 29.21 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23027,8 +22380,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 29.21 132.715 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 30.48 132.715 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23041,7 +22394,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-			(at 35.56 130.81 0)
+			(at 30.48 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23052,8 +22405,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10A Id, 400V Vds, N-Channel Power MOSFET, 500mOhm Rds, TO-220AB"
 			(at 35.56 130.81 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23093,28 +22447,28 @@
 		(fields_autoplaced yes)
 		(uuid "19eafdbc-24a7-41af-9b22-5d4143e67a11")
 		(property "Reference" "R51"
-			(at 190.5 173.355 0)
+			(at 194.31 170.8149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10k"
-			(at 190.5 170.8151 0)
+		(property "Value" "R"
+			(at 194.31 173.3549 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 194.183 172.085 90)
 			(hide yes)
 			(show_name no)
@@ -23136,8 +22490,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 192.405 172.085 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23175,7 +22530,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c3a5249-2dfd-4402-8b64-7223e8373767")
 		(property "Reference" "Q21"
-			(at 29.21 182.88 0)
+			(at 29.21 182.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23186,7 +22541,7 @@
 			)
 		)
 		(property "Value" "IRF740"
-			(at 29.21 185.42 0)
+			(at 29.21 185.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23196,8 +22551,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 29.21 186.055 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 30.48 186.055 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23210,7 +22565,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-			(at 35.56 184.15 0)
+			(at 30.48 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23221,8 +22576,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10A Id, 400V Vds, N-Channel Power MOSFET, 500mOhm Rds, TO-220AB"
 			(at 35.56 184.15 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23263,7 +22619,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d360549-9763-4443-9b41-67b5d99b31f4")
 		(property "Reference" "Q23"
-			(at 29.21 209.55 0)
+			(at 29.21 209.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23274,7 +22630,7 @@
 			)
 		)
 		(property "Value" "IRF740"
-			(at 29.21 212.09 0)
+			(at 29.21 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23284,8 +22640,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 29.21 212.725 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 30.48 212.725 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23298,7 +22654,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-			(at 35.56 210.82 0)
+			(at 30.48 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23309,8 +22665,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10A Id, 400V Vds, N-Channel Power MOSFET, 500mOhm Rds, TO-220AB"
 			(at 35.56 210.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23350,26 +22707,28 @@
 		(dnp no)
 		(uuid "21576f58-bc6f-424a-980c-9556753646cc")
 		(property "Reference" "K6"
-			(at 88.265 201.295 90)
+			(at 84.455 197.485 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "Spray Air Solenoid (5V Relay)"
-			(at 88.265 198.755 90)
+		(property "Value" "Relay_SPDT"
+			(at 86.995 197.485 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_Finder_36.11"
+		(property "Footprint" ""
 			(at 89.535 197.485 0)
 			(hide yes)
 			(show_name no)
@@ -23381,7 +22740,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 88.265 186.055 0)
 			(hide yes)
 			(show_name no)
@@ -23392,8 +22751,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Relay SPDT, monostable, EN50005"
 			(at 88.265 186.055 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23438,7 +22798,7 @@
 		(dnp no)
 		(uuid "2248d121-876c-410e-ae0e-c633fb307482")
 		(property "Reference" "J16"
-			(at 314.325 131.445 0)
+			(at 314.325 120.015 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23448,7 +22808,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 305.435 128.905 0)
+			(at 314.325 127.635 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23457,7 +22817,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal"
+		(property "Footprint" ""
 			(at 314.325 122.555 0)
 			(hide yes)
 			(show_name no)
@@ -23479,8 +22839,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 314.325 122.555 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23516,7 +22877,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "228d9da1-c675-466a-9691-f02d090bd95f")
-		(property "Reference" "#PWR0186"
+		(property "Reference" "#PWR186"
 			(at 309.245 81.915 0)
 			(hide yes)
 			(show_name no)
@@ -23528,7 +22889,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 309.245 83.185 0)
+			(at 309.245 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23559,8 +22920,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 309.245 88.265 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23575,7 +22937,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0186")
+					(reference "#PWR186")
 					(unit 1)
 				)
 			)
@@ -23593,7 +22955,7 @@
 		(dnp no)
 		(uuid "229180fe-0dd7-4210-922d-9946c6c6c0e1")
 		(property "Reference" "J8"
-			(at 41.275 85.725 0)
+			(at 45.085 53.975 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23603,7 +22965,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x10"
-			(at 41.275 83.185 0)
+			(at 45.085 81.915 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23612,7 +22974,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-10-2.54_1x10_P2.54mm_Horizontal"
+		(property "Footprint" ""
 			(at 45.085 66.675 0)
 			(hide yes)
 			(show_name no)
@@ -23634,8 +22996,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic screw terminal, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 45.085 66.675 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23696,7 +23059,7 @@
 		(fields_autoplaced yes)
 		(uuid "246f626d-6cdb-4b86-88d6-3f4385dd72c7")
 		(property "Reference" "U16"
-			(at 172.085 132.715 0)
+			(at 172.085 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23706,7 +23069,7 @@
 			)
 		)
 		(property "Value" "TLP291-4"
-			(at 172.085 130.175 0)
+			(at 172.085 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23740,8 +23103,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 172.085 124.46 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23793,42 +23157,6 @@
 			(uuid "302e0fa1-4bd1-4a73-836f-d06017c24f5c")
 		)
 		(pin "8"
-			(uuid "87298db3-9a6e-4806-bdef-0feb58315ff5")
-		)
-		(pin "9"
-			(uuid "edce492f-53a4-41d4-8ed7-24200281f889")
-		)
-		(pin "13"
-			(uuid "5d87b4d2-2b0c-445b-adf0-c595b34f28d7")
-		)
-		(pin "14"
-			(uuid "a24e2d73-f6a5-4da3-9e90-f5f462e6e6fb")
-		)
-		(pin "3"
-			(uuid "fb62094d-7fb1-45ca-9c2c-4e293f99a910")
-		)
-		(pin "4"
-			(uuid "801869b6-be40-4797-92f5-75b36cd80f29")
-		)
-		(pin "11"
-			(uuid "b311e877-668b-4292-b0c6-f4f52ced92a8")
-		)
-		(pin "12"
-			(uuid "8ff05379-22e2-40ff-965f-0d2847d8b227")
-		)
-		(pin "5"
-			(uuid "163064ca-16ea-47fb-951d-a62907148329")
-		)
-		(pin "6"
-			(uuid "5509a603-ed01-414f-853a-3cade2faf83d")
-		)
-		(pin "10"
-			(uuid "3b54a2f9-0f7f-456f-9a72-493bc6cf1df1")
-		)
-		(pin "7"
-			(uuid "f996e16f-b61b-4bcd-bac9-12eb2be6d2a5")
-		)
-		(pin "8"
 			(uuid "78d10a50-376b-4c1d-89a0-f601486d12de")
 		)
 		(pin "9"
@@ -23857,7 +23185,7 @@
 		(fields_autoplaced yes)
 		(uuid "27616b60-f078-468f-a497-d5bb5b0e5cfc")
 		(property "Reference" "Q20"
-			(at 29.21 169.545 0)
+			(at 29.21 169.5449 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23868,7 +23196,7 @@
 			)
 		)
 		(property "Value" "IRF740"
-			(at 29.21 172.085 0)
+			(at 29.21 172.0849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23878,8 +23206,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 29.21 172.72 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 30.48 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23892,7 +23220,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-			(at 35.56 170.815 0)
+			(at 30.48 174.625 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23903,8 +23231,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10A Id, 400V Vds, N-Channel Power MOSFET, 500mOhm Rds, TO-220AB"
 			(at 35.56 170.815 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23943,7 +23272,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "28b0254e-008a-45ba-9700-5efb96374817")
-		(property "Reference" "#PWR0132"
+		(property "Reference" "#PWR132"
 			(at 47.625 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -23955,13 +23284,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.355 135.89 0)
+			(at 44.45 135.8899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -23986,8 +23316,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 41.275 135.89 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24002,7 +23333,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0132")
+					(reference "#PWR132")
 					(unit 1)
 				)
 			)
@@ -24020,7 +23351,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29623990-a233-4eee-85c1-4da119e57e93")
-		(property "Reference" "#PWR0143"
+		(property "Reference" "#PWR143"
 			(at 73.025 155.575 0)
 			(hide yes)
 			(show_name no)
@@ -24032,7 +23363,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 155.575 90)
+			(at 76.2 155.5749 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24064,8 +23395,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 79.375 155.575 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24080,7 +23412,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0143")
+					(reference "#PWR143")
 					(unit 1)
 				)
 			)
@@ -24098,7 +23430,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2aa4e2e0-6b61-4bb1-a97b-eba966f904cd")
-		(property "Reference" "#PWR0172"
+		(property "Reference" "#PWR172"
 			(at 220.345 103.505 0)
 			(hide yes)
 			(show_name no)
@@ -24110,7 +23442,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 222.885 103.505 90)
+			(at 223.52 103.5049 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24142,8 +23474,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 226.695 103.505 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24158,7 +23491,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0172")
+					(reference "#PWR172")
 					(unit 1)
 				)
 			)
@@ -24176,7 +23509,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2b436269-3c5c-47ee-b2ae-b23973221b4f")
-		(property "Reference" "#PWR0139"
+		(property "Reference" "#PWR139"
 			(at 47.625 229.235 0)
 			(hide yes)
 			(show_name no)
@@ -24188,13 +23521,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.355 229.235 0)
+			(at 44.45 229.2349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -24219,8 +23553,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 41.275 229.235 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24235,7 +23570,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0139")
+					(reference "#PWR139")
 					(unit 1)
 				)
 			)
@@ -24253,28 +23588,26 @@
 		(dnp no)
 		(uuid "2e563469-c46e-4670-8d0c-c6fb27db92b0")
 		(property "Reference" "R56"
-			(at 211.455 164.465 0)
+			(at 210.693 163.195 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 211.455 161.925 0)
+		(property "Value" "R"
+			(at 212.725 163.195 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 214.503 163.195 90)
 			(hide yes)
 			(show_name no)
@@ -24296,8 +23629,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 212.725 163.195 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24333,7 +23667,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30f1d8b1-8d13-4367-a842-5cefd7d63570")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR130"
 			(at 47.625 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -24345,13 +23679,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.355 109.22 0)
+			(at 44.45 109.2199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -24376,8 +23711,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 41.275 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24392,7 +23728,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0130")
+					(reference "#PWR130")
 					(unit 1)
 				)
 			)
@@ -24410,7 +23746,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3107aa9d-0918-468c-883a-8778e96d70d6")
-		(property "Reference" "#PWR0182"
+		(property "Reference" "#PWR182"
 			(at 295.275 20.955 0)
 			(hide yes)
 			(show_name no)
@@ -24422,7 +23758,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 295.275 22.225 0)
+			(at 295.275 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24453,8 +23789,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 295.275 27.305 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24469,7 +23806,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0182")
+					(reference "#PWR182")
 					(unit 1)
 				)
 			)
@@ -24487,7 +23824,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35499d7c-ce71-4f4d-bf01-f375d863327e")
-		(property "Reference" "#PWR0147"
+		(property "Reference" "#PWR147"
 			(at 149.225 183.515 0)
 			(hide yes)
 			(show_name no)
@@ -24499,7 +23836,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.685 183.515 90)
+			(at 146.05 183.5149 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24531,8 +23868,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 142.875 183.515 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24547,7 +23885,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0147")
+					(reference "#PWR147")
 					(unit 1)
 				)
 			)
@@ -24565,7 +23903,7 @@
 		(dnp no)
 		(uuid "3568885b-93a9-4fff-b385-489bb095ac4e")
 		(property "Reference" "R47"
-			(at 92.075 151.765 90)
+			(at 92.075 145.923 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24574,17 +23912,17 @@
 				)
 			)
 		)
-		(property "Value" "1k"
-			(at 92.075 150.495 90)
+		(property "Value" "R"
+			(at 92.075 147.955 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 92.075 149.733 90)
 			(hide yes)
 			(show_name no)
@@ -24606,8 +23944,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 92.075 147.955 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24643,7 +23982,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "359da3d4-dbbd-4c09-b376-34daa90f3fdc")
-		(property "Reference" "#PWR0133"
+		(property "Reference" "#PWR133"
 			(at 47.625 149.225 0)
 			(hide yes)
 			(show_name no)
@@ -24655,13 +23994,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.355 149.225 0)
+			(at 44.45 149.2249 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -24686,8 +24026,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 41.275 149.225 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24702,7 +24043,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0133")
+					(reference "#PWR133")
 					(unit 1)
 				)
 			)
@@ -24722,7 +24063,7 @@
 		(fields_autoplaced yes)
 		(uuid "3c790636-d9ce-412c-8256-1cd9be4fec66")
 		(property "Reference" "Q16"
-			(at 29.21 116.205 0)
+			(at 29.21 116.2049 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24733,7 +24074,7 @@
 			)
 		)
 		(property "Value" "IRF740"
-			(at 29.21 118.745 0)
+			(at 29.21 118.7449 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24743,8 +24084,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 29.21 119.38 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 30.48 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24757,7 +24098,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-			(at 35.56 117.475 0)
+			(at 30.48 121.285 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24768,8 +24109,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10A Id, 400V Vds, N-Channel Power MOSFET, 500mOhm Rds, TO-220AB"
 			(at 35.56 117.475 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24808,7 +24150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e284595-f975-4e9c-88a8-546077269c59")
-		(property "Reference" "#PWR0170"
+		(property "Reference" "#PWR170"
 			(at 184.15 67.945 0)
 			(hide yes)
 			(show_name no)
@@ -24851,8 +24193,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 184.15 74.295 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24867,7 +24210,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0170")
+					(reference "#PWR170")
 					(unit 1)
 				)
 			)
@@ -24885,7 +24228,7 @@
 		(dnp no)
 		(uuid "415940f2-c3a6-464e-837b-5eeb64a46252")
 		(property "Reference" "Q26"
-			(at 84.455 161.925 90)
+			(at 92.075 150.495 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24895,7 +24238,7 @@
 			)
 		)
 		(property "Value" "NPN"
-			(at 84.455 159.385 90)
+			(at 89.535 150.495 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24904,7 +24247,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92L"
+		(property "Footprint" ""
 			(at 84.455 216.535 0)
 			(hide yes)
 			(show_name no)
@@ -24915,7 +24258,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_BJTs"
 			(at 84.455 216.535 0)
 			(hide yes)
 			(show_name no)
@@ -24926,8 +24269,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bipolar transistor symbol for simulation only, substrate tied to the emitter"
 			(at 84.455 153.035 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24999,7 +24343,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "418c8774-0b2e-484d-9d03-d9ad11800dc4")
-		(property "Reference" "#PWR0188"
+		(property "Reference" "#PWR188"
 			(at 302.895 125.095 0)
 			(hide yes)
 			(show_name no)
@@ -25011,7 +24355,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 305.435 125.095 90)
+			(at 306.07 125.0949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25043,8 +24387,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 309.245 125.095 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25059,7 +24404,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0188")
+					(reference "#PWR188")
 					(unit 1)
 				)
 			)
@@ -25078,28 +24423,28 @@
 		(fields_autoplaced yes)
 		(uuid "46029037-a354-479b-babf-1eea0139be4f")
 		(property "Reference" "R53"
-			(at 196.85 173.355 0)
+			(at 200.66 170.8149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10k"
-			(at 196.85 170.8151 0)
+		(property "Value" "R"
+			(at 200.66 173.3549 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 200.533 172.085 90)
 			(hide yes)
 			(show_name no)
@@ -25121,8 +24466,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 198.755 172.085 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25158,7 +24504,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "488f0a6a-f9f9-46e2-b31f-77357f76e15e")
-		(property "Reference" "#PWR0144"
+		(property "Reference" "#PWR144"
 			(at 84.455 193.675 0)
 			(hide yes)
 			(show_name no)
@@ -25170,7 +24516,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 76.835 193.675 90)
+			(at 77.47 193.6749 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25202,8 +24548,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
 			(at 80.645 193.675 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25218,7 +24565,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0144")
+					(reference "#PWR144")
 					(unit 1)
 				)
 			)
@@ -25236,7 +24583,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51ec3863-998f-468b-b308-337744026dc8")
-		(property "Reference" "#PWR0173"
+		(property "Reference" "#PWR173"
 			(at 231.775 118.745 0)
 			(hide yes)
 			(show_name no)
@@ -25248,7 +24595,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 224.79 118.745 90)
+			(at 224.79 118.7449 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25280,8 +24627,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
 			(at 227.965 118.745 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25296,7 +24644,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0173")
+					(reference "#PWR173")
 					(unit 1)
 				)
 			)
@@ -25314,7 +24662,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52b23e37-b3dd-4b4c-aba6-72bddd70a623")
-		(property "Reference" "#PWR0145"
+		(property "Reference" "#PWR145"
 			(at 102.87 128.905 0)
 			(hide yes)
 			(show_name no)
@@ -25326,13 +24674,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 101.6 128.905 0)
+			(at 100.33 128.9049 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -25357,8 +24706,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 96.52 128.905 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25373,7 +24723,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0145")
+					(reference "#PWR145")
 					(unit 1)
 				)
 			)
@@ -25392,7 +24742,7 @@
 		(fields_autoplaced yes)
 		(uuid "52f7e6dd-c0d3-4a11-9429-2f95c6a31bdd")
 		(property "Reference" "D26"
-			(at 193.9925 213.995 0)
+			(at 193.9925 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25402,7 +24752,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 211.455 0)
+			(at 193.9925 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25411,7 +24761,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 192.405 207.645 0)
 			(hide yes)
 			(show_name no)
@@ -25433,8 +24783,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 192.405 207.645 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 192.405 207.645 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25470,23 +24832,25 @@
 		(dnp no)
 		(uuid "533d4a28-a558-4021-a885-cb3fa18bbb7b")
 		(property "Reference" "U18"
-			(at 324.485 231.14 0)
+			(at 320.675 227.965 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "ATmega328P-P"
-			(at 324.485 228.6 0)
+			(at 305.435 154.305 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-28_W7.62mm"
@@ -25512,8 +24876,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "20MHz, 32kB Flash, 2kB SRAM, 1kB EEPROM, DIP-28"
 			(at 307.975 191.135 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25628,7 +24993,7 @@
 		(fields_autoplaced yes)
 		(uuid "56f872dc-e99a-4f55-94c9-edc5239f8010")
 		(property "Reference" "D25"
-			(at 193.9925 211.455 0)
+			(at 193.9925 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25638,7 +25003,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 208.915 0)
+			(at 193.9925 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25647,7 +25012,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 192.405 205.105 0)
 			(hide yes)
 			(show_name no)
@@ -25669,8 +25034,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 192.405 205.105 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 192.405 205.105 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25706,7 +25083,7 @@
 		(dnp no)
 		(uuid "5740ffcd-524b-4bbb-ba43-ea00f7ec231d")
 		(property "Reference" "R50"
-			(at 189.865 130.81 90)
+			(at 189.865 124.968 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25715,17 +25092,17 @@
 				)
 			)
 		)
-		(property "Value" "250"
-			(at 189.865 129.54 90)
+		(property "Value" "R"
+			(at 189.865 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 189.865 128.778 90)
 			(hide yes)
 			(show_name no)
@@ -25747,8 +25124,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 189.865 127 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25784,8 +25162,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59819b4a-18a7-4865-9b5d-10fda2b4f33e")
-		(property "Reference" "Rsc2"
-			(at 295.275 64.135 90)
+		(property "Reference" "R2"
+			(at 295.275 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25794,8 +25172,8 @@
 				)
 			)
 		)
-		(property "Value" "0.33"
-			(at 295.275 61.595 90)
+		(property "Value" "R"
+			(at 295.275 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25804,7 +25182,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 295.275 56.007 90)
 			(hide yes)
 			(show_name no)
@@ -25826,8 +25204,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 295.275 57.785 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25845,7 +25224,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "Rsc2")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -25865,7 +25244,7 @@
 		(fields_autoplaced yes)
 		(uuid "5ad2b14b-096d-4938-9d66-65cbe01d1ece")
 		(property "Reference" "K8"
-			(at 135.255 203.2 90)
+			(at 135.255 173.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25874,8 +25253,8 @@
 				)
 			)
 		)
-		(property "Value" "Light Lens (24V Relay)"
-			(at 135.255 200.66 90)
+		(property "Value" "Relay_SPDT"
+			(at 135.255 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25884,7 +25263,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_Finder_36.11"
+		(property "Footprint" ""
 			(at 136.525 200.025 0)
 			(hide yes)
 			(show_name no)
@@ -25896,7 +25275,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 135.255 188.595 0)
 			(hide yes)
 			(show_name no)
@@ -25907,8 +25286,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Relay SPDT, monostable, EN50005"
 			(at 135.255 188.595 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25953,7 +25333,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f23bbb2-e606-402d-81fd-82682958082d")
-		(property "Reference" "#PWR0174"
+		(property "Reference" "#PWR174"
 			(at 238.125 210.185 0)
 			(hide yes)
 			(show_name no)
@@ -25965,7 +25345,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 238.125 211.455 0)
+			(at 238.125 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25996,8 +25376,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 238.125 216.535 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26012,7 +25393,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0174")
+					(reference "#PWR174")
 					(unit 1)
 				)
 			)
@@ -26030,7 +25411,7 @@
 		(dnp no)
 		(uuid "6056c507-e816-446b-881d-a5a67eb8d91e")
 		(property "Reference" "R48"
-			(at 137.795 151.765 90)
+			(at 137.795 145.923 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26039,17 +25420,17 @@
 				)
 			)
 		)
-		(property "Value" "1k"
-			(at 137.795 150.495 90)
+		(property "Value" "R"
+			(at 137.795 147.955 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 137.795 149.733 90)
 			(hide yes)
 			(show_name no)
@@ -26071,8 +25452,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 137.795 147.955 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26109,7 +25491,7 @@
 		(dnp no)
 		(uuid "605e065d-de33-4533-b0a6-a610847fcb9b")
 		(property "Reference" "Q25"
-			(at 78.105 122.555 0)
+			(at 79.375 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26120,7 +25502,7 @@
 			)
 		)
 		(property "Value" "IRF740"
-			(at 78.105 125.095 0)
+			(at 79.375 123.825 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26130,8 +25512,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 78.105 125.73 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 79.375 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26144,7 +25526,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-			(at 84.455 123.825 0)
+			(at 79.375 127.635 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26155,8 +25537,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10A Id, 400V Vds, N-Channel Power MOSFET, 500mOhm Rds, TO-220AB"
 			(at 84.455 123.825 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26195,7 +25578,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63ffe803-bd4b-4932-a2fb-b95c700984ba")
-		(property "Reference" "#PWR0141"
+		(property "Reference" "#PWR141"
 			(at 71.12 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -26238,8 +25621,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 71.12 179.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26254,7 +25638,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0141")
+					(reference "#PWR141")
 					(unit 1)
 				)
 			)
@@ -26272,13 +25656,14 @@
 		(dnp no)
 		(uuid "6ab516a9-ecf3-42bf-9bf1-9d59edb2ab22")
 		(property "Reference" "U17"
-			(at 295.275 50.165 0)
+			(at 302.895 52.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "MC33063AD"
@@ -26289,6 +25674,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
@@ -26314,8 +25700,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1.5A, step-up/down/inverting switching regulator, 3-40V Vin, 100kHz, SO-8"
 			(at 295.275 43.815 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26369,7 +25756,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b51a8ea-1094-4cb6-81c2-e4d69ba2f815")
-		(property "Reference" "#PWR0187"
+		(property "Reference" "#PWR187"
 			(at 313.055 122.555 0)
 			(hide yes)
 			(show_name no)
@@ -26381,7 +25768,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 306.07 122.555 90)
+			(at 306.07 122.5549 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26413,8 +25800,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
 			(at 309.245 122.555 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26429,7 +25817,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0187")
+					(reference "#PWR187")
 					(unit 1)
 				)
 			)
@@ -26448,7 +25836,7 @@
 		(fields_autoplaced yes)
 		(uuid "6fcb44b4-e49c-4eeb-84f2-0de0b36a120d")
 		(property "Reference" "D33"
-			(at 193.9925 231.775 0)
+			(at 193.9925 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26458,7 +25846,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 229.235 0)
+			(at 193.9925 220.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26467,7 +25855,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 192.405 225.425 0)
 			(hide yes)
 			(show_name no)
@@ -26489,8 +25877,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 192.405 225.425 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 192.405 225.425 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26526,7 +25926,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70adb6ea-9610-4657-a1ff-1562afe97481")
-		(property "Reference" "#PWR0146"
+		(property "Reference" "#PWR146"
 			(at 118.745 155.575 0)
 			(hide yes)
 			(show_name no)
@@ -26538,7 +25938,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 121.92 155.575 90)
+			(at 121.92 155.5749 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26570,8 +25970,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 125.095 155.575 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26586,7 +25987,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0146")
+					(reference "#PWR146")
 					(unit 1)
 				)
 			)
@@ -26605,28 +26006,28 @@
 		(fields_autoplaced yes)
 		(uuid "72bccff8-9b82-462b-8a77-111934019c89")
 		(property "Reference" "C7"
-			(at 248.285 29.845 0)
+			(at 255.27 27.3049 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "470u"
-			(at 248.285 27.305 0)
+		(property "Value" "C"
+			(at 255.27 29.8449 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
+		(property "Footprint" ""
 			(at 251.1298 24.765 0)
 			(hide yes)
 			(show_name no)
@@ -26648,8 +26049,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 252.095 28.575 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26685,7 +26087,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73acf1a1-1eb8-457f-a2f8-d7b18735ed43")
-		(property "Reference" "#PWR0136"
+		(property "Reference" "#PWR136"
 			(at 47.625 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -26697,13 +26099,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.355 189.23 0)
+			(at 44.45 189.2299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -26728,8 +26131,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 41.275 189.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26744,7 +26148,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0136")
+					(reference "#PWR136")
 					(unit 1)
 				)
 			)
@@ -26764,7 +26168,7 @@
 		(fields_autoplaced yes)
 		(uuid "77da8ebf-7bc8-4a2a-b52b-aaae671d6f29")
 		(property "Reference" "Q22"
-			(at 29.21 196.215 0)
+			(at 29.21 196.2149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26775,7 +26179,7 @@
 			)
 		)
 		(property "Value" "IRF740"
-			(at 29.21 198.755 0)
+			(at 29.21 198.7549 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26785,8 +26189,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 29.21 199.39 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 30.48 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26799,7 +26203,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-			(at 35.56 197.485 0)
+			(at 30.48 201.295 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26810,8 +26214,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10A Id, 400V Vds, N-Channel Power MOSFET, 500mOhm Rds, TO-220AB"
 			(at 35.56 197.485 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26850,7 +26255,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a374df2-eb16-440e-851d-d3402f908409")
-		(property "Reference" "#PWR0178"
+		(property "Reference" "#PWR178"
 			(at 259.715 187.325 0)
 			(hide yes)
 			(show_name no)
@@ -26862,7 +26267,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 259.715 188.595 0)
+			(at 259.715 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26893,8 +26298,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 259.715 193.675 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26909,7 +26315,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0178")
+					(reference "#PWR178")
 					(unit 1)
 				)
 			)
@@ -26928,7 +26334,7 @@
 		(fields_autoplaced yes)
 		(uuid "81eb19e2-bdb0-4e56-a93d-615c48ac5447")
 		(property "Reference" "U15"
-			(at 170.815 88.265 0)
+			(at 170.815 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26937,8 +26343,8 @@
 				)
 			)
 		)
-		(property "Value" "ISP817A"
-			(at 170.815 85.725 0)
+		(property "Value" "TLP291"
+			(at 170.815 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26947,7 +26353,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-4_4.55x2.6mm_P1.27mm"
 			(at 175.895 74.295 0)
 			(hide yes)
 			(show_name no)
@@ -26960,7 +26366,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://isocom.com/wp-content/uploads/2018/03/dd93227-isp817_827_847-211217.pdf"
+		(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=12884&prodName=TLP291"
 			(at 170.815 79.375 0)
 			(hide yes)
 			(show_name no)
@@ -26972,8 +26378,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "DC Optocoupler, Vce 80V, CTR 50-100%, SOP4"
 			(at 170.815 79.375 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27015,25 +26422,23 @@
 		(dnp no)
 		(uuid "8ece9d4f-e1f3-4503-98f4-7029bf14a76d")
 		(property "Reference" "D34"
-			(at 271.145 40.3225 90)
+			(at 271.145 38.735 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "1N5819"
-			(at 271.145 38.735 90)
+			(at 276.225 38.735 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
@@ -27058,8 +26463,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "40V 1A Schottky Barrier Rectifier Diode, DO-41"
 			(at 273.685 38.735 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27096,7 +26502,7 @@
 		(fields_autoplaced yes)
 		(uuid "8fec4fb2-fc69-4163-970e-46bf3127d050")
 		(property "Reference" "D22"
-			(at 76.835 187.325 0)
+			(at 76.835 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27106,7 +26512,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 76.835 184.785 0)
+			(at 76.835 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27115,7 +26521,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 76.835 180.975 0)
 			(hide yes)
 			(show_name no)
@@ -27137,8 +26543,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Diode"
 			(at 76.835 180.975 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27196,7 +26603,7 @@
 		(dnp no)
 		(uuid "9026fdac-0d63-4275-8da1-f0c9259d88ef")
 		(property "Reference" "J12"
-			(at 233.045 132.715 0)
+			(at 233.045 116.205 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27206,7 +26613,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x04"
-			(at 224.155 130.175 0)
+			(at 233.045 128.905 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27215,7 +26622,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-4-2.54_1x04_P2.54mm_Horizontal"
+		(property "Footprint" ""
 			(at 233.045 121.285 0)
 			(hide yes)
 			(show_name no)
@@ -27237,8 +26644,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 233.045 121.285 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27279,7 +26687,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91ad887a-61b2-40d5-8876-685b9b79d586")
-		(property "Reference" "#PWR0169"
+		(property "Reference" "#PWR169"
 			(at 185.42 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -27291,7 +26699,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 176.53 167.64 0)
+			(at 178.054 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27322,8 +26730,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 181.61 167.64 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27338,7 +26747,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0169")
+					(reference "#PWR169")
 					(unit 1)
 				)
 			)
@@ -27356,26 +26765,28 @@
 		(dnp no)
 		(uuid "94a2a218-0bfe-44f7-9e9d-5e9826200834")
 		(property "Reference" "C6"
-			(at 248.285 227.965 90)
+			(at 250.825 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "22pF"
-			(at 248.285 225.425 90)
+		(property "Value" "C"
+			(at 245.745 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" ""
 			(at 244.475 222.5802 0)
 			(hide yes)
 			(show_name no)
@@ -27397,8 +26808,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 248.285 221.615 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27433,7 +26845,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95f0156e-ddee-49cc-8972-7c8e8504a2c7")
-		(property "Reference" "#PWR0183"
+		(property "Reference" "#PWR183"
 			(at 304.165 233.045 0)
 			(hide yes)
 			(show_name no)
@@ -27445,7 +26857,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 295.275 233.045 0)
+			(at 296.799 233.045 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27476,8 +26888,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 300.355 233.045 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27492,7 +26905,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0183")
+					(reference "#PWR183")
 					(unit 1)
 				)
 			)
@@ -27511,28 +26924,28 @@
 		(fields_autoplaced yes)
 		(uuid "9757cba2-f8b6-47e6-9f3c-d38a7416b515")
 		(property "Reference" "R61"
-			(at 276.225 29.845 0)
+			(at 280.67 27.3049 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "1200"
-			(at 276.225 27.305 0)
+		(property "Value" "R"
+			(at 280.67 29.8449 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 276.987 28.575 90)
 			(hide yes)
 			(show_name no)
@@ -27554,8 +26967,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 278.765 28.575 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27592,7 +27006,7 @@
 		(fields_autoplaced yes)
 		(uuid "977e5e3c-8880-405f-8e17-6916dfb06550")
 		(property "Reference" "D28"
-			(at 193.9925 219.075 0)
+			(at 193.9925 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27602,7 +27016,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 216.535 0)
+			(at 193.9925 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27611,7 +27025,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 192.405 212.725 0)
 			(hide yes)
 			(show_name no)
@@ -27633,8 +27047,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 192.405 212.725 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 192.405 212.725 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27670,7 +27096,7 @@
 		(dnp no)
 		(uuid "97ab163b-05fb-4820-a7a3-498fe342f890")
 		(property "Reference" "J11"
-			(at 231.775 109.855 0)
+			(at 231.775 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27680,7 +27106,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x10"
-			(at 231.775 107.315 0)
+			(at 231.775 106.045 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27689,7 +27115,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-10-2.54_1x10_P2.54mm_Horizontal"
+		(property "Footprint" ""
 			(at 231.775 90.805 0)
 			(hide yes)
 			(show_name no)
@@ -27711,8 +27137,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic screw terminal, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 231.775 90.805 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27773,7 +27200,7 @@
 		(fields_autoplaced yes)
 		(uuid "99356d1e-7b21-4a90-bc3f-87ea5c937456")
 		(property "Reference" "D29"
-			(at 193.9925 221.615 0)
+			(at 193.9925 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27783,7 +27210,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 219.075 0)
+			(at 193.9925 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27792,7 +27219,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 192.405 215.265 0)
 			(hide yes)
 			(show_name no)
@@ -27814,8 +27241,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 192.405 215.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 192.405 215.265 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27852,7 +27291,7 @@
 		(fields_autoplaced yes)
 		(uuid "99e94bf5-b2a5-47d7-9fe4-a7d386b8ab35")
 		(property "Reference" "D31"
-			(at 193.9925 226.695 0)
+			(at 193.9925 213.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27862,7 +27301,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 224.155 0)
+			(at 193.9925 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27871,7 +27310,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 192.405 220.345 0)
 			(hide yes)
 			(show_name no)
@@ -27893,8 +27332,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 192.405 220.345 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 192.405 220.345 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27929,7 +27380,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b085fa2-ddaa-420b-bd5f-84605b43e0ef")
-		(property "Reference" "CFI2"
+		(property "Reference" "D2"
 			(at 267.335 191.135 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27949,7 +27400,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 267.335 193.675 0)
 			(hide yes)
 			(show_name no)
@@ -27971,8 +27422,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 267.335 193.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 267.335 193.675 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27990,7 +27453,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "CFI2")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -28008,7 +27471,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c7f4045-2b3f-40af-aec6-da8b52577232")
-		(property "Reference" "#PWR0134"
+		(property "Reference" "#PWR134"
 			(at 47.625 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -28020,13 +27483,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.355 162.56 0)
+			(at 44.45 162.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -28051,8 +27515,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 41.275 162.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28067,7 +27532,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0134")
+					(reference "#PWR134")
 					(unit 1)
 				)
 			)
@@ -28085,7 +27550,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3741c13-eedc-437c-8acd-3c87c819004f")
-		(property "Reference" "#PWR0135"
+		(property "Reference" "#PWR135"
 			(at 47.625 175.895 0)
 			(hide yes)
 			(show_name no)
@@ -28097,13 +27562,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.355 175.895 0)
+			(at 44.45 175.8949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -28128,8 +27594,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 41.275 175.895 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28144,7 +27611,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0135")
+					(reference "#PWR135")
 					(unit 1)
 				)
 			)
@@ -28164,7 +27631,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6653bf9-31c7-4bd0-b587-f95f036077f2")
 		(property "Reference" "K7"
-			(at 88.265 231.14 90)
+			(at 88.265 201.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28173,8 +27640,8 @@
 				)
 			)
 		)
-		(property "Value" "VFD Run (5V Relay)"
-			(at 88.265 228.6 90)
+		(property "Value" "Relay_SPDT"
+			(at 88.265 204.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28183,7 +27650,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_Finder_36.11"
+		(property "Footprint" ""
 			(at 89.535 227.965 0)
 			(hide yes)
 			(show_name no)
@@ -28195,7 +27662,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 88.265 216.535 0)
 			(hide yes)
 			(show_name no)
@@ -28206,8 +27673,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Relay SPDT, monostable, EN50005"
 			(at 88.265 216.535 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28253,7 +27721,7 @@
 		(fields_autoplaced yes)
 		(uuid "a8cefc46-9e07-4eaa-a3a1-92d393f84873")
 		(property "Reference" "D24"
-			(at 193.9925 208.915 0)
+			(at 193.9925 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28263,7 +27731,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 206.375 0)
+			(at 193.9925 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28272,7 +27740,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 192.405 202.565 0)
 			(hide yes)
 			(show_name no)
@@ -28294,8 +27762,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 192.405 202.565 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 192.405 202.565 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28330,7 +27810,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8fa1e9c-3e22-4f77-ae9f-b031a5444d02")
-		(property "Reference" "#PWR0177"
+		(property "Reference" "#PWR177"
 			(at 263.525 183.515 0)
 			(hide yes)
 			(show_name no)
@@ -28342,7 +27822,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 254.635 183.515 0)
+			(at 256.159 183.515 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28373,8 +27853,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 259.715 183.515 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28389,7 +27870,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0177")
+					(reference "#PWR177")
 					(unit 1)
 				)
 			)
@@ -28407,7 +27888,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9880dd4-44ab-4180-b770-c20a663dd1bf")
-		(property "Reference" "#PWR0138"
+		(property "Reference" "#PWR138"
 			(at 47.625 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -28419,13 +27900,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.355 215.9 0)
+			(at 44.45 215.8999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -28450,8 +27932,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 41.275 215.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28466,7 +27949,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0138")
+					(reference "#PWR138")
 					(unit 1)
 				)
 			)
@@ -28483,7 +27966,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad433fed-31bb-44e9-9bd9-31e11fcc2623")
-		(property "Reference" "#PWR0185"
+		(property "Reference" "#PWR185"
 			(at 307.975 146.685 0)
 			(hide yes)
 			(show_name no)
@@ -28495,14 +27978,13 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 309.245 149.225 0)
+			(at 307.975 149.225 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -28527,8 +28009,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 307.975 153.035 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28543,7 +28026,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0185")
+					(reference "#PWR185")
 					(unit 1)
 				)
 			)
@@ -28561,7 +28044,7 @@
 		(dnp no)
 		(uuid "af2df300-ae61-45ee-b9c8-a2e4270e8f59")
 		(property "Reference" "R59"
-			(at 266.065 36.195 90)
+			(at 266.065 34.417 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28570,8 +28053,8 @@
 				)
 			)
 		)
-		(property "Value" "3800"
-			(at 266.065 34.925 90)
+		(property "Value" "R"
+			(at 266.065 32.385 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28580,7 +28063,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 266.065 30.607 90)
 			(hide yes)
 			(show_name no)
@@ -28602,8 +28085,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 266.065 32.385 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28640,7 +28124,7 @@
 		(fields_autoplaced yes)
 		(uuid "b0f80e50-a19c-4d51-adb7-61079c0bf31b")
 		(property "Reference" "D27"
-			(at 193.9925 216.535 0)
+			(at 193.9925 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28650,7 +28134,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 213.995 0)
+			(at 193.9925 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28659,7 +28143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 192.405 210.185 0)
 			(hide yes)
 			(show_name no)
@@ -28681,8 +28165,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 192.405 210.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 192.405 210.185 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28718,7 +28214,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b169f5bd-5d79-4ef8-9abd-989d4cf42a35")
-		(property "Reference" "#PWR0168"
+		(property "Reference" "#PWR168"
 			(at 167.005 81.915 0)
 			(hide yes)
 			(show_name no)
@@ -28730,7 +28226,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 160.02 81.915 90)
+			(at 160.02 81.9149 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28762,8 +28258,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 163.195 81.915 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28778,7 +28275,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0168")
+					(reference "#PWR168")
 					(unit 1)
 				)
 			)
@@ -28796,7 +28293,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b2eb57e0-9f08-45ee-a181-63b0e26b7167")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR131"
 			(at 47.625 122.555 0)
 			(hide yes)
 			(show_name no)
@@ -28808,13 +28305,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.355 122.555 0)
+			(at 44.45 122.5549 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -28839,8 +28337,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 41.275 122.555 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28855,7 +28354,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0131")
+					(reference "#PWR131")
 					(unit 1)
 				)
 			)
@@ -28874,7 +28373,7 @@
 		(fields_autoplaced yes)
 		(uuid "b408e09c-f3d5-473c-9fa1-fc32b11844c1")
 		(property "Reference" "D32"
-			(at 193.9925 229.235 0)
+			(at 193.9925 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28884,7 +28383,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 226.695 0)
+			(at 193.9925 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28893,7 +28392,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 192.405 222.885 0)
 			(hide yes)
 			(show_name no)
@@ -28915,8 +28414,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 192.405 222.885 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 192.405 222.885 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28952,7 +28463,7 @@
 		(dnp no)
 		(uuid "b60b5353-fb72-47fb-82b2-338d19b2e81d")
 		(property "Reference" "J15"
-			(at 314.325 108.585 0)
+			(at 314.325 86.995 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28962,7 +28473,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x06"
-			(at 314.325 106.045 0)
+			(at 314.325 104.775 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28971,7 +28482,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-6-2.54_1x06_P2.54mm_Horizontal"
+		(property "Footprint" ""
 			(at 314.325 94.615 0)
 			(hide yes)
 			(show_name no)
@@ -28993,8 +28504,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic screw terminal, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 314.325 94.615 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29041,7 +28553,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b66fb9ae-589c-41c3-a43e-c63da9f45750")
-		(property "Reference" "#PWR0175"
+		(property "Reference" "#PWR175"
 			(at 245.745 32.385 0)
 			(hide yes)
 			(show_name no)
@@ -29053,7 +28565,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 236.855 32.385 0)
+			(at 238.379 32.385 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29084,8 +28596,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 241.935 32.385 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29100,7 +28613,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0175")
+					(reference "#PWR175")
 					(unit 1)
 				)
 			)
@@ -29119,28 +28632,28 @@
 		(fields_autoplaced yes)
 		(uuid "bbe13543-69f7-4ea1-9d10-b85d9a8f7e13")
 		(property "Reference" "R52"
-			(at 196.85 164.465 0)
+			(at 200.66 161.9249 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10k"
-			(at 196.85 161.9251 0)
+		(property "Value" "R"
+			(at 200.66 164.4649 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 200.533 163.195 90)
 			(hide yes)
 			(show_name no)
@@ -29162,8 +28675,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 198.755 163.195 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29199,7 +28713,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c090312c-cf52-4d40-9fa1-8dd7033e8aff")
-		(property "Reference" "#PWR0181"
+		(property "Reference" "#PWR181"
 			(at 271.145 83.185 0)
 			(hide yes)
 			(show_name no)
@@ -29211,7 +28725,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 271.145 74.295 0)
+			(at 271.145 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29242,8 +28756,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
 			(at 271.145 79.375 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29258,7 +28773,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0181")
+					(reference "#PWR181")
 					(unit 1)
 				)
 			)
@@ -29277,28 +28792,28 @@
 		(fields_autoplaced yes)
 		(uuid "c22b3b5d-cec9-43d0-95d6-6c5c9d06589e")
 		(property "Reference" "Y2"
-			(at 250.825 216.535 90)
+			(at 259.08 213.9949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "16MHZ"
-			(at 250.825 213.995 90)
+		(property "Value" "Crystal"
+			(at 259.08 216.5349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_HC49-U_Vertical"
+		(property "Footprint" ""
 			(at 254.635 215.265 0)
 			(hide yes)
 			(show_name no)
@@ -29320,8 +28835,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Two pin crystal"
 			(at 254.635 215.265 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29357,28 +28873,26 @@
 		(dnp no)
 		(uuid "c8d68c2a-a293-4b8e-b160-9ffb562a8596")
 		(property "Reference" "J14"
-			(at 277.495 132.715 0)
+			(at 276.225 118.745 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "Screw_Terminal_01x03"
-			(at 278.765 130.175 0)
+			(at 276.225 128.905 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-3-2.54_1x03_P2.54mm_Horizontal"
+		(property "Footprint" ""
 			(at 276.225 123.825 0)
 			(hide yes)
 			(show_name no)
@@ -29400,8 +28914,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 276.225 123.825 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29441,26 +28956,28 @@
 		(dnp no)
 		(uuid "c9094401-3e55-46f3-894e-f5ed7726065f")
 		(property "Reference" "K9"
-			(at 135.255 231.14 90)
+			(at 131.445 227.965 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "VFD Running (24V Relay)"
-			(at 135.255 228.6 90)
+		(property "Value" "Relay_SPDT"
+			(at 133.985 227.965 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_Finder_36.11"
+		(property "Footprint" ""
 			(at 136.525 227.965 0)
 			(hide yes)
 			(show_name no)
@@ -29472,7 +28989,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 135.255 216.535 0)
 			(hide yes)
 			(show_name no)
@@ -29483,8 +29000,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Relay SPDT, monostable, EN50005"
 			(at 135.255 216.535 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29528,7 +29046,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca2bd798-af8c-46b5-83dc-bb19206959d3")
-		(property "Reference" "#PWR0184"
+		(property "Reference" "#PWR184"
 			(at 302.895 146.685 0)
 			(hide yes)
 			(show_name no)
@@ -29540,14 +29058,13 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 304.165 149.225 0)
+			(at 302.895 149.225 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -29572,8 +29089,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 302.895 153.035 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29588,7 +29106,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0184")
+					(reference "#PWR184")
 					(unit 1)
 				)
 			)
@@ -29607,7 +29125,7 @@
 		(fields_autoplaced yes)
 		(uuid "ccd1db52-8581-49a0-95a3-9ea431120b01")
 		(property "Reference" "D30"
-			(at 193.9925 224.155 0)
+			(at 193.9925 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29617,7 +29135,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 221.615 0)
+			(at 193.9925 213.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29626,7 +29144,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 192.405 217.805 0)
 			(hide yes)
 			(show_name no)
@@ -29648,8 +29166,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 192.405 217.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 192.405 217.805 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29687,7 +29217,7 @@
 		(fields_autoplaced yes)
 		(uuid "ce6c88eb-242f-49fb-bb3e-dfea1b60aa33")
 		(property "Reference" "Q15"
-			(at 29.21 102.87 0)
+			(at 29.21 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29698,7 +29228,7 @@
 			)
 		)
 		(property "Value" "IRF740"
-			(at 29.21 105.41 0)
+			(at 29.21 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29708,8 +29238,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 29.21 106.045 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 30.48 106.045 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29722,7 +29252,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-			(at 35.56 104.14 0)
+			(at 30.48 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29733,8 +29263,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10A Id, 400V Vds, N-Channel Power MOSFET, 500mOhm Rds, TO-220AB"
 			(at 35.56 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29774,28 +29305,28 @@
 		(fields_autoplaced yes)
 		(uuid "d2f48a93-dcee-42e4-b09e-9d16c496c4b1")
 		(property "Reference" "R55"
-			(at 203.2 173.355 0)
+			(at 207.01 170.8149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10k"
-			(at 203.2 170.8151 0)
+		(property "Value" "R"
+			(at 207.01 173.3549 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 206.883 172.085 90)
 			(hide yes)
 			(show_name no)
@@ -29817,8 +29348,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 205.105 172.085 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29854,28 +29386,26 @@
 		(dnp no)
 		(uuid "d42e2cc9-73be-4dd9-b26b-8b9a7c311b57")
 		(property "Reference" "R54"
-			(at 203.835 164.465 0)
+			(at 203.073 163.195 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 203.835 161.925 0)
+		(property "Value" "R"
+			(at 205.105 163.195 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 206.883 163.195 90)
 			(hide yes)
 			(show_name no)
@@ -29897,8 +29427,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 205.105 163.195 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29934,7 +29465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd2eb9b8-9ed1-4f30-a8f7-57631c1c0463")
-		(property "Reference" "#PWR0159"
+		(property "Reference" "#PWR159"
 			(at 149.225 221.615 0)
 			(hide yes)
 			(show_name no)
@@ -29946,7 +29477,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.685 221.615 90)
+			(at 146.05 221.6149 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29978,8 +29509,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 142.875 221.615 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29994,7 +29526,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0159")
+					(reference "#PWR159")
 					(unit 1)
 				)
 			)
@@ -30012,7 +29544,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dda10289-fea6-4ebd-af9a-cc3fb5f251a3")
-		(property "Reference" "#PWR0148"
+		(property "Reference" "#PWR148"
 			(at 149.225 193.675 0)
 			(hide yes)
 			(show_name no)
@@ -30024,7 +29556,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.685 193.675 90)
+			(at 146.05 193.6749 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30056,8 +29588,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 142.875 193.675 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30072,7 +29605,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0148")
+					(reference "#PWR148")
 					(unit 1)
 				)
 			)
@@ -30091,28 +29624,26 @@
 		(dnp no)
 		(uuid "e215dfd9-2c0d-4ce7-9ecf-a86062f97ad4")
 		(property "Reference" "J13"
-			(at 274.955 109.855 0)
+			(at 276.225 106.045 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "Screw_Terminal_01x10"
-			(at 264.795 107.315 0)
+			(at 276.225 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-10-2.54_1x10_P2.54mm_Horizontal"
+		(property "Footprint" ""
 			(at 276.225 93.345 0)
 			(hide yes)
 			(show_name no)
@@ -30134,8 +29665,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic screw terminal, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 276.225 93.345 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30196,7 +29728,7 @@
 		(fields_autoplaced yes)
 		(uuid "e34b5f4b-6b9d-47fa-915e-f9dc905365b9")
 		(property "Reference" "D23"
-			(at 76.835 217.805 0)
+			(at 76.835 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30206,7 +29738,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 76.835 215.265 0)
+			(at 76.835 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30215,7 +29747,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 76.835 211.455 0)
 			(hide yes)
 			(show_name no)
@@ -30237,8 +29769,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Diode"
 			(at 76.835 211.455 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30297,28 +29830,28 @@
 		(fields_autoplaced yes)
 		(uuid "e6cdcf7c-6a0e-4b36-8a0c-41d76855a608")
 		(property "Reference" "L2"
-			(at 250.825 40.005 0)
+			(at 252.73 37.4649 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "220u"
-			(at 250.825 37.465 0)
+		(property "Value" "L"
+			(at 252.73 40.0049 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_7.3x7.3_H3.5"
+		(property "Footprint" ""
 			(at 252.095 38.735 0)
 			(hide yes)
 			(show_name no)
@@ -30340,8 +29873,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Inductor"
 			(at 252.095 38.735 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30377,7 +29911,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8682916-ab4c-4826-858a-43558f491606")
-		(property "Reference" "#PWR0142"
+		(property "Reference" "#PWR142"
 			(at 71.12 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -30420,8 +29954,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 71.12 209.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30436,7 +29971,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0142")
+					(reference "#PWR142")
 					(unit 1)
 				)
 			)
@@ -30456,7 +29991,7 @@
 		(fields_autoplaced yes)
 		(uuid "ead5f658-90b0-4251-aac7-4dc28d8d55eb")
 		(property "Reference" "Q24"
-			(at 29.21 222.885 0)
+			(at 29.21 222.8849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30467,7 +30002,7 @@
 			)
 		)
 		(property "Value" "IRF740"
-			(at 29.21 225.425 0)
+			(at 29.21 225.4249 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30477,8 +30012,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 29.21 226.06 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 30.48 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30491,7 +30026,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-			(at 35.56 224.155 0)
+			(at 30.48 227.965 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30502,8 +30037,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10A Id, 400V Vds, N-Channel Power MOSFET, 500mOhm Rds, TO-220AB"
 			(at 35.56 224.155 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30542,8 +30078,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb997924-5b03-4468-bdaf-998a0390ec6c")
-		(property "Reference" "R_Network11"
-			(at 207.391 231.775 90)
+		(property "Reference" "RN11"
+			(at 207.391 196.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30552,8 +30088,8 @@
 				)
 			)
 		)
-		(property "Value" "1.5k"
-			(at 207.391 229.235 90)
+		(property "Value" "R_Network10"
+			(at 207.391 199.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30584,8 +30120,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10 resistor network, star topology, bussed resistors, small symbol"
 			(at 207.645 215.265 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30630,7 +30167,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "R_Network11")
+					(reference "RN11")
 					(unit 1)
 				)
 			)
@@ -30648,7 +30185,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed7456db-f19d-49a5-8253-2722cc6dd6d5")
-		(property "Reference" "#PWR0137"
+		(property "Reference" "#PWR137"
 			(at 47.625 202.565 0)
 			(hide yes)
 			(show_name no)
@@ -30660,13 +30197,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.355 202.565 0)
+			(at 44.45 202.5649 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -30691,8 +30229,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 41.275 202.565 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30707,7 +30246,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0137")
+					(reference "#PWR137")
 					(unit 1)
 				)
 			)
@@ -30725,7 +30264,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efb028bd-6df0-44eb-96e9-466783b06fd8")
-		(property "Reference" "#PWR0140"
+		(property "Reference" "#PWR140"
 			(at 64.135 75.565 0)
 			(hide yes)
 			(show_name no)
@@ -30737,13 +30276,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 65.405 75.565 0)
+			(at 67.31 75.5649 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -30768,8 +30308,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 70.485 75.565 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30784,7 +30325,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0140")
+					(reference "#PWR140")
 					(unit 1)
 				)
 			)
@@ -30804,7 +30345,7 @@
 		(fields_autoplaced yes)
 		(uuid "f218456e-388e-42b4-b6f0-7929c7e9d793")
 		(property "Reference" "Q18"
-			(at 29.21 142.875 0)
+			(at 29.21 142.8749 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30815,7 +30356,7 @@
 			)
 		)
 		(property "Value" "IRF740"
-			(at 29.21 145.415 0)
+			(at 29.21 145.4149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30825,8 +30366,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
-			(at 29.21 146.05 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 30.48 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30839,7 +30380,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/91054/91054.pdf"
-			(at 35.56 144.145 0)
+			(at 30.48 147.955 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30850,8 +30391,9 @@
 				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10A Id, 400V Vds, N-Channel Power MOSFET, 500mOhm Rds, TO-220AB"
 			(at 35.56 144.145 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30890,7 +30432,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f44dea18-2113-4e0d-9deb-3c3abd9d03e1")
-		(property "Reference" "#PWR0176"
+		(property "Reference" "#PWR176"
 			(at 255.905 169.545 0)
 			(hide yes)
 			(show_name no)
@@ -30902,7 +30444,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 255.905 170.815 0)
+			(at 255.905 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30933,8 +30475,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 255.905 175.895 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30949,7 +30492,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0176")
+					(reference "#PWR176")
 					(unit 1)
 				)
 			)
@@ -30967,29 +30510,29 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4d318b5-a974-4a76-b853-093348102ebe")
-		(property "Reference" "CT2"
-			(at 309.245 37.465 0)
+		(property "Reference" "C2"
+			(at 316.23 34.9249 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "470p"
-			(at 309.245 34.925 0)
+		(property "Value" "C"
+			(at 316.23 37.4649 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+		(property "Footprint" ""
 			(at 312.0898 32.385 0)
 			(hide yes)
 			(show_name no)
@@ -31011,8 +30554,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 313.055 36.195 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31030,7 +30574,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "CT2")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -31049,28 +30593,28 @@
 		(fields_autoplaced yes)
 		(uuid "f82864b1-9b5f-43c9-ad68-b6e12a806429")
 		(property "Reference" "C8"
-			(at 313.055 45.085 0)
+			(at 320.04 42.5449 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "1000u"
-			(at 313.055 42.545 0)
+		(property "Value" "C"
+			(at 320.04 45.0849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
+		(property "Footprint" ""
 			(at 315.8998 40.005 0)
 			(hide yes)
 			(show_name no)
@@ -31092,8 +30636,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 316.865 43.815 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31130,7 +30675,7 @@
 		(fields_autoplaced yes)
 		(uuid "fa2f01f8-15f2-41f6-a70c-4f2a3c733076")
 		(property "Reference" "Q27"
-			(at 130.175 161.925 90)
+			(at 130.175 160.02 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31140,7 +30685,7 @@
 			)
 		)
 		(property "Value" "NPN"
-			(at 130.175 159.385 90)
+			(at 130.175 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31149,7 +30694,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92L"
+		(property "Footprint" ""
 			(at 130.175 216.535 0)
 			(hide yes)
 			(show_name no)
@@ -31160,7 +30705,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_BJTs"
 			(at 130.175 216.535 0)
 			(hide yes)
 			(show_name no)
@@ -31171,8 +30716,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bipolar transistor symbol for simulation only, substrate tied to the emitter"
 			(at 130.175 153.035 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31244,7 +30790,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "faeb27c1-72a7-4744-a6f5-b9949faa0a66")
-		(property "Reference" "#PWR0149"
+		(property "Reference" "#PWR149"
 			(at 149.225 211.455 0)
 			(hide yes)
 			(show_name no)
@@ -31256,7 +30802,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.685 211.455 90)
+			(at 146.05 211.4549 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31288,8 +30834,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 142.875 211.455 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31304,7 +30851,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/82f48db0-5f1c-43ce-99a5-83b8fa9b1531"
-					(reference "#PWR0149")
+					(reference "#PWR149")
 					(unit 1)
 				)
 			)
@@ -31323,28 +30870,28 @@
 		(fields_autoplaced yes)
 		(uuid "fc05fde8-c21d-445b-a4f1-a376156a0008")
 		(property "Reference" "R49"
-			(at 184.15 173.355 0)
+			(at 187.96 170.8149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10k"
-			(at 184.15 170.8151 0)
+		(property "Value" "R"
+			(at 187.96 173.3549 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 187.833 172.085 90)
 			(hide yes)
 			(show_name no)
@@ -31366,8 +30913,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 186.055 172.085 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31404,28 +30952,28 @@
 		(fields_autoplaced yes)
 		(uuid "fc26ddce-e295-4e78-8eef-c60fe35d9914")
 		(property "Reference" "R57"
-			(at 210.82 173.355 0)
+			(at 214.63 170.8149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10k"
-			(at 210.82 170.8151 0)
+		(property "Value" "R"
+			(at 214.63 173.3549 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" ""
 			(at 214.503 172.085 90)
 			(hide yes)
 			(show_name no)
@@ -31447,8 +30995,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 212.725 172.085 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

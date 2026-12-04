@@ -12,7 +12,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "R"
-			(at 0 3.556 0)
+			(at 0 7.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23,7 +23,7 @@
 			)
 		)
 		(property "Value" "10 kΩ"
-			(at 2.54 3.556 0)
+			(at 0 5.842 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -94,7 +94,7 @@
 			)
 		)
 		(property "MPN" "CRCW040210K0FKED"
-			(at 10.16 3.556 0)
+			(at 0 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
