@@ -1464,6 +1464,148 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+23.3VDC_ALL_INTERLOCKS"
+				(at 0 3.556 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+23.3VDC_ALL_INTERLOCKS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+23.3VDC_ALL_INTERLOCKS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Custom Power symbols:+23.3VDC_FIRE_SYS_INT"
 			(power global)
 			(pin_numbers
@@ -1606,7 +1748,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Custom_Power_Symbol_Lib:+24VDC_FUSED"
+		(symbol "Custom Power symbols:+23.3VDC_SWITCHED_FIRE_&_SYS_INT"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1631,14 +1773,15 @@
 					)
 				)
 			)
-			(property "Value" "+24VDC_FUSED"
-				(at 0 3.556 0)
+			(property "Value" "+23.3VDC_SWITCHED_FIRE_&_SYS_INT"
+				(at 0 3.556 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -1660,10 +1803,12 @@
 				(effects
 					(font
 						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+24VDC_FUSED\""
+			(property "Description" "Power symbol creates a global label with name \"+23.3VDC_SWITCHED_FIRE_&_SYS_INT\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1685,7 +1830,7 @@
 					)
 				)
 			)
-			(symbol "+24VDC_FUSED_0_1"
+			(symbol "+23.3VDC_SWITCHED_FIRE_&_SYS_INT_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -1723,7 +1868,7 @@
 					)
 				)
 			)
-			(symbol "+24VDC_FUSED_1_1"
+			(symbol "+23.3VDC_SWITCHED_FIRE_&_SYS_INT_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -4510,6 +4655,156 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_SPST"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPST"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single Pole Single Throw (SPST) switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch lever"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPST_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 0.254) (xy 1.524 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPST_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+24V"
 			(power global)
 			(pin_numbers
@@ -5508,6 +5803,16 @@
 		)
 		(uuid "245e5380-c35e-4709-9305-f9ea43837bc4")
 	)
+	(text "24VDC"
+		(exclude_from_sim no)
+		(at 321.31 215.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3624f0c4-f507-4d07-add7-113b0f27b778")
+	)
 	(text "VFD 1"
 		(exclude_from_sim no)
 		(at 114.3 49.53 0)
@@ -5851,7 +6156,7 @@
 	)
 	(text "BLOCK DIAGRAM FOR TIMER BOARD"
 		(exclude_from_sim no)
-		(at 60.96 254 0)
+		(at 59.69 260.35 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -6031,6 +6336,18 @@
 		(uuid "ce6d92d2-84f0-4157-82b8-d9426fc575f9")
 	)
 	(junction
+		(at 379.73 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7fd7d5f-16b9-49db-9323-0d1647b48167")
+	)
+	(junction
+		(at 345.44 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e196c237-dbc7-4179-886c-3614ab16b55b")
+	)
+	(junction
 		(at 78.74 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6134,6 +6451,16 @@
 	)
 	(wire
 		(pts
+			(xy 379.73 97.79) (xy 382.27 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08e7432b-19c8-4906-ac18-b0a6e51766ef")
+	)
+	(wire
+		(pts
 			(xy 93.98 134.62) (xy 100.33 134.62)
 		)
 		(stroke
@@ -6194,6 +6521,16 @@
 	)
 	(wire
 		(pts
+			(xy 332.74 82.55) (xy 332.74 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e104804-523a-42fa-8b02-aa52783d1fb6")
+	)
+	(wire
+		(pts
 			(xy 45.72 134.62) (xy 86.36 134.62)
 		)
 		(stroke
@@ -6242,16 +6579,6 @@
 		)
 		(uuid "12db7a64-2b2b-4e82-9ba2-4ce66460f191")
 	)
-	(wire
-		(pts
-			(xy 400.05 217.17) (xy 393.7 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12e7ce32-bd0d-4e28-a764-84e3e80de8df")
-	)
 	(polyline
 		(pts
 			(xy 247.65 224.79) (xy 248.92 223.52)
@@ -6281,6 +6608,16 @@
 			(type default)
 		)
 		(uuid "135ddcdf-56f8-4ec7-a613-4299c6e5e073")
+	)
+	(wire
+		(pts
+			(xy 345.44 78.74) (xy 351.79 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "148f546f-dbdd-415f-957c-ee938573c4d6")
 	)
 	(wire
 		(pts
@@ -6504,7 +6841,7 @@
 	)
 	(wire
 		(pts
-			(xy 375.92 121.92) (xy 383.54 121.92)
+			(xy 375.92 121.92) (xy 382.27 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6541,16 +6878,6 @@
 			(type default)
 		)
 		(uuid "391e81cd-99e8-48ec-80c0-48ee13da6ae4")
-	)
-	(wire
-		(pts
-			(xy 337.82 217.17) (xy 353.06 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "394aa3b9-cac0-4256-9efd-5186c680dcfd")
 	)
 	(wire
 		(pts
@@ -6834,7 +7161,7 @@
 	)
 	(wire
 		(pts
-			(xy 344.17 177.8) (xy 353.06 177.8)
+			(xy 344.17 175.26) (xy 353.06 175.26)
 		)
 		(stroke
 			(width 0)
@@ -6924,7 +7251,7 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 217.17) (xy 370.84 217.17)
+			(xy 363.22 217.17) (xy 400.05 217.17)
 		)
 		(stroke
 			(width 0)
@@ -6954,7 +7281,7 @@
 	)
 	(wire
 		(pts
-			(xy 344.17 78.74) (xy 351.79 78.74)
+			(xy 341.63 78.74) (xy 345.44 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6981,6 +7308,16 @@
 			(type default)
 		)
 		(uuid "702ade31-bee8-4942-bd6b-bc51ab2c7827")
+	)
+	(wire
+		(pts
+			(xy 345.44 78.74) (xy 341.63 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70911f42-6a6e-4644-9d9b-4feec75179d4")
 	)
 	(wire
 		(pts
@@ -7544,6 +7881,16 @@
 	)
 	(wire
 		(pts
+			(xy 382.27 100.33) (xy 382.27 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbd75cc6-f39d-4078-89a1-d773bd29cd98")
+	)
+	(wire
+		(pts
 			(xy 189.23 245.11) (xy 189.23 222.25)
 		)
 		(stroke
@@ -7564,7 +7911,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 217.17) (xy 317.5 217.17)
+			(xy 300.99 217.17) (xy 353.06 217.17)
 		)
 		(stroke
 			(width 0)
@@ -7814,6 +8161,16 @@
 	)
 	(wire
 		(pts
+			(xy 332.74 82.55) (xy 341.63 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e773d7c3-7116-47bd-88bd-1727dba98caa")
+	)
+	(wire
+		(pts
 			(xy 45.72 246.38) (xy 62.23 246.38)
 		)
 		(stroke
@@ -7882,6 +8239,16 @@
 		)
 		(uuid "ece45032-5307-4cb2-a0f5-b6d2c432b002")
 	)
+	(wire
+		(pts
+			(xy 379.73 97.79) (xy 382.27 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee364351-64f4-4113-a0a5-7838bf91b650")
+	)
 	(polyline
 		(pts
 			(xy 254 170.18) (xy 255.27 168.91)
@@ -7894,7 +8261,7 @@
 	)
 	(wire
 		(pts
-			(xy 374.65 97.79) (xy 382.27 97.79)
+			(xy 374.65 97.79) (xy 379.73 97.79)
 		)
 		(stroke
 			(width 0)
@@ -49658,7 +50025,7 @@
 	)
 	(global_label "BLOWER_SWITCH_EXT_STATUS"
 		(shape input)
-		(at 344.17 177.8 180)
+		(at 344.17 175.26 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -49668,7 +50035,7 @@
 		)
 		(uuid "57baeae0-4bd4-465d-9204-d9f809d62909")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 314.0916 177.8 0)
+			(at 314.0916 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49693,30 +50060,6 @@
 		(uuid "6bd5b588-756e-447f-9585-1a1ea3e7e90d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 190.1154 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LIGHT_LENS_EXT_STATUS"
-		(shape input)
-		(at 332.74 97.79 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7232ef3c-6cf8-4cd0-91f1-ae9a1b8b8095")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 307.0763 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49800,6 +50143,30 @@
 			)
 		)
 	)
+	(global_label "LIGHT_LENS_EXT_STATUS"
+		(shape input)
+		(at 382.27 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7faa38a0-63ea-438b-8990-a6756d7ff87e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 407.9337 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "VFD_RUNNING_EXT_STATUS"
 		(shape input)
 		(at 138.43 104.14 0)
@@ -49826,7 +50193,7 @@
 	)
 	(global_label "SPRAY_AIR_INTERLOCK_EXT_STATUS"
 		(shape input)
-		(at 344.17 78.74 180)
+		(at 341.63 78.74 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -49836,7 +50203,7 @@
 		)
 		(uuid "9ba3698c-c2ed-4315-9cee-dc2f84839a5d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 308.3462 78.74 0)
+			(at 305.8062 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50094,10 +50461,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0dc0f9fd-4337-48e1-989c-a309b28fca6c")
 		(property "Reference" "F22"
-			(at 85.09 55.88 90)
+			(at 85.09 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50107,7 +50473,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 85.09 58.42 90)
+			(at 85.09 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50174,10 +50540,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0deaafdf-5833-494f-9a53-0874d15a36aa")
 		(property "Reference" "F21"
-			(at 85.09 48.26 90)
+			(at 85.09 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50187,7 +50552,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 85.09 50.8 90)
+			(at 85.09 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50239,85 +50604,6 @@
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
 					(reference "F21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Custom_Power_Symbol_Lib:+24VDC_FUSED")
-		(at 337.82 217.17 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0f181939-1491-4a46-9f9f-6b9c9132db7f")
-		(property "Reference" "#PWR023"
-			(at 341.63 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+24VDC_FUSED"
-			(at 334.01 217.1699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 337.82 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 337.82 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_FUSED\""
-			(at 337.82 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ca81376-9195-4e78-9f2d-42f85d50a42a")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -50800,9 +51086,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
-		(at 382.27 97.79 270)
-		(mirror x)
+		(lib_id "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS")
+		(at 372.11 29.21 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -50810,9 +51095,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2cbb29cc-66a4-4cd4-9799-f4d52a284cd9")
-		(property "Reference" "#PWR160"
-			(at 378.46 97.79 0)
+		(uuid "330538bc-4a06-4ca1-af56-4c0d101b608f")
+		(property "Reference" "#PWR088"
+			(at 368.3 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50822,8 +51107,8 @@
 				)
 			)
 		)
-		(property "Value" "+23.3VDC_FIRE_SYS_INT"
-			(at 385.826 97.79 90)
+		(property "Value" "+23.3VDC_ALL_INTERLOCKS"
+			(at 375.666 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50834,7 +51119,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 382.27 97.79 0)
+			(at 372.11 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50845,7 +51130,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 97.79 0)
+			(at 372.11 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50857,8 +51142,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
-			(at 382.27 97.79 0)
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+			(at 372.11 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50869,12 +51154,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3ce5ff79-0c45-453c-b249-ce4c15a91471")
+			(uuid "c8a95a75-2724-42d2-8016-1323fae4420d")
 		)
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR160")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -50974,7 +51259,7 @@
 		(dnp no)
 		(uuid "3c5617ca-cd83-42b8-b703-8f6b1d6808c4")
 		(property "Reference" "SW13"
-			(at 359.41 158.75 0)
+			(at 355.6 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51121,6 +51406,167 @@
 		)
 	)
 	(symbol
+		(lib_id "Custom Power symbols:+23.3VDC_SWITCHED_FIRE_&_SYS_INT")
+		(at 369.57 78.74 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4725ed28-40df-4b57-a298-f6d377aff0dc")
+		(property "Reference" "#PWR07"
+			(at 365.76 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+23.3VDC_SWITCHED_FIRE_&_SYS_INT"
+			(at 373.38 78.7399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 369.57 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 369.57 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_SWITCHED_FIRE_&_SYS_INT\""
+			(at 369.57 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "539daa35-00c1-4a3b-a5d1-6913523e9e5d")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPST")
+		(at 358.14 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47c44a47-965d-4133-8de3-6be5a6f48c80")
+		(property "Reference" "SW1"
+			(at 358.14 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPST"
+			(at 358.14 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 358.14 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 358.14 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 358.14 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "791f7749-254b-4d0e-9430-4e08eea3dea5")
+		)
+		(pin "2"
+			(uuid "187c5a3d-6e57-444e-b23f-0796531ca7a9")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Fuse")
 		(at 90.17 149.86 90)
 		(unit 1)
@@ -51130,10 +51576,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4832e8df-3767-4978-821c-9f35b8b6f3d6")
 		(property "Reference" "F26"
-			(at 90.17 143.51 90)
+			(at 90.17 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51143,7 +51588,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 90.17 146.05 90)
+			(at 90.17 147.32 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51378,87 +51823,6 @@
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
 					(reference "SW10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
-		(at 372.11 142.24 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4fa4b5ab-26a5-4669-a031-1ea9ad7bb5d7")
-		(property "Reference" "#PWR163"
-			(at 368.3 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+23.3VDC_FIRE_SYS_INT"
-			(at 375.666 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 372.11 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
-			(at 372.11 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a4cfcf0-9bd2-467f-89e3-09310d728770")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR163")
 					(unit 1)
 				)
 			)
@@ -51790,10 +52154,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "75557037-be97-449c-9ebe-c4b2dc771d77")
 		(property "Reference" "F23"
-			(at 85.09 63.5 90)
+			(at 85.09 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51803,7 +52166,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 85.09 66.04 90)
+			(at 85.09 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51855,170 +52218,6 @@
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
 					(reference "F23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
-		(at 370.84 217.17 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "75e6ba25-b939-41c5-b86d-224233eedd36")
-		(property "Reference" "#PWR158"
-			(at 367.03 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+23.3VDC_FIRE_SYS_INT"
-			(at 374.396 217.17 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 370.84 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 370.84 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
-			(at 370.84 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "af185d69-cec9-4381-9a3e-ade11c1466bd")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR158")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPDT")
-		(at 358.14 175.26 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7ce1b3f9-de83-4a03-9449-e52f4f8dbe04")
-		(property "Reference" "SW14"
-			(at 358.14 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_SPDT"
-			(at 358.14 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 358.14 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 358.14 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Switch, single pole double throw"
-			(at 358.14 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5706a7bb-ef61-478a-8c05-5301bdeec39b")
-		)
-		(pin "3"
-			(uuid "831f08ab-a8fb-447a-b968-137a5b9f5d3d")
-		)
-		(pin "1"
-			(uuid "0d154905-730d-4b62-a0f9-a18e56c55966")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "SW14")
 					(unit 1)
 				)
 			)
@@ -52104,87 +52303,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
-		(at 372.11 175.26 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9209d8c4-4f79-49ed-8bb6-7d1e2000c7cc")
-		(property "Reference" "#PWR165"
-			(at 368.3 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+23.3VDC_FIRE_SYS_INT"
-			(at 375.666 175.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 372.11 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
-			(at 372.11 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b2576e5b-a3a9-4da9-b9ce-377774250fa6")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR165")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Fuse")
 		(at 90.17 142.24 90)
 		(unit 1)
@@ -52194,10 +52312,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "92349dc2-3d47-4307-bd53-4a679baf4aab")
 		(property "Reference" "F25"
-			(at 90.17 135.89 90)
+			(at 90.17 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52207,7 +52324,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 90.17 138.43 90)
+			(at 90.17 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52347,168 +52464,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
-		(at 372.11 48.26 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9317d4cb-5a02-4973-b630-cb48c8ef8322")
-		(property "Reference" "#PWR162"
-			(at 368.3 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+23.3VDC_FIRE_SYS_INT"
-			(at 375.666 48.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 372.11 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
-			(at 372.11 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "08329cb2-836f-4daf-979c-3ded302b7414")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR162")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
-		(at 372.11 161.29 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "97a9d164-649d-4c16-80ff-8a9d34f4af00")
-		(property "Reference" "#PWR164"
-			(at 368.3 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+23.3VDC_FIRE_SYS_INT"
-			(at 375.666 161.29 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 372.11 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
-			(at 372.11 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "071d1b9e-46d6-4add-892e-0d1345d3be13")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR164")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_SPDT")
 		(at 101.6 204.47 0)
 		(unit 1)
@@ -52591,168 +52546,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
-		(at 372.11 29.21 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a3c0def7-13ef-4c27-8106-b80c856d03c6")
-		(property "Reference" "#PWR161"
-			(at 368.3 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+23.3VDC_FIRE_SYS_INT"
-			(at 375.666 29.21 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 372.11 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
-			(at 372.11 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "693ae59c-3501-4e20-a603-6659355c8849")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR161")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
-		(at 369.57 78.74 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b1222209-02d6-4ece-b758-3634ce8fb150")
-		(property "Reference" "#PWR157"
-			(at 365.76 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+23.3VDC_FIRE_SYS_INT"
-			(at 373.126 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 369.57 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 369.57 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
-			(at 369.57 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "10b70005-c3e8-4f75-9fc8-9544d227c9ed")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR157")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Relay:MiRelay_SIP-HV1Axx")
 		(at 85.09 209.55 90)
 		(mirror x)
@@ -52766,6 +52559,7 @@
 		(uuid "bc5d7ef0-b78d-41d7-9d38-f0259fd8e2b6")
 		(property "Reference" "K?"
 			(at 81.28 218.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52776,7 +52570,8 @@
 			)
 		)
 		(property "Value" "MiRelay_SIP-HV1Axx"
-			(at 83.82 218.44 0)
+			(at 71.12 212.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52836,6 +52631,86 @@
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
 					(reference "K?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS")
+		(at 372.11 142.24 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf4ec4ef-87e5-49eb-8aa5-0efb3ee0ead7")
+		(property "Reference" "#PWR083"
+			(at 368.3 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+23.3VDC_ALL_INTERLOCKS"
+			(at 375.666 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 372.11 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 372.11 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+			(at 372.11 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa6cba55-a27e-4db4-b796-bd9d9ce771c0")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -52914,6 +52789,166 @@
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
 					(reference "#PWR179")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS")
+		(at 372.11 161.29 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c94838d3-4c6f-4ed1-bbb9-d65378204263")
+		(property "Reference" "#PWR084"
+			(at 368.3 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+23.3VDC_ALL_INTERLOCKS"
+			(at 375.666 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 372.11 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 372.11 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+			(at 372.11 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "094f558a-90f1-4811-8927-7a135e61d4b2")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS")
+		(at 372.11 48.26 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d961fc95-4f8e-4b90-b52e-ef8804976352")
+		(property "Reference" "#PWR087"
+			(at 368.3 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+23.3VDC_ALL_INTERLOCKS"
+			(at 375.666 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 372.11 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 372.11 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+			(at 372.11 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60143660-a92f-48e8-a31f-f65f2101e5b2")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -53012,87 +53047,6 @@
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
 					(reference "SW12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_FIRE_SYS_INT")
-		(at 383.54 121.92 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dcc3343a-469c-4074-833d-a4ae8e5fa241")
-		(property "Reference" "#PWR166"
-			(at 379.73 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+23.3VDC_FIRE_SYS_INT"
-			(at 387.096 121.92 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 383.54 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 383.54 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FIRE_SYS_INT\""
-			(at 383.54 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "24789b88-6360-4ed6-9f42-134bc62c49a8")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR166")
 					(unit 1)
 				)
 			)
@@ -53595,6 +53549,86 @@
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
 					(reference "CB3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS")
+		(at 372.11 175.26 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ef6c9a7b-f76d-4014-9ce5-249580584368")
+		(property "Reference" "#PWR086"
+			(at 368.3 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+23.3VDC_ALL_INTERLOCKS"
+			(at 375.666 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 372.11 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 372.11 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+			(at 372.11 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "71cbb021-83f5-4e98-aceb-cc99902f9547")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
