@@ -430,7 +430,7 @@
         "uuid": "46b3abaf-addb-4cb1-944c-2dd36cb95e54"
       }
     ],
-    "used_designators": "#FLG9-12,#FLG16-19,#PWR3-7,#PWR27-28,#PWR30-33,#PWR50,#PWR59-76,#PWR78-79,#PWR82-84,#PWR86-95,#PWR101-105,#PWR107-108,#PWR119-127,#PWR129,#PWR195,#PWR197,#PWR204-238,A1,BT1-2,C1,C9-10,C15-24,C27-35,D4,D6,D8-9,D14-16,D19-21,D35-39,D41-45,D48-52,F5-7,J2-3,J5-7,J9-10,J20,K1-2,PS3,Q10-14,Q28-32,R3-5,R7-9,R11-16,R18,R21-46,R63-69,RL1,SW1,SW15-16,TH6-9,U2,U4,U11,U14,U19-20",
+    "used_designators": "#FLG9-12,#FLG16-21,#PWR3-11,#PWR27-28,#PWR30-43,#PWR50,#PWR59-84,#PWR86-97,#PWR99-108,#PWR114-115,#PWR119-127,#PWR129,#PWR157-158,#PWR160-166,#PWR191-260,A1,BT1-2,C1,C9-10,C13-24,C27-35,D3-21,D35-39,D41-93,F5-7,J2-7,J9-10,J17-21,J23,K1-3,PS2-3,Q10-14,Q28-32,R1,R3-5,R7-18,R20-46,R62-133,RL1,SW1,SW15-16,T1,T3-10,TH3-9,U2-4,U7-12,U14,U19-25",
     "variants": []
   },
   "sheets": [
@@ -449,6 +449,74 @@
     [
       "82f48db0-5f1c-43ce-99a5-83b8fa9b1531",
       "OLD Schematic"
+    ],
+    [
+      "1a765a26-7609-4ce3-b4c9-c4c8198fc151",
+      "Solenoid Enable Circuit 1"
+    ],
+    [
+      "259691d9-b0f9-45db-a137-32d27f69836a",
+      "Solenoid Enable Circuit 2"
+    ],
+    [
+      "5d2245c2-3271-4389-8509-484678e19122",
+      "Solenoid Enable Circuit 3"
+    ],
+    [
+      "e3e36fc6-5c06-48df-a53b-812dc4ea266a",
+      "Solenoid Enable Circuit 4"
+    ],
+    [
+      "fa3dd42d-9b70-4464-9d56-bcdb7459112e",
+      "Solenoid Enable Circuit 5"
+    ],
+    [
+      "a9e7e896-098f-4c6e-a420-339de24ab1af",
+      "Solenoid Enable Circuit 6"
+    ],
+    [
+      "2fbdb74c-7d00-4640-87c4-0550156e047a",
+      "Solenoid Enable Circuit 7"
+    ],
+    [
+      "8ed528f3-4c99-4098-b388-18f9a77d0c6c",
+      "Solenoid Enable Circuit 8"
+    ],
+    [
+      "35042c12-cc1e-4801-a6b2-d99cc1a845e2",
+      "SAS Enable Circuit"
+    ],
+    [
+      "c34b18fb-89be-466a-96dc-b5daca24dc6b",
+      "Status Inputs 1"
+    ],
+    [
+      "44255cf4-53fa-496c-9890-4962391bf913",
+      "Status Inputs 2"
+    ],
+    [
+      "3396d5af-6322-4e57-90f9-7b8947b230e6",
+      "Status Inputs 3"
+    ],
+    [
+      "31dd59ac-b594-4fc8-a98e-80fe6b6e7c9f",
+      "Status Inputs 4"
+    ],
+    [
+      "1ed8bf78-9902-4994-a296-975c9c22e984",
+      "Status Inputs 5"
+    ],
+    [
+      "a0fce5be-3ca4-450d-a71a-0d8abdb10863",
+      "Status Inputs 6"
+    ],
+    [
+      "6403e54d-ce77-499d-949c-d8bd62f5b846",
+      "Status Inputs 7"
+    ],
+    [
+      "5be88dcd-b80d-4c94-b84b-1c75b78e2c00",
+      "Status Inputs 8"
     ]
   ],
   "text_variables": {},

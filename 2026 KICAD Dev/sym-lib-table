@@ -23,4 +23,5 @@
 	(lib (name "MODBUS Transmitter 3.3V bus and MCU side") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ISO1410DWR") (options "") (descr ""))
 	(lib (name "3.3k resistor") (type "KiCad") (uri "${KIPRJMOD}/Libraries/RC1206FR_073K3L") (options "") (descr ""))
 	(lib (name "1k resistor 1/10 watt") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ERJ_2RKF1001X") (options "") (descr ""))
+	(lib (name "7.5 k resistor") (type "KiCad") (uri "${KIPRJMOD}/Libraries/CRCW08057K50FKEA") (options "") (descr ""))
 )

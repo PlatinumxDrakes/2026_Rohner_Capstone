@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "+24VDC_FUSED"
+	(symbol "+23.3VDC_FUSED"
 		(power global)
 		(pin_numbers
 			(hide yes)
@@ -14,7 +14,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "#PWR"
 			(at 0 -3.81 0)
@@ -27,7 +27,7 @@
 				)
 			)
 		)
-		(property "Value" "+24VDC_FUSED"
+		(property "Value" "+23.3VDC_FUSED"
 			(at 0 3.556 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59,7 +59,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24VDC_FUSED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FUSED\""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81,7 +81,7 @@
 				)
 			)
 		)
-		(symbol "+24VDC_FUSED_0_1"
+		(symbol "+23.3VDC_FUSED_0_1"
 			(polyline
 				(pts
 					(xy -0.762 1.27) (xy 0 2.54)
@@ -119,7 +119,7 @@
 				)
 			)
 		)
-		(symbol "+24VDC_FUSED_1_1"
+		(symbol "+23.3VDC_FUSED_1_1"
 			(pin power_in line
 				(at 0 0 90)
 				(length 0)
