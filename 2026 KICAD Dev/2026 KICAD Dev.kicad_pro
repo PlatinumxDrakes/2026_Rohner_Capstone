@@ -418,6 +418,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -430,7 +438,7 @@
         "uuid": "46b3abaf-addb-4cb1-944c-2dd36cb95e54"
       }
     ],
-    "used_designators": "#FLG9-12,#FLG16-22,#PWR1-11,#PWR27-28,#PWR30-44,#PWR50,#PWR59-97,#PWR99-132,#PWR151-154,#PWR157-158,#PWR160-167,#PWR179-180,#PWR190-290,A1,BT1-2,C1-4,C9-24,C27-35,CB3-5,D1,D3-21,D35-94,F5-8,F21-32,J1-7,J9-10,J17-23,K1-3,LA1,M6-9,PS1-3,Q10-14,Q28-34,R1-46,R62-138,RL1,RN1-3,RV4-6,SW1,SW3-4,SW11,SW13-17,T1-10,TH1-9,U1-15,U19-25",
+    "used_designators": "#FLG1-5,#FLG9-12,#FLG16-22,#PWR1-12,#PWR27-28,#PWR30-44,#PWR50,#PWR59-97,#PWR99-132,#PWR150-154,#PWR157-158,#PWR160-167,#PWR179-180,#PWR190-290,A1,BT1-2,C1-4,C9-24,C27-35,CB3-5,D1,D3-21,D35-94,F5-8,F21-32,J1-7,J9-10,J17-23,K1-3,LA1,M6-9,PS1-3,Q10-14,Q28-34,R1-46,R62-138,RL1,RN1-3,RV4-6,SW1,SW3-4,SW10-11,SW13-17,T1-10,TH1-9,U1-15,U19-25",
     "variants": []
   },
   "sheets": [
