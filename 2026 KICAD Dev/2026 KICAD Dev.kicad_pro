@@ -285,8 +285,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -430,7 +430,7 @@
         "uuid": "46b3abaf-addb-4cb1-944c-2dd36cb95e54"
       }
     ],
-    "used_designators": "#FLG9-12,#FLG16-21,#PWR3-11,#PWR27-28,#PWR30-43,#PWR50,#PWR59-84,#PWR86-97,#PWR99-108,#PWR114-115,#PWR119-127,#PWR129,#PWR157-158,#PWR160-166,#PWR191-260,A1,BT1-2,C1,C9-10,C13-24,C27-35,D3-21,D35-39,D41-93,F5-7,J2-7,J9-10,J17-21,J23,K1-3,PS2-3,Q10-14,Q28-32,R1,R3-5,R7-18,R20-46,R62-133,RL1,SW1,SW15-16,T1,T3-10,TH3-9,U2-4,U7-12,U14,U19-25",
+    "used_designators": "R1,R3-46,R62-138,#FLG9-12,#FLG16-22,J1-7,J9-10,J17-23,T1-10,#PWR1-11,#PWR27-28,#PWR30-44,#PWR50,#PWR59-97,#PWR99-129,#PWR151-154,#PWR157-158,#PWR160-167,#PWR179-180,#PWR190-290,BT1-2,D1,D3-21,D35-94,A1,C1-4,C9-24,C27-35,RV4-6,F5-8,F21-32,K1-3,PS1-3,Q10-14,Q28-34,RL1,SW1,SW3-4,SW11,SW13-17,TH1-9,U1-15,U19-25,RN1-3,CB3-5,M6-9,LA1",
     "variants": []
   },
   "sheets": [
@@ -439,84 +439,84 @@
       "Root"
     ],
     [
-      "1bd95a32-5334-4d46-a6ac-8b75d8285080",
-      "MCU and Power"
+      "a2a8fbd8-7d00-45a8-9499-6d943ae47cb0",
+      "3.3V Fused Power Circuit"
     ],
     [
-      "fadee438-6352-4e28-b835-2dda7d715959",
-      "Field Connections"
+      "e581e8e8-1332-4267-92c1-ea5a6096c49d",
+      "MODBUS Transmitter Circuit"
     ],
     [
-      "82f48db0-5f1c-43ce-99a5-83b8fa9b1531",
-      "OLD Schematic"
-    ],
-    [
-      "1a765a26-7609-4ce3-b4c9-c4c8198fc151",
-      "Solenoid Enable Circuit 1"
-    ],
-    [
-      "259691d9-b0f9-45db-a137-32d27f69836a",
-      "Solenoid Enable Circuit 2"
-    ],
-    [
-      "5d2245c2-3271-4389-8509-484678e19122",
-      "Solenoid Enable Circuit 3"
-    ],
-    [
-      "e3e36fc6-5c06-48df-a53b-812dc4ea266a",
-      "Solenoid Enable Circuit 4"
-    ],
-    [
-      "fa3dd42d-9b70-4464-9d56-bcdb7459112e",
-      "Solenoid Enable Circuit 5"
-    ],
-    [
-      "a9e7e896-098f-4c6e-a420-339de24ab1af",
-      "Solenoid Enable Circuit 6"
-    ],
-    [
-      "2fbdb74c-7d00-4640-87c4-0550156e047a",
-      "Solenoid Enable Circuit 7"
-    ],
-    [
-      "8ed528f3-4c99-4098-b388-18f9a77d0c6c",
-      "Solenoid Enable Circuit 8"
-    ],
-    [
-      "35042c12-cc1e-4801-a6b2-d99cc1a845e2",
+      "b0802d01-e8ee-44e3-b722-5903ebf9cfc2",
       "SAS Enable Circuit"
     ],
     [
-      "c34b18fb-89be-466a-96dc-b5daca24dc6b",
+      "54581c69-4a0c-4b20-8d01-60ed0c845825",
+      "Solenoid Enable Circuit 1"
+    ],
+    [
+      "b7fb4b61-f395-4a6c-8d73-58e2b6a362db",
+      "Solenoid Enable Circuit 2"
+    ],
+    [
+      "5b287494-a861-4459-ab3a-56b447223a0f",
+      "Solenoid Enable Circuit 3"
+    ],
+    [
+      "fcca536b-af97-48b2-882b-2832f5597a93",
+      "Solenoid Enable Circuit 4"
+    ],
+    [
+      "d3f452a1-5706-494e-b030-c7550cacea06",
+      "Solenoid Enable Circuit 5"
+    ],
+    [
+      "de602dd2-665f-4a3b-a665-23f443d145dc",
+      "Solenoid Enable Circuit 6"
+    ],
+    [
+      "4468e762-5ecf-449b-bcf6-2ed517132ad2",
+      "Solenoid Enable Circuit 7"
+    ],
+    [
+      "4694a00a-5fed-4bed-91f2-88356061e2bd",
+      "Solenoid Enable Circuit 8"
+    ],
+    [
+      "81bf6aa3-13de-4859-ad21-ccaaa342104b",
       "Status Inputs 1"
     ],
     [
-      "44255cf4-53fa-496c-9890-4962391bf913",
+      "09d78457-e25e-4b45-b5c4-2bf131cf09bc",
       "Status Inputs 2"
     ],
     [
-      "3396d5af-6322-4e57-90f9-7b8947b230e6",
+      "b38b6bb1-646a-40bb-b66e-743c999a78ac",
       "Status Inputs 3"
     ],
     [
-      "31dd59ac-b594-4fc8-a98e-80fe6b6e7c9f",
+      "808dce6b-c5e3-4782-a3af-55de3b8e5524",
       "Status Inputs 4"
     ],
     [
-      "1ed8bf78-9902-4994-a296-975c9c22e984",
+      "6a6c537a-7150-4552-aac6-182d07976856",
       "Status Inputs 5"
     ],
     [
-      "a0fce5be-3ca4-450d-a71a-0d8abdb10863",
+      "421fa27b-839b-4a5f-af89-3b2677a77667",
       "Status Inputs 6"
     ],
     [
-      "6403e54d-ce77-499d-949c-d8bd62f5b846",
+      "5dcb2150-d977-45c8-88a7-89c39b583368",
       "Status Inputs 7"
     ],
     [
-      "5be88dcd-b80d-4c94-b84b-1c75b78e2c00",
+      "408a6210-7351-4f78-acff-0edaba5d74a3",
       "Status Inputs 8"
+    ],
+    [
+      "9cbf26ba-5747-46b9-af2c-e2a93c225964",
+      "VFD Enable Circuit"
     ]
   ],
   "text_variables": {},

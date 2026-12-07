@@ -24,4 +24,6 @@
 	(lib (name "3.3k resistor") (type "KiCad") (uri "${KIPRJMOD}/Libraries/RC1206FR_073K3L") (options "") (descr ""))
 	(lib (name "1k resistor 1/10 watt") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ERJ_2RKF1001X") (options "") (descr ""))
 	(lib (name "7.5 k resistor") (type "KiCad") (uri "${KIPRJMOD}/Libraries/CRCW08057K50FKEA") (options "") (descr ""))
+	(lib (name "10k resistor array") (type "KiCad") (uri "${KIPRJMOD}/Libraries/EXB_2HV103JV") (options "") (descr ""))
+	(lib (name "ABP2MDAN010ND2A3XX") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ABP2MDAN010ND2A3XX/ABP2MDAN010ND2A3XX.kicad_sym") (options "") (descr ""))
 )
