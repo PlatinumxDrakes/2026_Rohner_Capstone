@@ -28,7 +28,36 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "label_dangling|330200|863600|21c5d32e-8ba9-4fbf-a3ea-d3e052f51221|00000000-0000-0000-0000-000000000000|/46b3abaf-addb-4cb1-944c-2dd36cb95e54||",
+        ""
+      ],
+      [
+        "label_dangling|330200|889000|7831b2cc-c561-47d1-936e-30bbd9c29c2d|00000000-0000-0000-0000-000000000000|/46b3abaf-addb-4cb1-944c-2dd36cb95e54||",
+        ""
+      ],
+      [
+        "label_dangling|355600|1295400|abf1d0f0-2037-4ba1-b0e6-8e9071e29ec1|00000000-0000-0000-0000-000000000000|/46b3abaf-addb-4cb1-944c-2dd36cb95e54||",
+        ""
+      ],
+      [
+        "label_dangling|355600|1320800|0e0fc230-5dc0-4225-b769-b55b407fd9b7|00000000-0000-0000-0000-000000000000|/46b3abaf-addb-4cb1-944c-2dd36cb95e54||",
+        ""
+      ],
+      [
+        "lib_symbol_issues|558800|1549400|26b539dc-6248-4a6c-a695-fb2f10e0329c|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "no_connect_connected|152400|279400|d43ef539-ae56-4e66-b9ad-8de428861ae8|a85e2139-f693-4da3-a5fa-ce15c897eb60|/46b3abaf-addb-4cb1-944c-2dd36cb95e54|/46b3abaf-addb-4cb1-944c-2dd36cb95e54|",
+        ""
+      ],
+      [
+        "pin_to_pin|1371600|812800|ac876c45-1943-42c7-bffd-73e079ec132d|50d611fa-f43d-43c0-82dd-47b61df636ca|/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d|/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d|/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -285,8 +314,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -438,7 +467,7 @@
         "uuid": "46b3abaf-addb-4cb1-944c-2dd36cb95e54"
       }
     ],
-    "used_designators": "#FLG1-5,#FLG9-12,#FLG16-22,#PWR1-12,#PWR27-28,#PWR30-44,#PWR50,#PWR59-97,#PWR99-132,#PWR150-154,#PWR157-158,#PWR160-167,#PWR179-180,#PWR190-290,A1,BT1-2,C1-4,C9-24,C27-35,CB3-5,D1,D3-21,D35-94,F5-8,F21-32,J1-7,J9-10,J17-23,K1-3,LA1,M6-9,PS1-3,Q10-14,Q28-34,R1-46,R62-138,RL1,RN1-3,RV4-6,SW1,SW3-4,SW10-11,SW13-17,T1-10,TH1-9,U1-15,U19-25",
+    "used_designators": "R1-46,R62-138,#FLG1-6,#FLG9-12,#FLG16-22,T1-10,#PWR1-12,#PWR27-28,#PWR30-44,#PWR50,#PWR59-97,#PWR99-132,#PWR150-158,#PWR160-167,#PWR179-180,#PWR190-290,BT1-2,D1-21,D35-94,A1,C1-4,C9-24,C27-35,CB3-5,F5-8,F21-32,RV4-6,J1-7,J9-10,J17-23,K1-3,LA1,M6-9,PS1-3,Q10-14,Q28-34,RL1,RN1-3,SW1,SW3-4,SW10-11,SW13-17,TH1-9,U1-15,U19-25",
     "variants": []
   },
   "sheets": [
