@@ -2835,8 +2835,8 @@
 		)
 	)
 	(rectangle
-		(start 227.33 67.31)
-		(end 91.44 113.03)
+		(start 91.44 66.04)
+		(end 227.33 113.03)
 		(stroke
 			(width 0)
 			(type dash)
@@ -2848,7 +2848,7 @@
 	)
 	(text "Solenoid Outputs - Circuit Repeated For each Solenoid"
 		(exclude_from_sim no)
-		(at 91.44 67.31 0)
+		(at 91.44 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3816,36 +3816,36 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/4468e762-5ecf-449b-bcf6-2ed517132ad2"
-					(reference "U20")
-					(unit 1)
+					(reference "U5")
+					(unit 3)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/4694a00a-5fed-4bed-91f2-88356061e2bd"
-					(reference "U21")
-					(unit 1)
+					(reference "U5")
+					(unit 4)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/54581c69-4a0c-4b20-8d01-60ed0c845825"
 					(reference "U7")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/5b287494-a861-4459-ab3a-56b447223a0f"
-					(reference "U9")
-					(unit 1)
+					(reference "U7")
+					(unit 3)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b7fb4b61-f395-4a6c-8d73-58e2b6a362db"
-					(reference "U8")
-					(unit 1)
+					(reference "U7")
+					(unit 2)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/d3f452a1-5706-494e-b030-c7550cacea06"
-					(reference "U12")
+					(reference "U5")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/de602dd2-665f-4a3b-a665-23f443d145dc"
-					(reference "U19")
-					(unit 1)
+					(reference "U5")
+					(unit 2)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/fcca536b-af97-48b2-882b-2832f5597a93"
-					(reference "U10")
-					(unit 1)
+					(reference "U7")
+					(unit 4)
 				)
 			)
 		)

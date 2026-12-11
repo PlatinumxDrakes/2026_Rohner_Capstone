@@ -1646,7 +1646,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Isolator:TLP291-4"
+		(symbol "Isolator:PC817"
+			(pin_names
+				(offset 1.016)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1663,7 +1666,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "TLP291-4"
+			(property "Value" "PC817"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1674,7 +1677,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_SO:SOIC-16_4.55x10.3mm_P1.27mm"
+			(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
 				(at -5.08 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1687,7 +1690,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=12858&prodName=TLP291-4"
+			(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1699,7 +1702,7 @@
 					(justify left)
 				)
 			)
-			(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
+			(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1710,7 +1713,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "NPN DC Quad Optocoupler"
+			(property "ki_keywords" "NPN DC Optocoupler"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1721,7 +1724,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOIC*4.55x10.3mm*P1.27mm*"
+			(property "ki_fp_filters" "DIP*W7.62mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1732,7 +1735,7 @@
 					)
 				)
 			)
-			(symbol "TLP291-4_0_1"
+			(symbol "PC817_0_1"
 				(rectangle
 					(start -5.08 3.81)
 					(end 5.08 -3.81)
@@ -1746,7 +1749,7 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 2.54) (xy -2.54 2.54) (xy -2.54 0.635)
+						(xy -5.08 2.54) (xy -2.54 2.54) (xy -2.54 -0.635)
 					)
 					(stroke
 						(width 0)
@@ -1770,7 +1773,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 0.635) (xy -2.54 -2.54) (xy -5.08 -2.54)
+						(xy -2.54 -0.635) (xy -2.54 -2.54) (xy -5.08 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -1889,7 +1892,7 @@
 					)
 				)
 			)
-			(symbol "TLP291-4_1_1"
+			(symbol "PC817_1_1"
 				(pin passive line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -1936,44 +1939,6 @@
 							)
 						)
 					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TLP291-4_2_1"
-				(pin passive line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
 					(number "3"
 						(effects
 							(font
@@ -1983,7 +1948,7 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 -2.54 0)
+					(at 7.62 2.54 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1993,190 +1958,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TLP291-4_3_1"
-				(pin passive line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TLP291-4_4_1"
-				(pin passive line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2727,133 +2508,6 @@
 			(justify right)
 		)
 		(uuid "6778b081-699c-407a-98c8-c0f29a48abc2")
-	)
-	(symbol
-		(lib_id "Isolator:TLP291-4")
-		(at 179.07 95.25 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1e167e99-dc71-44ce-b03f-ad02bee6bf9d")
-		(property "Reference" "U23"
-			(at 184.15 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TLP291-4"
-			(at 179.07 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-16_4.55x10.3mm_P1.27mm"
-			(at 184.15 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=12858&prodName=TLP291-4"
-			(at 179.07 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
-			(at 179.07 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "c9fb0179-ca7d-4662-9458-7d95a42aa9b0")
-		)
-		(pin "11"
-			(uuid "a4970973-da2b-4d78-a0b5-8df328887250")
-		)
-		(pin "1"
-			(uuid "58dae350-4e32-43ad-ad19-3c1006efc769")
-		)
-		(pin "10"
-			(uuid "cc06e6cc-76bb-4471-b0ea-69cb6602cca0")
-		)
-		(pin "13"
-			(uuid "c5f737a5-9a89-4ce4-b436-fb4d0d763d60")
-		)
-		(pin "5"
-			(uuid "0150274d-2dd4-4880-a46f-14fd7e43582d")
-		)
-		(pin "7"
-			(uuid "6fdd4194-2e76-4c5e-a752-f4bc0ea1d27d")
-		)
-		(pin "2"
-			(uuid "145699fa-a9bd-4b08-9a96-66dc8faefe4f")
-		)
-		(pin "8"
-			(uuid "a83a1838-49d2-4a5e-a3ef-427eb931e66e")
-		)
-		(pin "4"
-			(uuid "b6403683-02a1-43ff-8911-517daf514996")
-		)
-		(pin "9"
-			(uuid "1f0d7ba0-2506-4bd1-afbc-e56f79108748")
-		)
-		(pin "15"
-			(uuid "bea90c6b-f2ed-482b-89ab-58f682653af5")
-		)
-		(pin "14"
-			(uuid "148ce7bf-be28-45fa-8226-59f7485446f0")
-		)
-		(pin "16"
-			(uuid "7a7f6669-fccf-492e-84d2-d018e270c9d0")
-		)
-		(pin "12"
-			(uuid "f574f720-545a-43b2-8a26-0b0cbdd9ed4c")
-		)
-		(pin "6"
-			(uuid "46892c2e-8dc0-4d2d-8dca-467f7eb8f550")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/8babd0cb-9080-477e-bb53-9f344c1f7856"
-					(reference "U23")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Custom Power symbols:+23.3VDC_FUSED")
@@ -3972,6 +3626,96 @@
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/8babd0cb-9080-477e-bb53-9f344c1f7856"
 					(reference "R110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Isolator:PC817")
+		(at 179.07 95.25 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b52c39e7-8c78-4ef3-9016-3c9a341a60b4")
+		(property "Reference" "U12"
+			(at 179.07 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PC817"
+			(at 179.07 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
+			(at 184.15 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
+			(at 179.07 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
+			(at 179.07 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e4e14c4-b202-431d-a4b0-31bbebd8b2d8")
+		)
+		(pin "4"
+			(uuid "409f853b-8724-4849-a617-afc127adbed9")
+		)
+		(pin "2"
+			(uuid "312b1be4-e5b7-4d7f-b221-77a1277f0fa6")
+		)
+		(pin "3"
+			(uuid "402bd19a-2f97-40bb-bb79-b46dd131f771")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/8babd0cb-9080-477e-bb53-9f344c1f7856"
+					(reference "U12")
 					(unit 1)
 				)
 			)

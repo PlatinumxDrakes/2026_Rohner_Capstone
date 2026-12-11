@@ -409,12 +409,180 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_max",
+          "name": "D_max",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_min",
+          "name": "D_min",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_nom",
+          "name": "D_nom",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_max",
+          "name": "E_max",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_min",
+          "name": "E_min",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_nom",
+          "name": "E_nom",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L1_max",
+          "name": "L1_max",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L1_min",
+          "name": "L1_min",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L1_nom",
+          "name": "L1_nom",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_max",
+          "name": "L_max",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_min",
+          "name": "L_min",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_nom",
+          "name": "L_nom",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "A_nom",
+          "name": "A_nom",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "A_min",
+          "name": "A_min",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "A_max",
+          "name": "A_max",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -467,7 +635,7 @@
         "uuid": "46b3abaf-addb-4cb1-944c-2dd36cb95e54"
       }
     ],
-    "used_designators": "#FLG1-6,#FLG9-12,#FLG16-22,#PWR1-12,#PWR27-28,#PWR30-44,#PWR50,#PWR59-97,#PWR99-132,#PWR150-158,#PWR160-167,#PWR179-180,#PWR190-290,A1,BT1-2,C1-4,C9-24,C27-35,CB3-5,D1-21,D35-94,F5-8,F21-32,J1-7,J9-10,J17-23,K1-3,LA1,M6-9,PS1-3,Q10-14,Q28-34,R1-46,R62-138,RL1,RN1-3,RV4-6,SW1,SW3-4,SW10-11,SW13-17,T1-10,TH1-9,U1-15,U19-25",
+    "used_designators": "#FLG1-6,#FLG9-12,#FLG16-22,#PWR1-44,#PWR50,#PWR59-97,#PWR99-132,#PWR150-158,#PWR160-167,#PWR179-180,#PWR190-308,A1,BT1-2,C1-4,C9-24,C27-35,CB3-5,D1-21,D35-104,F5-8,F21-32,J1-7,J9-10,J17-23,K1-3,LA1,M6-9,PS1-3,Q10-16,Q28-34,R1-46,R62-147,RL1,RN1-3,RV4-6,SW1,SW3-4,SW10-11,SW13-17,T1-11,TH1-9,U1-27",
     "variants": []
   },
   "sheets": [
@@ -477,7 +645,7 @@
     ],
     [
       "a2a8fbd8-7d00-45a8-9499-6d943ae47cb0",
-      "3.3V Fused Power Circuit"
+      "3.3V Fused Circuit & Interlock Indicator"
     ],
     [
       "e581e8e8-1332-4267-92c1-ea5a6096c49d",
@@ -554,6 +722,14 @@
     [
       "408a6210-7351-4f78-acff-0edaba5d74a3",
       "Status Inputs 8"
+    ],
+    [
+      "8babd0cb-9080-477e-bb53-9f344c1f7856",
+      "MCU Verification Enable Circuit"
+    ],
+    [
+      "2056862c-dc6c-4fb1-9a35-c14c1f2a9430",
+      "Solenoid Status Circuit"
     ]
   ],
   "text_variables": {},
