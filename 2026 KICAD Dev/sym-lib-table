@@ -26,4 +26,6 @@
 	(lib (name "7.5 k resistor") (type "KiCad") (uri "${KIPRJMOD}/Libraries/CRCW08057K50FKEA") (options "") (descr ""))
 	(lib (name "10k resistor array") (type "KiCad") (uri "${KIPRJMOD}/Libraries/EXB_2HV103JV") (options "") (descr ""))
 	(lib (name "ABP2MDAN010ND2A3XX") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ABP2MDAN010ND2A3XX/ABP2MDAN010ND2A3XX.kicad_sym") (options "") (descr ""))
+	(lib (name "16 terminal Block 395943016") (type "KiCad") (uri "${KIPRJMOD}/Libraries/395943016") (options "") (descr ""))
+	(lib (name "8 Pin Terminal Block") (type "KiCad") (uri "${KIPRJMOD}/Libraries/1935226") (options "") (descr ""))
 )

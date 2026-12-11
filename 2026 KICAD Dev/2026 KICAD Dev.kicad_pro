@@ -635,7 +635,7 @@
         "uuid": "46b3abaf-addb-4cb1-944c-2dd36cb95e54"
       }
     ],
-    "used_designators": "#FLG1-6,#FLG9-12,#FLG16-22,#PWR1-44,#PWR50,#PWR59-97,#PWR99-132,#PWR150-158,#PWR160-167,#PWR179-180,#PWR190-308,A1,BT1-2,C1-4,C9-24,C27-35,CB3-5,D1-21,D35-104,F5-8,F21-32,J1-7,J9-10,J17-23,K1-3,LA1,M6-9,PS1-3,Q10-16,Q28-34,R1-46,R62-147,RL1,RN1-3,RV4-6,SW1,SW3-4,SW10-11,SW13-17,T1-11,TH1-9,U1-27",
+    "used_designators": "#FLG1-6,#FLG9-12,#FLG16-22,#PWR1-44,#PWR50,#PWR59-97,#PWR99-132,#PWR150-158,#PWR160-167,#PWR179-180,#PWR190-308,A1,BT1-2,C1-4,C9-24,C27-35,CB3-5,D1-21,D35-104,F5-8,F21-32,J1-13,J17-23,K1-3,LA1,M6-9,PS1-3,Q10-16,Q28-34,R1-46,R62-147,RL1,RN1-3,RV4-6,SW1,SW3-4,SW10-11,SW13-17,T1-11,TH1-9,U1-27",
     "variants": []
   },
   "sheets": [
@@ -658,6 +658,14 @@
     [
       "9cbf26ba-5747-46b9-af2c-e2a93c225964",
       "VFD Enable Circuit"
+    ],
+    [
+      "2056862c-dc6c-4fb1-9a35-c14c1f2a9430",
+      "Solenoid Status Circuit"
+    ],
+    [
+      "8babd0cb-9080-477e-bb53-9f344c1f7856",
+      "MCU Verification Enable Circuit"
     ],
     [
       "54581c69-4a0c-4b20-8d01-60ed0c845825",
@@ -692,10 +700,6 @@
       "Solenoid Enable Circuit 8"
     ],
     [
-      "81bf6aa3-13de-4859-ad21-ccaaa342104b",
-      "Status Inputs 1"
-    ],
-    [
       "09d78457-e25e-4b45-b5c4-2bf131cf09bc",
       "Status Inputs 2"
     ],
@@ -704,32 +708,28 @@
       "Status Inputs 3"
     ],
     [
-      "808dce6b-c5e3-4782-a3af-55de3b8e5524",
-      "Status Inputs 4"
-    ],
-    [
-      "6a6c537a-7150-4552-aac6-182d07976856",
-      "Status Inputs 5"
-    ],
-    [
-      "421fa27b-839b-4a5f-af89-3b2677a77667",
-      "Status Inputs 6"
-    ],
-    [
-      "5dcb2150-d977-45c8-88a7-89c39b583368",
-      "Status Inputs 7"
-    ],
-    [
-      "408a6210-7351-4f78-acff-0edaba5d74a3",
+      "ee680c98-c3ae-4cc2-aa98-0f6729ef1f7e",
       "Status Inputs 8"
     ],
     [
-      "8babd0cb-9080-477e-bb53-9f344c1f7856",
-      "MCU Verification Enable Circuit"
+      "81bf6aa3-13de-4859-ad21-ccaaa342104b",
+      "Status Inputs 1"
     ],
     [
-      "2056862c-dc6c-4fb1-9a35-c14c1f2a9430",
-      "Solenoid Status Circuit"
+      "6a6c537a-7150-4552-aac6-182d07976856",
+      "Status Inputs 4"
+    ],
+    [
+      "421fa27b-839b-4a5f-af89-3b2677a77667",
+      "Status Inputs 5"
+    ],
+    [
+      "5dcb2150-d977-45c8-88a7-89c39b583368",
+      "Status Inputs 6"
+    ],
+    [
+      "408a6210-7351-4f78-acff-0edaba5d74a3",
+      "Status Inputs 7"
     ]
   ],
   "text_variables": {},
