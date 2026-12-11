@@ -314,8 +314,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -467,7 +467,7 @@
         "uuid": "46b3abaf-addb-4cb1-944c-2dd36cb95e54"
       }
     ],
-    "used_designators": "R1-46,R62-138,#FLG1-6,#FLG9-12,#FLG16-22,T1-10,#PWR1-12,#PWR27-28,#PWR30-44,#PWR50,#PWR59-97,#PWR99-132,#PWR150-158,#PWR160-167,#PWR179-180,#PWR190-290,BT1-2,D1-21,D35-94,A1,C1-4,C9-24,C27-35,CB3-5,F5-8,F21-32,RV4-6,J1-7,J9-10,J17-23,K1-3,LA1,M6-9,PS1-3,Q10-14,Q28-34,RL1,RN1-3,SW1,SW3-4,SW10-11,SW13-17,TH1-9,U1-15,U19-25",
+    "used_designators": "#FLG1-6,#FLG9-12,#FLG16-22,#PWR1-12,#PWR27-28,#PWR30-44,#PWR50,#PWR59-97,#PWR99-132,#PWR150-158,#PWR160-167,#PWR179-180,#PWR190-308,A1,BT1-2,C1-4,C9-24,C27-35,CB3-5,D1-21,D35-104,F5-8,F21-32,J1-7,J9-10,J17-23,K1-3,LA1,M6-9,PS1-3,Q10-16,Q28-34,R1-46,R62-145,RL1,RN1-3,RV4-6,SW1,SW3-4,SW10-11,SW13-17,T1-11,TH1-9,U1-15,U17-25",
     "variants": []
   },
   "sheets": [
@@ -477,7 +477,7 @@
     ],
     [
       "a2a8fbd8-7d00-45a8-9499-6d943ae47cb0",
-      "3.3V Fused Power Circuit"
+      "3.3V Fused Circuit & Interlock Indicator"
     ],
     [
       "e581e8e8-1332-4267-92c1-ea5a6096c49d",
@@ -554,6 +554,14 @@
     [
       "408a6210-7351-4f78-acff-0edaba5d74a3",
       "Status Inputs 8"
+    ],
+    [
+      "8babd0cb-9080-477e-bb53-9f344c1f7856",
+      "MCU Verification Enable Circuit"
+    ],
+    [
+      "2056862c-dc6c-4fb1-9a35-c14c1f2a9430",
+      "Solenoid Status Circuit"
     ]
   ],
   "text_variables": {},
