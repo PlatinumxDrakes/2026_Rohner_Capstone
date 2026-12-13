@@ -5522,8 +5522,8 @@
 		(uuid "2c276b7d-a2a4-4abf-b3e0-37bb2d418cdf")
 	)
 	(rectangle
-		(start 68.58 58.42)
-		(end 218.44 129.54)
+		(start 218.44 58.42)
+		(end 68.58 129.54)
 		(stroke
 			(width 0)
 			(type dash)
@@ -5558,12 +5558,12 @@
 	)
 	(text "MODBUS ISOLATED BUS 3.3V AND ISOLATES TRANSMITTER"
 		(exclude_from_sim no)
-		(at 68.58 58.42 0)
+		(at 218.44 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "6a659c52-7e75-4ba6-ab36-bfbd7e91cb53")
 	)
@@ -5601,8 +5601,8 @@
 	)
 	(text_box "Configure the J4 jumper based on the device's position on the RS-485 bus:\n\n• Bus Ends (Terminated - 120 Ω): \nJumper Pins 2-3\n\n• Intermediate Nodes (Unterminated): \nJumper Pins 1-2"
 		(exclude_from_sim no)
-		(at 193.04 58.6508 0)
-		(size 25.4 26.4392)
+		(at 93.98 58.6508 0)
+		(size -25.4 26.4392)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -5615,7 +5615,7 @@
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left top)
+			(justify right top)
 		)
 		(uuid "76b77ca7-c45f-401f-86b3-a1af2fc229ff")
 	)
@@ -5680,13 +5680,13 @@
 		(uuid "b747c9d3-598f-4d92-8bff-240b41956a42")
 	)
 	(junction
-		(at 142.24 116.84)
+		(at 144.78 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "01180ca8-b2d8-44cd-8fa4-b65d9423d7f3")
 	)
 	(junction
-		(at 90.17 106.68)
+		(at 196.85 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "057b1495-bee3-4b9d-8013-9c2501294cca")
@@ -5710,13 +5710,13 @@
 		(uuid "14858263-cf23-4a53-8377-5607d55f64ce")
 	)
 	(junction
-		(at 139.7 71.12)
+		(at 147.32 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "22e61c71-7361-4195-a49d-6824e019424b")
 	)
 	(junction
-		(at 172.72 125.73)
+		(at 114.3 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "32d7b643-ed9e-4535-92a1-f81ed25ba21f")
@@ -5734,19 +5734,19 @@
 		(uuid "40ead964-b336-446d-a910-e27b230e631e")
 	)
 	(junction
-		(at 128.27 116.84)
+		(at 158.75 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5937a9ac-12cb-45d4-9c9e-0862a7675c4f")
 	)
 	(junction
-		(at 172.72 106.68)
+		(at 114.3 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "599a0c24-94e4-4ada-8d36-50fca6a02b43")
 	)
 	(junction
-		(at 81.28 71.12)
+		(at 205.74 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5adeeb68-8f87-4894-b68c-335e515b802e")
@@ -5788,7 +5788,7 @@
 		(uuid "79dba13e-dda3-4034-bfea-c07a92374a2d")
 	)
 	(junction
-		(at 139.7 81.28)
+		(at 147.32 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "81d5cd69-30fc-42ca-8745-fb74115b99f3")
@@ -5806,7 +5806,7 @@
 		(uuid "9c0aed22-16f7-4ef7-8686-d860ab7cbce0")
 	)
 	(junction
-		(at 128.27 121.92)
+		(at 158.75 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9c0decad-b93d-4eda-9446-ceab172029ed")
@@ -5824,7 +5824,7 @@
 		(uuid "a224be4f-b889-4c61-b158-b6b52f71e650")
 	)
 	(junction
-		(at 81.28 78.74)
+		(at 205.74 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a3d94d7d-22e1-43e4-bb8e-9fe60d9f0f46")
@@ -5848,13 +5848,13 @@
 		(uuid "abfbef41-0937-43e5-9013-b71435bc9133")
 	)
 	(junction
-		(at 148.59 106.68)
+		(at 138.43 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bd41129d-01ac-4607-ac93-c84ff8e00715")
 	)
 	(junction
-		(at 160.02 96.52)
+		(at 127 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c211edaa-46d1-46b2-9d2b-5c90c0dcad42")
@@ -5956,7 +5956,7 @@
 		(uuid "2459147f-9a60-4e6a-9072-f38ceacb215d")
 	)
 	(no_connect
-		(at 151.13 119.38)
+		(at 135.89 119.38)
 		(uuid "25bc60cb-dff7-4166-87d3-d3c906bd331c")
 	)
 	(no_connect
@@ -6057,7 +6057,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 71.12) (xy 160.02 71.12)
+			(xy 147.32 71.12) (xy 127 71.12)
 		)
 		(stroke
 			(width 0)
@@ -6177,7 +6177,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 125.73) (xy 172.72 124.46)
+			(xy 114.3 125.73) (xy 114.3 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6217,7 +6217,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 101.6) (xy 127 101.6)
+			(xy 157.48 101.6) (xy 160.02 101.6)
 		)
 		(stroke
 			(width 0)
@@ -6227,7 +6227,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 81.28) (xy 139.7 81.28)
+			(xy 149.86 81.28) (xy 147.32 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6247,7 +6247,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 116.84) (xy 132.08 116.84)
+			(xy 158.75 116.84) (xy 154.94 116.84)
 		)
 		(stroke
 			(width 0)
@@ -6257,7 +6257,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.865 106.68) (xy 193.04 106.68)
+			(xy 97.155 106.68) (xy 93.98 106.68)
 		)
 		(stroke
 			(width 0)
@@ -6307,7 +6307,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 68.58) (xy 160.02 68.58)
+			(xy 124.46 68.58) (xy 127 68.58)
 		)
 		(stroke
 			(width 0)
@@ -6337,7 +6337,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 71.12) (xy 160.02 96.52)
+			(xy 127 71.12) (xy 127 96.52)
 		)
 		(stroke
 			(width 0)
@@ -6357,7 +6357,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 88.9) (xy 91.44 88.9)
+			(xy 198.12 88.9) (xy 195.58 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6417,7 +6417,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 106.68) (xy 182.245 106.68)
+			(xy 138.43 106.68) (xy 104.775 106.68)
 		)
 		(stroke
 			(width 0)
@@ -6447,7 +6447,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 107.95) (xy 148.59 106.68)
+			(xy 138.43 107.95) (xy 138.43 106.68)
 		)
 		(stroke
 			(width 0)
@@ -6457,7 +6457,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 104.14) (xy 90.17 104.14)
+			(xy 195.58 104.14) (xy 196.85 104.14)
 		)
 		(stroke
 			(width 0)
@@ -6557,7 +6557,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 96.52) (xy 160.02 96.52)
+			(xy 124.46 96.52) (xy 127 96.52)
 		)
 		(stroke
 			(width 0)
@@ -6577,7 +6577,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 106.68) (xy 148.59 106.68)
+			(xy 160.02 106.68) (xy 138.43 106.68)
 		)
 		(stroke
 			(width 0)
@@ -6587,7 +6587,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 116.84) (xy 128.27 119.38)
+			(xy 158.75 116.84) (xy 158.75 119.38)
 		)
 		(stroke
 			(width 0)
@@ -6617,7 +6617,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 109.22) (xy 127 109.22)
+			(xy 144.78 109.22) (xy 160.02 109.22)
 		)
 		(stroke
 			(width 0)
@@ -6637,7 +6637,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 119.38) (xy 127 119.38)
+			(xy 158.75 119.38) (xy 160.02 119.38)
 		)
 		(stroke
 			(width 0)
@@ -6657,7 +6657,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 96.52) (xy 172.72 96.52)
+			(xy 116.84 96.52) (xy 114.3 96.52)
 		)
 		(stroke
 			(width 0)
@@ -6687,7 +6687,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 71.12) (xy 101.6 71.12)
+			(xy 208.28 71.12) (xy 185.42 71.12)
 		)
 		(stroke
 			(width 0)
@@ -6717,7 +6717,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 71.12) (xy 139.7 72.39)
+			(xy 147.32 71.12) (xy 147.32 72.39)
 		)
 		(stroke
 			(width 0)
@@ -6727,7 +6727,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 80.01) (xy 139.7 81.28)
+			(xy 147.32 80.01) (xy 147.32 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6737,7 +6737,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 115.57) (xy 193.04 115.57)
+			(xy 110.49 115.57) (xy 93.98 115.57)
 		)
 		(stroke
 			(width 0)
@@ -6787,7 +6787,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 116.84) (xy 146.05 116.84)
+			(xy 144.78 116.84) (xy 140.97 116.84)
 		)
 		(stroke
 			(width 0)
@@ -6817,7 +6817,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 124.46) (xy 127 124.46)
+			(xy 158.75 124.46) (xy 160.02 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6907,7 +6907,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 106.68) (xy 90.17 106.68)
+			(xy 198.12 106.68) (xy 196.85 106.68)
 		)
 		(stroke
 			(width 0)
@@ -6937,7 +6937,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 68.58) (xy 139.7 68.58)
+			(xy 144.78 68.58) (xy 147.32 68.58)
 		)
 		(stroke
 			(width 0)
@@ -6967,7 +6967,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 91.44) (xy 129.54 93.98)
+			(xy 157.48 91.44) (xy 157.48 93.98)
 		)
 		(stroke
 			(width 0)
@@ -6997,7 +6997,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 115.57) (xy 148.59 119.38)
+			(xy 138.43 115.57) (xy 138.43 119.38)
 		)
 		(stroke
 			(width 0)
@@ -7007,7 +7007,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 78.74) (xy 99.06 78.74)
+			(xy 208.28 78.74) (xy 187.96 78.74)
 		)
 		(stroke
 			(width 0)
@@ -7097,7 +7097,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 76.2) (xy 101.6 76.2)
+			(xy 187.96 76.2) (xy 185.42 76.2)
 		)
 		(stroke
 			(width 0)
@@ -7127,7 +7127,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 127) (xy 172.72 127)
+			(xy 144.78 127) (xy 114.3 127)
 		)
 		(stroke
 			(width 0)
@@ -7167,7 +7167,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 116.84) (xy 127 116.84)
+			(xy 158.75 116.84) (xy 160.02 116.84)
 		)
 		(stroke
 			(width 0)
@@ -7247,7 +7247,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 127) (xy 172.72 125.73)
+			(xy 114.3 127) (xy 114.3 125.73)
 		)
 		(stroke
 			(width 0)
@@ -7267,7 +7267,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 106.68) (xy 91.44 106.68)
+			(xy 196.85 106.68) (xy 195.58 106.68)
 		)
 		(stroke
 			(width 0)
@@ -7277,7 +7277,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 121.92) (xy 128.27 124.46)
+			(xy 158.75 121.92) (xy 158.75 124.46)
 		)
 		(stroke
 			(width 0)
@@ -7307,7 +7307,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 96.52) (xy 160.02 96.52)
+			(xy 160.02 96.52) (xy 127 96.52)
 		)
 		(stroke
 			(width 0)
@@ -7337,7 +7337,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 68.58) (xy 152.4 68.58)
+			(xy 137.16 68.58) (xy 134.62 68.58)
 		)
 		(stroke
 			(width 0)
@@ -7357,7 +7357,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 71.12) (xy 139.7 71.12)
+			(xy 149.86 71.12) (xy 147.32 71.12)
 		)
 		(stroke
 			(width 0)
@@ -7387,7 +7387,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 104.14) (xy 90.17 106.68)
+			(xy 196.85 104.14) (xy 196.85 106.68)
 		)
 		(stroke
 			(width 0)
@@ -7397,7 +7397,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 125.73) (xy 182.88 125.73)
+			(xy 114.3 125.73) (xy 104.14 125.73)
 		)
 		(stroke
 			(width 0)
@@ -7407,7 +7407,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 121.92) (xy 132.08 121.92)
+			(xy 158.75 121.92) (xy 154.94 121.92)
 		)
 		(stroke
 			(width 0)
@@ -7437,7 +7437,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 88.9) (xy 81.28 88.9)
+			(xy 208.28 88.9) (xy 205.74 88.9)
 		)
 		(stroke
 			(width 0)
@@ -7457,7 +7457,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 95.25) (xy 210.82 95.25)
+			(xy 78.74 95.25) (xy 76.2 95.25)
 		)
 		(stroke
 			(width 0)
@@ -7467,7 +7467,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 68.58) (xy 139.7 71.12)
+			(xy 147.32 68.58) (xy 147.32 71.12)
 		)
 		(stroke
 			(width 0)
@@ -7527,7 +7527,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 78.74) (xy 99.06 76.2)
+			(xy 187.96 78.74) (xy 187.96 76.2)
 		)
 		(stroke
 			(width 0)
@@ -7537,7 +7537,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 121.92) (xy 127 121.92)
+			(xy 158.75 121.92) (xy 160.02 121.92)
 		)
 		(stroke
 			(width 0)
@@ -7587,7 +7587,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 116.84) (xy 146.05 119.38)
+			(xy 140.97 116.84) (xy 140.97 119.38)
 		)
 		(stroke
 			(width 0)
@@ -7607,7 +7607,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 93.98) (xy 127 93.98)
+			(xy 157.48 93.98) (xy 160.02 93.98)
 		)
 		(stroke
 			(width 0)
@@ -7617,7 +7617,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 81.28) (xy 142.24 81.28)
+			(xy 147.32 81.28) (xy 144.78 81.28)
 		)
 		(stroke
 			(width 0)
@@ -7657,7 +7657,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 95.25) (xy 200.66 95.25)
+			(xy 88.9 95.25) (xy 86.36 95.25)
 		)
 		(stroke
 			(width 0)
@@ -7747,7 +7747,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 125.73) (xy 193.04 125.73)
+			(xy 96.52 125.73) (xy 93.98 125.73)
 		)
 		(stroke
 			(width 0)
@@ -7797,7 +7797,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 109.22) (xy 142.24 127)
+			(xy 144.78 109.22) (xy 144.78 127)
 		)
 		(stroke
 			(width 0)
@@ -7827,7 +7827,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 101.6) (xy 91.44 101.6)
+			(xy 198.12 101.6) (xy 195.58 101.6)
 		)
 		(stroke
 			(width 0)
@@ -8405,67 +8405,67 @@
 	)
 	(hierarchical_label "MODBUS_A_EXT_SIGNAL"
 		(shape bidirectional)
-		(at 193.04 106.68 0)
+		(at 93.98 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "2b46afb4-899c-4ef6-9ffb-6c5a7a573fda")
 	)
 	(hierarchical_label "MODBUS_RW"
 		(shape input)
-		(at 88.9 106.68 180)
+		(at 198.12 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "3a4d2cf1-e1f6-49dd-8577-5a0cc700e2cb")
 	)
 	(hierarchical_label "MODBUS_B_EXT_SIGNAL"
 		(shape bidirectional)
-		(at 193.04 125.73 0)
+		(at 93.98 125.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "4005bcc1-bd96-4fa8-84a8-a5fcea090919")
 	)
 	(hierarchical_label "MODBUS_RW"
 		(shape input)
-		(at 198.12 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "44c82a87-ae2d-4929-bf4b-90e2d165f33e")
-	)
-	(hierarchical_label "USART1_RX"
-		(shape output)
-		(at 129.54 101.6 0)
+		(at 88.9 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "6a3735f1-9ecf-4c1d-b4c3-16e020cd4047")
+		(uuid "44c82a87-ae2d-4929-bf4b-90e2d165f33e")
 	)
-	(hierarchical_label "USART1_TX"
-		(shape input)
-		(at 88.9 101.6 180)
+	(hierarchical_label "USART1_RX"
+		(shape output)
+		(at 157.48 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
+		)
+		(uuid "6a3735f1-9ecf-4c1d-b4c3-16e020cd4047")
+	)
+	(hierarchical_label "USART1_TX"
+		(shape input)
+		(at 198.12 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
 		)
 		(uuid "c8a04c2b-cf62-4133-b122-cd2c9be48f91")
 	)
@@ -8490,7 +8490,8 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 210.82 95.25 90)
+		(at 76.2 95.25 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8501,7 +8502,7 @@
 		(fields_autoplaced yes)
 		(uuid "09055798-3e7f-4fc4-9637-052264ec0002")
 		(property "Reference" "#PWR063"
-			(at 217.17 95.25 0)
+			(at 69.85 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8512,7 +8513,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 214.63 95.25 0)
+			(at 72.39 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8522,7 +8523,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 95.25 0)
+			(at 76.2 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8533,7 +8534,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 95.25 0)
+			(at 76.2 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8544,7 +8545,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 210.82 95.25 0)
+			(at 76.2 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8555,11 +8556,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "93e7db81-1b94-4d9e-8b42-d8ccb111905b")
+			(uuid "1ae22ad6-13af-403e-b940-6c7b759bdbb9")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR063")
 					(unit 1)
 				)
@@ -8569,7 +8570,8 @@
 	(symbol
 		(lib_name "PH1-03-UA_1")
 		(lib_id "3 pin male for saddle jumper:PH1-03-UA")
-		(at 148.59 124.46 270)
+		(at 138.43 124.46 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8580,7 +8582,7 @@
 		(fields_autoplaced yes)
 		(uuid "097d032b-e73c-4b9d-845f-cee8bd1562a3")
 		(property "Reference" "J11"
-			(at 153.67 123.1899 90)
+			(at 133.35 123.1899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8591,7 +8593,7 @@
 			)
 		)
 		(property "Value" "PH1-03-UA"
-			(at 153.67 125.7299 90)
+			(at 133.35 125.7299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8602,7 +8604,7 @@
 			)
 		)
 		(property "Footprint" "CONN_PH1-03-UA_ADM"
-			(at 148.59 124.46 0)
+			(at 138.43 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8614,7 +8616,7 @@
 			)
 		)
 		(property "Datasheet" "PH1-03-UA"
-			(at 148.59 124.46 0)
+			(at 138.43 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8626,7 +8628,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148.59 124.46 0)
+			(at 138.43 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8637,17 +8639,17 @@
 			)
 		)
 		(pin "2"
-			(uuid "ec5d452c-8a2d-43d7-a80a-ce8cb374d33f")
+			(uuid "0c2727c3-dbb8-4b2e-8dfc-d98dead1c137")
 		)
 		(pin "1"
-			(uuid "23d3b675-68c8-4f98-b6f8-d58181ad5d70")
+			(uuid "9515e9f1-2c38-4dd4-946f-8ea82cefdd2c")
 		)
 		(pin "3"
-			(uuid "8063c70a-9b18-4023-b664-576dc6dc0e59")
+			(uuid "0af5cfef-b7a5-4a31-911f-4248365fbea9")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "J11")
 					(unit 1)
 				)
@@ -8772,14 +8774,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "1015a156-cb78-42c0-b67e-937809525942")
+			(uuid "ca99c1c8-cbd0-4cad-b7dc-0adfd5052689")
 		)
 		(pin "1"
-			(uuid "7baac878-fb14-4e0b-8a38-db7dd560c0c7")
+			(uuid "d3c4349a-32fa-4de7-8336-1036e3a78187")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "R24")
 					(unit 1)
 				)
@@ -8853,11 +8855,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "b3ef6c6d-d6af-4ff3-8340-a537161836c6")
+			(uuid "41160d72-b0c9-483a-abad-9c5f7bd88625")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR090")
 					(unit 1)
 				)
@@ -8932,11 +8934,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "5ad6a5cf-638c-45da-8d6a-c27ae60048d6")
+			(uuid "a9d32af8-6ee7-4600-9253-4670df119126")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR080")
 					(unit 1)
 				)
@@ -8945,7 +8947,8 @@
 	)
 	(symbol
 		(lib_id "0.1µF:CL21B104KBCNNNC")
-		(at 166.37 96.52 90)
+		(at 120.65 96.52 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8956,7 +8959,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d6d3f6c-7ca6-4ee2-9c12-4961e6f07c46")
 		(property "Reference" "C18"
-			(at 166.37 87.63 90)
+			(at 120.65 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8966,7 +8969,7 @@
 			)
 		)
 		(property "Value" "0.1 µF"
-			(at 166.37 90.17 90)
+			(at 120.65 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8976,7 +8979,7 @@
 			)
 		)
 		(property "Footprint" "CL21B104KBCNNNC:CAPC2012X95N"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8988,7 +8991,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/CL21B104KBCNNNC_Samsung_Electro-Mechanics.pdf"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9000,7 +9003,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 50V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9012,7 +9015,7 @@
 			)
 		)
 		(property "A_max" "0.95"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9024,7 +9027,7 @@
 			)
 		)
 		(property "A_min" "0.95"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9036,7 +9039,7 @@
 			)
 		)
 		(property "A_nom" "0.95"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9048,7 +9051,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/CL21B104KBCNNNC_Samsung_Electro-Mechanics.pdf"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9060,7 +9063,7 @@
 			)
 		)
 		(property "D_max" "2.1"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9072,7 +9075,7 @@
 			)
 		)
 		(property "D_min" "1.9"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9084,7 +9087,7 @@
 			)
 		)
 		(property "D_nom" "2.0"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9096,7 +9099,7 @@
 			)
 		)
 		(property "E_max" "1.35"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9108,7 +9111,7 @@
 			)
 		)
 		(property "E_min" "1.15"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9120,7 +9123,7 @@
 			)
 		)
 		(property "E_nom" "1.25"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9132,7 +9135,7 @@
 			)
 		)
 		(property "L1_max" "0.7"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9144,7 +9147,7 @@
 			)
 		)
 		(property "L1_min" "0.2"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9156,7 +9159,7 @@
 			)
 		)
 		(property "L1_nom" "0.5"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9168,7 +9171,7 @@
 			)
 		)
 		(property "L_max" "0.7"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9180,7 +9183,7 @@
 			)
 		)
 		(property "L_min" "0.2"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9192,7 +9195,7 @@
 			)
 		)
 		(property "L_nom" "0.5"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9204,7 +9207,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9216,7 +9219,7 @@
 			)
 		)
 		(property "MPN" "CL21B104KBCNNNC"
-			(at 166.37 92.71 90)
+			(at 120.65 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9226,7 +9229,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/CL21B104KBCNNNC/Samsung/view-part/"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9238,7 +9241,7 @@
 			)
 		)
 		(property "STANDARD" "IPC 7351B"
-			(at 177.8 96.774 0)
+			(at 109.22 96.774 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9250,14 +9253,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "61855fe2-60e5-41df-ac7b-bd74a602506a")
+			(uuid "59a51526-3b83-4ee1-959e-80be7e14bba0")
 		)
 		(pin "1"
-			(uuid "1303a628-e1b3-4264-bba9-1f1f869f294c")
+			(uuid "38f717d7-5eeb-4833-b70b-446b0e4e447b")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C18")
 					(unit 1)
 				)
@@ -9380,14 +9383,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "2e48f855-52ac-4b7e-b1f9-15a460a415af")
+			(uuid "83997623-93fc-4a66-9258-5a08d432b6cf")
 		)
 		(pin "1"
-			(uuid "1d6a55c7-ac32-4c2a-818e-794f206d6139")
+			(uuid "5065df3a-6789-4c1d-ab7d-9b44bef54d2a")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "TH5")
 					(unit 1)
 				)
@@ -9396,7 +9399,8 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 78.74 71.12 90)
+		(at 208.28 71.12 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9407,7 +9411,7 @@
 		(fields_autoplaced yes)
 		(uuid "297d7e86-db47-4025-a251-3c87cb9f306b")
 		(property "Reference" "#PWR052"
-			(at 82.55 71.12 0)
+			(at 204.47 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9418,7 +9422,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 74.93 71.1199 90)
+			(at 212.09 71.1199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9429,7 +9433,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 71.12 0)
+			(at 208.28 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9440,7 +9444,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 71.12 0)
+			(at 208.28 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9451,7 +9455,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 78.74 71.12 0)
+			(at 208.28 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9462,11 +9466,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "5d533e46-45be-420b-ab3f-2a7db6260525")
+			(uuid "b829f27e-3fbe-4a4a-975c-b4d0b7b227e0")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR052")
 					(unit 1)
 				)
@@ -9475,7 +9479,8 @@
 	)
 	(symbol
 		(lib_id "0.1µF:CL21B104KBCNNNC")
-		(at 85.09 88.9 90)
+		(at 201.93 88.9 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9486,7 +9491,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a46174b-c24a-4ae9-8ac3-ffda2713651f")
 		(property "Reference" "C16"
-			(at 85.09 80.01 90)
+			(at 201.93 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9496,7 +9501,7 @@
 			)
 		)
 		(property "Value" "0.1 µF"
-			(at 85.09 82.55 90)
+			(at 201.93 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9506,7 +9511,7 @@
 			)
 		)
 		(property "Footprint" "CL21B104KBCNNNC:CAPC2012X95N"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9518,7 +9523,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/CL21B104KBCNNNC_Samsung_Electro-Mechanics.pdf"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9530,7 +9535,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 50V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9542,7 +9547,7 @@
 			)
 		)
 		(property "A_max" "0.95"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9554,7 +9559,7 @@
 			)
 		)
 		(property "A_min" "0.95"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9566,7 +9571,7 @@
 			)
 		)
 		(property "A_nom" "0.95"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9578,7 +9583,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/CL21B104KBCNNNC_Samsung_Electro-Mechanics.pdf"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9590,7 +9595,7 @@
 			)
 		)
 		(property "D_max" "2.1"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9602,7 +9607,7 @@
 			)
 		)
 		(property "D_min" "1.9"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9614,7 +9619,7 @@
 			)
 		)
 		(property "D_nom" "2.0"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9626,7 +9631,7 @@
 			)
 		)
 		(property "E_max" "1.35"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9638,7 +9643,7 @@
 			)
 		)
 		(property "E_min" "1.15"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9650,7 +9655,7 @@
 			)
 		)
 		(property "E_nom" "1.25"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9662,7 +9667,7 @@
 			)
 		)
 		(property "L1_max" "0.7"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9674,7 +9679,7 @@
 			)
 		)
 		(property "L1_min" "0.2"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9686,7 +9691,7 @@
 			)
 		)
 		(property "L1_nom" "0.5"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9698,7 +9703,7 @@
 			)
 		)
 		(property "L_max" "0.7"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9710,7 +9715,7 @@
 			)
 		)
 		(property "L_min" "0.2"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9722,7 +9727,7 @@
 			)
 		)
 		(property "L_nom" "0.5"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9734,7 +9739,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9746,7 +9751,7 @@
 			)
 		)
 		(property "MPN" "CL21B104KBCNNNC"
-			(at 85.09 85.09 90)
+			(at 201.93 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9756,7 +9761,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/CL21B104KBCNNNC/Samsung/view-part/"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9768,7 +9773,7 @@
 			)
 		)
 		(property "STANDARD" "IPC 7351B"
-			(at 96.52 89.154 0)
+			(at 190.5 89.154 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9780,14 +9785,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "fa5363cb-56ba-48df-914d-bfba83226b1b")
+			(uuid "e01def6f-6606-42e6-835d-ab3a794cc2ff")
 		)
 		(pin "2"
-			(uuid "9fb327ab-a2f9-407f-af5c-a8a8d4e71bfb")
+			(uuid "c2005ff7-6e7d-4b41-b75e-f5dfe8af903f")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C16")
 					(unit 1)
 				)
@@ -9862,11 +9867,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "d5a4c35c-8767-454a-9ba0-73d4d19c77e3")
+			(uuid "766f5e3a-709d-4e36-997c-e5d4177a3869")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR074")
 					(unit 1)
 				)
@@ -9941,11 +9946,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1a32bea-bdbc-49ff-abe2-eacd7b0a68f3")
+			(uuid "1bb7778e-4582-41c2-81f9-58168684d047")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR093")
 					(unit 1)
 				)
@@ -10020,11 +10025,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "197a3291-5fb3-4f54-b47f-f9c72d9ad9c4")
+			(uuid "bf4ca17f-5cb6-4d4e-b720-e1264904329a")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR086")
 					(unit 1)
 				)
@@ -10098,11 +10103,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "b029a56a-3c64-4408-84d5-7a0f6775644a")
+			(uuid "b31a080a-06b6-4db2-810e-b76ba94f1abe")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#FLG05")
 					(unit 1)
 				)
@@ -10177,11 +10182,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "bebb82f9-06a2-4686-b92e-2a4614505b9f")
+			(uuid "5b52ea67-e932-4032-aadc-1922ca6ae722")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR079")
 					(unit 1)
 				)
@@ -10256,11 +10261,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "b150faf1-f815-4bdc-be0c-1d03cd80b98d")
+			(uuid "59c5e7ab-2e38-4f36-a2f3-b306dd02b309")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR078")
 					(unit 1)
 				)
@@ -10335,11 +10340,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "70d793b5-8235-4706-ae44-45ee3273a43e")
+			(uuid "7055541f-2274-418f-acb4-9d57afae4bd4")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR067")
 					(unit 1)
 				)
@@ -10414,11 +10419,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "834b53f0-e2a3-45a4-9d11-9530834269bf")
+			(uuid "18ce1f82-b286-435e-89ca-2577a3b7eb1f")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR070")
 					(unit 1)
 				)
@@ -10543,14 +10548,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "06cd8808-b2c2-4812-a2f8-e6dadcbb52cb")
+			(uuid "d8f148c9-3944-4605-928b-fd13e46fc79c")
 		)
 		(pin "2"
-			(uuid "30109a0b-e94e-4ac5-9ca1-a018908d6ed7")
+			(uuid "c5f1ebd9-1622-4463-b125-a7cb96823c86")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C21")
 					(unit 1)
 				)
@@ -10675,14 +10680,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "d4a3fd2f-b6b3-479b-ac9a-3b8f83618788")
+			(uuid "62cf56a3-c871-4808-bcdf-5bc9e8f2527c")
 		)
 		(pin "1"
-			(uuid "8dcc8bbc-9eb5-4a77-8d2c-311f889ff770")
+			(uuid "ee5262b7-7fd5-46fb-8744-2db2079fe40a")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "R22")
 					(unit 1)
 				)
@@ -10756,11 +10761,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "ae2e1d42-b612-4648-ad42-2cfb17c0e13a")
+			(uuid "de7c7651-9350-4fa0-b0aa-a8954b7f6ac1")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR076")
 					(unit 1)
 				)
@@ -10835,11 +10840,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "38ca9e6a-1e72-40b7-969f-dac94262e384")
+			(uuid "b60d8621-ef9c-439c-b958-3ef3a3d58d9f")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR073")
 					(unit 1)
 				)
@@ -10962,14 +10967,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "6201c205-22cb-4a50-8778-c8486d7f0a89")
+			(uuid "81b3b7c6-d014-4e4e-99e4-7957da566e31")
 		)
 		(pin "1"
-			(uuid "6ec1cc2d-9017-4210-b649-38482094fd46")
+			(uuid "49def22a-edf0-4f7d-86d1-c9c56ec70d87")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "TH6")
 					(unit 1)
 				)
@@ -11044,11 +11049,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "880665a8-4457-406b-839d-9ad329d17cab")
+			(uuid "3d7ceec6-d0f9-4838-b7c6-334f3b769b6e")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR089")
 					(unit 1)
 				)
@@ -11364,14 +11369,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "24992a6e-7e9b-4540-8d54-9e5f8c83d9c4")
+			(uuid "1dffcb0e-bfab-4c49-b129-5fc5ef9d3a96")
 		)
 		(pin "1"
-			(uuid "299a2021-292d-4e29-86a7-29c6a1009e9b")
+			(uuid "8ec3cd23-e5cb-4b6d-81b0-d38252b076a3")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C26")
 					(unit 1)
 				)
@@ -11445,11 +11450,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "563082e9-0f69-4e86-8dad-d875464ce0f2")
+			(uuid "47f80a2d-17ee-4f92-81c6-85b04bab2097")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR092")
 					(unit 1)
 				)
@@ -11521,17 +11526,17 @@
 			)
 		)
 		(pin "2"
-			(uuid "8d88df5e-2aa2-49d0-86c3-3e5b4bc24c04")
+			(uuid "efa41445-dc1b-4a33-8d8f-a4a439166794")
 		)
 		(pin "3"
-			(uuid "6b337f84-1d3d-4032-8b96-214b7aca545a")
+			(uuid "6c671364-0815-48b1-bb09-a0c43e009f58")
 		)
 		(pin "1"
-			(uuid "d8e4bf6c-8ac0-484d-92ac-a7302f30d2d5")
+			(uuid "52124130-7357-4f69-80bb-f697e6a50f04")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "D18")
 					(unit 1)
 				)
@@ -11603,17 +11608,17 @@
 			)
 		)
 		(pin "2"
-			(uuid "d6b56d8a-3fa5-4105-a823-55e7e99570e0")
+			(uuid "b3977d30-8b3f-4fe0-8fbc-7f524b8a4169")
 		)
 		(pin "3"
-			(uuid "b7063cc8-e364-467b-947a-fe98f978b9ca")
+			(uuid "d20bcf52-6bb2-4422-9635-8da0ce265f31")
 		)
 		(pin "1"
-			(uuid "038926fb-e326-445f-a3fd-24495abfc9a6")
+			(uuid "92fb2ec8-8f7b-465e-82bc-b6c4b4b61eba")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "D17")
 					(unit 1)
 				)
@@ -11622,8 +11627,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 91.44 88.9 90)
-		(mirror x)
+		(at 195.58 88.9 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11633,7 +11637,7 @@
 		(dnp no)
 		(uuid "68f95f18-c39c-4611-9b9d-3af50211acb4")
 		(property "Reference" "#PWR055"
-			(at 97.79 88.9 0)
+			(at 189.23 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11644,7 +11648,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 94.615 88.9 0)
+			(at 192.405 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11654,7 +11658,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 88.9 0)
+			(at 195.58 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11665,7 +11669,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 88.9 0)
+			(at 195.58 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11676,7 +11680,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 91.44 88.9 0)
+			(at 195.58 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11687,11 +11691,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "cbb512be-4cd0-4b84-b4c2-a328b68001fa")
+			(uuid "353cf35e-929f-4896-81d6-b685cdd0e207")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR055")
 					(unit 1)
 				)
@@ -11700,7 +11704,8 @@
 	)
 	(symbol
 		(lib_id "power:GNDS")
-		(at 132.08 121.92 90)
+		(at 154.94 121.92 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11711,7 +11716,7 @@
 		(fields_autoplaced yes)
 		(uuid "6a98dcf5-7c68-4420-a8b6-0041bd07805e")
 		(property "Reference" "#PWR058"
-			(at 138.43 121.92 0)
+			(at 148.59 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11722,7 +11727,7 @@
 			)
 		)
 		(property "Value" "GNDS"
-			(at 135.89 121.9199 90)
+			(at 151.13 121.9199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11733,7 +11738,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 121.92 0)
+			(at 154.94 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11744,7 +11749,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 121.92 0)
+			(at 154.94 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11755,7 +11760,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
-			(at 132.08 121.92 0)
+			(at 154.94 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11766,11 +11771,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "0ec847cb-27e1-4a32-8dfc-20cf8b6a680d")
+			(uuid "f4172e11-5ea9-4111-8a2b-7c8e357dcd28")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR058")
 					(unit 1)
 				)
@@ -11844,11 +11849,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "21dbfc0e-9a63-4e57-916d-b7a9acfe4d79")
+			(uuid "f72bb96a-8f6f-466d-9178-83920e5490cb")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR075")
 					(unit 1)
 				)
@@ -11923,17 +11928,17 @@
 			)
 		)
 		(pin "2"
-			(uuid "4c3fb51d-4371-49a4-9653-adf5b9c93d44")
+			(uuid "d1245ddb-d0cd-46eb-8b1e-27b6aa8cb66e")
 		)
 		(pin "1"
-			(uuid "14cfc744-9c3e-4e77-b939-7beaa721c771")
+			(uuid "3fceafb4-0119-4a97-8773-90d6c54cf591")
 		)
 		(pin "3"
-			(uuid "5ef837b3-afd0-4e60-98ed-ddaec5c7d087")
+			(uuid "9249114a-32c0-4dd0-91fc-08dd30bad087")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "J12")
 					(unit 1)
 				)
@@ -12093,56 +12098,56 @@
 			)
 		)
 		(pin "5"
-			(uuid "7fab0063-37dd-4a76-af95-21f861547c36")
+			(uuid "0b58e33c-2418-4990-81d7-308b76c2c524")
 		)
 		(pin "7"
-			(uuid "8644dda0-3a2f-44e0-be17-89dddbd1eafe")
+			(uuid "980d6611-6814-464c-a766-253d3686f695")
 		)
 		(pin "4"
-			(uuid "2d7a49e9-7ff0-43c5-bbfd-68634d378cae")
+			(uuid "f6741f72-9907-46ee-8ef0-718483424cec")
 		)
 		(pin "1"
-			(uuid "82e109b0-9fcf-47dc-877a-c005f02363c6")
+			(uuid "8fc328ee-ebea-4990-b4e5-b00226c3dcdc")
 		)
 		(pin "3"
-			(uuid "35ccb055-9e58-40d8-a512-149ebe5fbc5f")
+			(uuid "70e12bd1-c03d-4a87-946c-9851376419fe")
 		)
 		(pin "2"
-			(uuid "2314139a-5ff0-4967-81a4-4d59b79a204e")
+			(uuid "3b625247-2d61-48e5-af42-dfb0fcdc77e0")
 		)
 		(pin "6"
-			(uuid "bb08e921-9a3a-40d6-8eeb-4186c842180e")
+			(uuid "f3b65937-27fa-40de-ac59-29fc1ec04168")
 		)
 		(pin "15"
-			(uuid "dab62a65-6b3c-46ce-a89b-d5eeff1fdd71")
+			(uuid "a540b4dd-a678-46c8-8da3-2b95c448e6da")
 		)
 		(pin "16"
-			(uuid "f11f83fb-4822-4f1a-8ef2-53a3b36b0bef")
+			(uuid "c18ea9fa-2373-48f5-b123-0c8318bbba06")
 		)
 		(pin "9"
-			(uuid "3a243d1b-58d1-40d0-85a0-91780a8887f2")
+			(uuid "0877dff6-9e85-4a97-87de-511f4dcf2998")
 		)
 		(pin "14"
-			(uuid "f99de7cd-29a7-4c7a-9cd7-18d541746e93")
+			(uuid "f0c3dd5e-912d-4bab-a9bf-104918f27b0e")
 		)
 		(pin "11"
-			(uuid "85cd692e-b696-4c6f-8879-b2c66c7f842b")
+			(uuid "ee02d240-dedb-4f57-8dda-0da0e0802eab")
 		)
 		(pin "12"
-			(uuid "209ea2e2-f476-4728-a181-94a4b09d2a28")
+			(uuid "06b2447f-541d-40c4-a1bb-e3278f6ca088")
 		)
 		(pin "10"
-			(uuid "5bf94a85-4a70-4a21-9de2-bb4eb6e3d3a1")
+			(uuid "63467829-3a35-4aa8-8122-dd14bcf0ca86")
 		)
 		(pin "13"
-			(uuid "55cf616a-d875-419f-9144-a9451cbd7eed")
+			(uuid "33880244-03c1-4e79-ad58-9cfba5f4b323")
 		)
 		(pin "8"
-			(uuid "4439a7de-45fd-43a9-9a95-37e0ab1a2af6")
+			(uuid "671c8f30-b561-46fe-b70d-9d932f52130e")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "U8")
 					(unit 1)
 				)
@@ -12218,56 +12223,56 @@
 			)
 		)
 		(pin "12"
-			(uuid "6d738705-f515-4a77-b019-1b708ae96cb4")
+			(uuid "bf22d816-47b5-4d83-8e38-b181982fa7fe")
 		)
 		(pin "11"
-			(uuid "5e399058-455f-4c5e-b84c-4eb6d1a8a889")
+			(uuid "2a3e3674-0e0f-417b-b915-e85c7834cd53")
 		)
 		(pin "7"
-			(uuid "7744e518-b8ce-4b87-9ca4-710517e20c1f")
+			(uuid "6e2bff01-8034-4370-9d6c-178a9bd3b09a")
 		)
 		(pin "16"
-			(uuid "6954db17-08c8-4ed4-8ea8-14886cabaefb")
+			(uuid "92306dae-56cc-4614-912c-f345214b7499")
 		)
 		(pin "14"
-			(uuid "9df7a20a-76af-4ac0-9e08-529bfbfd812c")
+			(uuid "0e00fdb0-69ff-4a8e-9fdb-dec2e2707d1d")
 		)
 		(pin "15"
-			(uuid "047c3cef-cc3e-42a1-b7e5-d070f854891f")
+			(uuid "46ffd420-2ffe-4e00-b87f-64c4a4999115")
 		)
 		(pin "9"
-			(uuid "8137a9c4-04ea-40d5-af38-4dc499c7a825")
+			(uuid "66cb3622-010e-40de-a254-af43ba6a0143")
 		)
 		(pin "2"
-			(uuid "0155d213-eabe-429f-b860-4c37a02b6e96")
+			(uuid "ea1fac3f-04a4-4990-a12a-43f67ba300d1")
 		)
 		(pin "1"
-			(uuid "890e9ffa-f3db-4485-9758-4bb6a1f104a4")
+			(uuid "d0ee1909-1da1-4777-88bd-0689bd161e9c")
 		)
 		(pin "3"
-			(uuid "c7c7b4b3-6285-4de8-8d76-03652b9dc379")
+			(uuid "4a9debbc-6e56-420e-be97-9ed4117d2b88")
 		)
 		(pin "13"
-			(uuid "d765eadd-3b18-4cae-b0e8-34640fc9c625")
+			(uuid "30f4a9c9-04af-4373-baee-11a175d01564")
 		)
 		(pin "6"
-			(uuid "4d9f87da-40d0-4923-88bd-587cbfaabb85")
+			(uuid "b1660afa-e8ca-46b3-9a1e-49ccfb9b4cb0")
 		)
 		(pin "5"
-			(uuid "82c50ff7-69d1-4ef0-9d2e-51f20942861d")
+			(uuid "96630206-3c2d-4763-9196-c652cb730d85")
 		)
 		(pin "4"
-			(uuid "29c580ca-8a81-4bbd-ac69-014cb2116603")
+			(uuid "df8c59e1-a0ac-4664-8456-11553a0562f1")
 		)
 		(pin "8"
-			(uuid "3fae6386-dbf3-4d3f-9a1a-9426b4e6347b")
+			(uuid "36f96d0b-17bb-4ac8-9bd1-349f6da9390b")
 		)
 		(pin "10"
-			(uuid "d1690c53-80fa-4000-b31d-eca9caa0ec7e")
+			(uuid "11bf5f5c-87c0-4b41-838d-7d70a8ed289f")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "U9")
 					(unit 1)
 				)
@@ -12276,7 +12281,8 @@
 	)
 	(symbol
 		(lib_id "MODBUS Transmitter 3.3V bus and MCU side:ISO1410DWR")
-		(at 109.22 106.68 0)
+		(at 177.8 106.68 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12287,7 +12293,7 @@
 		(fields_autoplaced yes)
 		(uuid "74789960-1c11-4046-a415-e06905afb30c")
 		(property "Reference" "U6"
-			(at 109.22 86.36 0)
+			(at 177.8 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12297,7 +12303,7 @@
 			)
 		)
 		(property "Value" "ISO1410DWR"
-			(at 109.22 88.9 0)
+			(at 177.8 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12307,7 +12313,7 @@
 			)
 		)
 		(property "Footprint" "ISO1410DWR:SOIC127P1030X265-16N"
-			(at 109.22 106.68 0)
+			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12319,7 +12325,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/iso1410"
-			(at 109.22 106.68 0)
+			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12331,7 +12337,7 @@
 			)
 		)
 		(property "Description" "EMC protected, 500-Kbps, half-duplex, 5-kVrms isolated RS-485 & RS-422 transceiver"
-			(at 109.22 106.68 0)
+			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12343,7 +12349,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "http://www.ti.com/lit/gpn/iso1410"
-			(at 109.22 106.68 0)
+			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12355,7 +12361,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Texas Instruments"
-			(at 109.22 106.68 0)
+			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12367,7 +12373,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "2.65mm"
-			(at 109.22 106.68 0)
+			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12379,7 +12385,7 @@
 			)
 		)
 		(property "MPN" "ISO1410DWR"
-			(at 109.22 106.68 0)
+			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12391,7 +12397,7 @@
 			)
 		)
 		(property "PARTREV" "H"
-			(at 109.22 106.68 0)
+			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12403,7 +12409,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/ISO1410DWR/Texas+Instruments/view-part/"
-			(at 109.22 106.68 0)
+			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12415,7 +12421,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 109.22 106.68 0)
+			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12427,56 +12433,56 @@
 			)
 		)
 		(pin "5"
-			(uuid "bf6437be-09d1-44f4-aeaf-3e005fba259e")
+			(uuid "bcd92615-6e83-4f9d-9d42-c866eb7b02c7")
 		)
 		(pin "7"
-			(uuid "57bd5c76-4745-48ba-a3f3-23ae259b1bed")
+			(uuid "9c0c18fb-6850-4cdd-ab80-b79ccf5c4d40")
 		)
 		(pin "4"
-			(uuid "257d325a-85de-46e6-aaf0-fd229456a0f2")
+			(uuid "617dd439-1ee7-411c-92bc-c7e1f3631661")
 		)
 		(pin "1"
-			(uuid "5f29d77e-c1ca-4a1f-8def-6c38f27532b9")
+			(uuid "45a22087-b382-48e7-a5be-a74e4d5c8fd6")
 		)
 		(pin "3"
-			(uuid "f8fc3ac9-b346-441c-b30f-c7c43418b318")
+			(uuid "2bd1a7e0-3fc3-490f-8c39-6912a7435f08")
 		)
 		(pin "2"
-			(uuid "ef0d84ed-7790-4522-9518-eacaef1b88cf")
+			(uuid "1d69caff-7d06-487f-824a-964da104657b")
 		)
 		(pin "6"
-			(uuid "432705fb-7629-4a6b-8699-6d412cabe630")
+			(uuid "a08124e4-67a3-4a3d-8600-994f5524ec0c")
 		)
 		(pin "15"
-			(uuid "bc710ac5-a083-462a-862c-830cd8b70e9d")
+			(uuid "63028930-757b-4065-ad61-840a592ef1d0")
 		)
 		(pin "16"
-			(uuid "a0de7358-25bf-4f94-bf36-6180c17e4aca")
+			(uuid "de02d313-fdee-438f-b875-42545d2493ba")
 		)
 		(pin "9"
-			(uuid "d72dd0cc-bccd-4df4-9657-708e48f8a690")
+			(uuid "c9d6e9a1-76ce-4c1d-b106-f0cae8b18c32")
 		)
 		(pin "14"
-			(uuid "0a6198f1-a293-491e-89f7-bd8f9993c13e")
+			(uuid "13253d83-9a45-455c-b1e0-bd3a0673d798")
 		)
 		(pin "11"
-			(uuid "60cc1ddf-45ac-4ccd-8c8b-27ba3852c06b")
+			(uuid "651703a1-7df7-4b9f-b18f-287ed50e2c0e")
 		)
 		(pin "12"
-			(uuid "35ab1b6f-19da-4c20-87f7-da12bf03b90a")
+			(uuid "8ef8a7c5-729e-4979-9251-7696ea02c4f8")
 		)
 		(pin "10"
-			(uuid "3a428c49-3eb1-4009-b4e3-eee7efcf0cbf")
+			(uuid "6e6906a4-d7b6-4cb1-89c0-a867f0b68f4f")
 		)
 		(pin "13"
-			(uuid "bc7e90bb-abb5-486c-bf83-3815e049767a")
+			(uuid "2d1fef06-5459-4eed-852a-3591423f843a")
 		)
 		(pin "8"
-			(uuid "3801036f-7cef-4d59-bde4-e496552c1495")
+			(uuid "02ba4f2c-0173-4ed0-a8dc-c73ede29080d")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "U6")
 					(unit 1)
 				)
@@ -12485,7 +12491,8 @@
 	)
 	(symbol
 		(lib_id "10k Ohm 0.1W Resistor:CRCW040210K0FKED")
-		(at 204.47 95.25 0)
+		(at 82.55 95.25 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12496,7 +12503,7 @@
 		(fields_autoplaced yes)
 		(uuid "750eb267-1b3b-46a8-8cb8-2328c8579d0c")
 		(property "Reference" "R18"
-			(at 204.47 87.63 0)
+			(at 82.55 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12506,7 +12513,7 @@
 			)
 		)
 		(property "Value" "10 kΩ"
-			(at 204.47 90.17 0)
+			(at 82.55 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12516,7 +12523,7 @@
 			)
 		)
 		(property "Footprint" "CRCW040210K0FKED:RESC1005X40N"
-			(at 204.47 95.25 0)
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12528,7 +12535,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/CRCW040210K0FKED_Vishay.pdf"
-			(at 204.47 95.25 0)
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12540,7 +12547,7 @@
 			)
 		)
 		(property "Description" "Resistor;Thick Film;10 Kilohms;0.063 W;1%;SMT;0402;TCR 37 ppm/DegC;Tape and Reel | Vishay Dale CRCW040210K0FKED"
-			(at 204.47 95.25 0)
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12552,7 +12559,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/CRCW040210K0FKED_Vishay.pdf"
-			(at 204.47 95.25 0)
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12564,7 +12571,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Vishay Dale"
-			(at 204.47 95.25 0)
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12576,7 +12583,7 @@
 			)
 		)
 		(property "MPN" "CRCW040210K0FKED"
-			(at 204.47 92.71 0)
+			(at 82.55 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12586,7 +12593,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/CRCW040210K0FKED/Dale/view-part/"
-			(at 204.47 95.25 0)
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12598,14 +12605,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "206b8015-ae7e-44b8-8174-be1a7fe7cd30")
+			(uuid "fd8c8168-e070-4bef-8631-c21fb47d9f8a")
 		)
 		(pin "1"
-			(uuid "e9c3c191-a55f-43a9-830c-231c01be2268")
+			(uuid "06c72f6d-6bf4-4d2e-9197-74531858985e")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "R18")
 					(unit 1)
 				)
@@ -12614,7 +12621,8 @@
 	)
 	(symbol
 		(lib_id "Diode:SM712_SOT23")
-		(at 172.72 115.57 90)
+		(at 114.3 115.57 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12624,7 +12632,7 @@
 		(dnp no)
 		(uuid "75b34191-2dc7-4be0-9f0f-bb9ce5a6de8b")
 		(property "Reference" "D16"
-			(at 168.275 115.57 0)
+			(at 118.745 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12634,7 +12642,7 @@
 			)
 		)
 		(property "Value" "SM712_SOT23"
-			(at 170.18 115.57 0)
+			(at 116.84 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12644,7 +12652,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 181.61 115.57 0)
+			(at 105.41 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12655,7 +12663,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf"
-			(at 172.72 119.38 0)
+			(at 114.3 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12666,7 +12674,7 @@
 			)
 		)
 		(property "Description" "7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23"
-			(at 172.72 115.57 0)
+			(at 114.3 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12677,17 +12685,17 @@
 			)
 		)
 		(pin "2"
-			(uuid "c3e80a65-0aa7-47a1-873e-b787c612cf1f")
+			(uuid "a4016ffd-5247-43a9-8b3b-5c78ae5b0d19")
 		)
 		(pin "3"
-			(uuid "68cb9d63-895d-4e1d-9533-24b722233bfd")
+			(uuid "7d165d6e-5f17-405e-80be-13fd6820672a")
 		)
 		(pin "1"
-			(uuid "2640b903-249c-468a-beaf-8d0bcbd3ebab")
+			(uuid "9914404a-702b-48c1-9b05-b0b698e386a5")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "D16")
 					(unit 1)
 				)
@@ -12696,7 +12704,8 @@
 	)
 	(symbol
 		(lib_id "power:GNDS")
-		(at 162.56 68.58 90)
+		(at 124.46 68.58 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12707,7 +12716,7 @@
 		(fields_autoplaced yes)
 		(uuid "815c3cac-fb7e-4877-b2eb-2bdca93f1a79")
 		(property "Reference" "#PWR061"
-			(at 168.91 68.58 0)
+			(at 118.11 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12718,7 +12727,7 @@
 			)
 		)
 		(property "Value" "GNDS"
-			(at 166.37 68.5799 90)
+			(at 120.65 68.5799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12729,7 +12738,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 68.58 0)
+			(at 124.46 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12740,7 +12749,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 68.58 0)
+			(at 124.46 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12751,7 +12760,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
-			(at 162.56 68.58 0)
+			(at 124.46 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12762,11 +12771,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "6f3a7b9d-174b-4d83-9120-7ab2679df4df")
+			(uuid "968bfa57-ca43-41b6-9927-3a8499d8fb4c")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR061")
 					(unit 1)
 				)
@@ -12841,11 +12850,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "4e691e5b-0498-43ad-b951-028437e5f011")
+			(uuid "63c5c852-d30f-4b94-8e5e-aba46d30219b")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR064")
 					(unit 1)
 				)
@@ -12919,11 +12928,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "1496cbf1-e74f-4bbb-ad1b-06d08e1106e4")
+			(uuid "424d11f1-0a31-4856-b983-3b87146f1062")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR085")
 					(unit 1)
 				)
@@ -12997,11 +13006,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "b735c5c8-3b7d-494f-bc6b-d44857b41048")
+			(uuid "f52b4427-73a5-4e36-bf21-70ddd6ef9083")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR081")
 					(unit 1)
 				)
@@ -13173,23 +13182,23 @@
 			)
 		)
 		(pin "6"
-			(uuid "c5d94806-61cb-4f3d-a844-54a9817a7819")
+			(uuid "fd19e6aa-877d-4e7e-9121-743ebef437c4")
 		)
 		(pin "5"
-			(uuid "b3aa6622-55ac-4e16-8cfd-1c872ce17f77")
+			(uuid "67765f48-e02d-4154-9aa1-6a6be1561b5c")
 		)
 		(pin "1"
-			(uuid "5947f305-fcba-4958-ab79-879664e795e4")
+			(uuid "e701fbfe-86aa-47ec-8abd-6c0d425f3079")
 		)
 		(pin "7"
-			(uuid "a60b8c0e-c58b-4ae6-a961-6475c43a108f")
+			(uuid "bc88a758-cf74-45f7-a474-7efd6f5d87fe")
 		)
 		(pin "2"
-			(uuid "97d6256f-f278-4dc6-9a6a-24ad1832778f")
+			(uuid "299a2713-505a-4ab6-a045-807d5afc8902")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "PS2")
 					(unit 1)
 				)
@@ -13198,7 +13207,8 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 78.74 78.74 270)
+		(at 208.28 78.74 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13209,7 +13219,7 @@
 		(fields_autoplaced yes)
 		(uuid "8c71fb1c-5ccf-41f5-ba28-602d12bc7983")
 		(property "Reference" "#PWR053"
-			(at 72.39 78.74 0)
+			(at 214.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13220,7 +13230,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 74.93 78.7399 90)
+			(at 212.09 78.7399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13231,7 +13241,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 78.74 0)
+			(at 208.28 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13242,7 +13252,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 78.74 0)
+			(at 208.28 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13253,7 +13263,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 78.74 78.74 0)
+			(at 208.28 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13264,11 +13274,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "ac22521f-8b84-40ca-ab40-7f42a3b580de")
+			(uuid "cc854d56-4ea6-4f4a-b047-416367a446c7")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR053")
 					(unit 1)
 				)
@@ -13342,11 +13352,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "7932594e-5b42-4f07-b4bf-8c4e2680c1f6")
+			(uuid "41eb0732-6414-4aaf-89dc-1023733c96df")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR077")
 					(unit 1)
 				)
@@ -13355,8 +13365,7 @@
 	)
 	(symbol
 		(lib_id "MODBUS PTC:0ZCJ0010FF2E")
-		(at 186.69 125.73 270)
-		(mirror x)
+		(at 100.33 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13367,7 +13376,7 @@
 		(fields_autoplaced yes)
 		(uuid "92657903-d10b-4762-8bab-bd29694b71b2")
 		(property "Reference" "TH2"
-			(at 186.3725 118.11 90)
+			(at 100.6475 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13377,7 +13386,7 @@
 			)
 		)
 		(property "Value" "Thermistor_PTC"
-			(at 186.3725 120.65 90)
+			(at 100.6475 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13387,7 +13396,7 @@
 			)
 		)
 		(property "Footprint" "0ZCJ0010FF2E:RESC3216X125N"
-			(at 186.69 125.73 0)
+			(at 100.33 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13399,7 +13408,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/0ZCJ0010FF2E_Bel_Fuse.pdf"
-			(at 186.69 125.73 0)
+			(at 100.33 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13411,7 +13420,7 @@
 			)
 		)
 		(property "Description" "1206 SMT PPTC | 0.10 Ih | 60V"
-			(at 186.69 125.73 0)
+			(at 100.33 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13423,7 +13432,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/0ZCJ0010FF2E_Bel_Fuse.pdf"
-			(at 186.69 125.73 0)
+			(at 100.33 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13435,7 +13444,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Bel Fuse"
-			(at 186.69 125.73 0)
+			(at 100.33 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13447,7 +13456,7 @@
 			)
 		)
 		(property "MPN" "0ZCJ0010FF2E"
-			(at 186.3725 121.92 90)
+			(at 100.6475 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13457,7 +13466,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/0ZCJ0010FF2E/Bel+Circuit+Protection/view-part/"
-			(at 186.69 125.73 0)
+			(at 100.33 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13469,14 +13478,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "225da7c3-1014-4654-977d-8c911a129304")
+			(uuid "7fa7eb27-f264-47d8-a639-2c1ac583ba1a")
 		)
 		(pin "1"
-			(uuid "5216908d-a926-427e-949c-48ad47569d58")
+			(uuid "c8f9062e-5c5e-4829-9ec7-c62167eeee3f")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "TH2")
 					(unit 1)
 				)
@@ -13599,14 +13608,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "faf77bc3-3aff-47f7-bd45-74e1517f494e")
+			(uuid "2aefc3ba-68cc-4aa6-b730-625d3353ef49")
 		)
 		(pin "1"
-			(uuid "ede92352-8442-43ad-8bf4-7558381c3f71")
+			(uuid "650baa8e-d49d-4360-bfd5-c6c7fec60eb3")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "TH3")
 					(unit 1)
 				)
@@ -13680,11 +13689,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "4bbf8a0d-3669-41c5-8388-b872b87ecab9")
+			(uuid "0bb3bf96-3065-4fe6-8684-ece5cf2b9bec")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR071")
 					(unit 1)
 				)
@@ -13759,17 +13768,17 @@
 			)
 		)
 		(pin "2"
-			(uuid "abc51fe1-8a0c-4b4b-bd1d-e01ef15326ac")
+			(uuid "a9831b2b-ec16-44d3-9b39-34f32923f312")
 		)
 		(pin "1"
-			(uuid "9ab288ba-0873-44f4-b991-2fb4f02777d3")
+			(uuid "9e4bbde9-7ad8-4217-84ab-1e8306a1a1ca")
 		)
 		(pin "3"
-			(uuid "96431ba2-4ece-401b-888e-a98f71683618")
+			(uuid "6d29a746-2702-416e-9116-2a09cd1d7503")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "J14")
 					(unit 1)
 				)
@@ -13844,11 +13853,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "a0cbf781-0280-43ff-8ace-f5a0262be704")
+			(uuid "0bd57236-f388-4689-b64d-98a74fb0f293")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR084")
 					(unit 1)
 				)
@@ -13857,7 +13866,8 @@
 	)
 	(symbol
 		(lib_id "power:GNDS")
-		(at 142.24 81.28 90)
+		(at 144.78 81.28 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13868,7 +13878,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ba7edef-daa3-4298-9c71-bc94a784d8e7")
 		(property "Reference" "#PWR059"
-			(at 148.59 81.28 0)
+			(at 138.43 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13879,7 +13889,7 @@
 			)
 		)
 		(property "Value" "GNDS"
-			(at 146.05 81.2799 90)
+			(at 140.97 81.2799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13890,7 +13900,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 142.24 81.28 0)
+			(at 144.78 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13901,7 +13911,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 81.28 0)
+			(at 144.78 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13912,7 +13922,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
-			(at 142.24 81.28 0)
+			(at 144.78 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13923,11 +13933,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "454757ec-6d92-4e1a-b326-6909cac2f411")
+			(uuid "c782ddad-afd1-45ba-857e-6f12d2cee6fe")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR059")
 					(unit 1)
 				)
@@ -13936,7 +13946,8 @@
 	)
 	(symbol
 		(lib_id "1µF 50V:GRT188R61H105KE13D")
-		(at 81.28 74.93 0)
+		(at 205.74 74.93 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13947,7 +13958,7 @@
 		(fields_autoplaced yes)
 		(uuid "9c4f46eb-3a38-4697-9ebd-0dde89dc253f")
 		(property "Reference" "C15"
-			(at 85.09 73.0249 0)
+			(at 201.93 73.0249 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13958,7 +13969,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 85.09 75.5649 0)
+			(at 201.93 75.5649 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13969,7 +13980,7 @@
 			)
 		)
 		(property "Footprint" "GRT188R61H105KE13D:CAPC1608X90N"
-			(at 81.534 86.36 0)
+			(at 205.486 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13981,7 +13992,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRT188R61H105KE13D_Murata.pdf"
-			(at 81.534 86.36 0)
+			(at 205.486 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13993,7 +14004,7 @@
 			)
 		)
 		(property "Description" "1 µF ±10% 50V Ceramic Capacitor X5R 0603 (1608 Metric)"
-			(at 81.534 86.36 0)
+			(at 205.486 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14005,7 +14016,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRT188R61H105KE13D_Murata.pdf"
-			(at 81.534 86.36 0)
+			(at 205.486 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14017,7 +14028,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 81.534 86.36 0)
+			(at 205.486 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14029,7 +14040,7 @@
 			)
 		)
 		(property "MPN" "GRT188R61H105KE13D"
-			(at 85.09 77.47 0)
+			(at 201.93 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14040,7 +14051,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/GRT188R61H105KE13D/Murata/view-part/"
-			(at 81.534 86.36 0)
+			(at 205.486 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14052,14 +14063,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "a2cce06a-4b19-439e-906a-3032b5a99463")
+			(uuid "5bfa9f95-bbbc-4f7d-9719-2c496179660a")
 		)
 		(pin "2"
-			(uuid "e599c092-18bb-4daf-be19-eaa1f551df2c")
+			(uuid "01b51141-27cb-4225-bab5-520425ce5f40")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C15")
 					(unit 1)
 				)
@@ -14134,11 +14145,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "21f2e5c1-3859-4260-a08b-0aa5c169cae4")
+			(uuid "189460be-9286-4f2b-80e8-df792d955575")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR083")
 					(unit 1)
 				)
@@ -14213,11 +14224,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "b296c64d-9e59-4ffc-8905-fb98fc119154")
+			(uuid "ecaf2ebd-fb27-4d49-9e72-1273fd593d83")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR088")
 					(unit 1)
 				)
@@ -14323,14 +14334,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "c6a12d16-76ab-43ff-8282-8ec145661d46")
+			(uuid "3fe296e8-e14b-41c6-bd5c-80eb6413f981")
 		)
 		(pin "1"
-			(uuid "4a3b9021-c226-4535-b467-f6bda989f72c")
+			(uuid "5acae802-deb0-4f42-8e7c-c681d1464ea8")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "BT1")
 					(unit 1)
 				)
@@ -14339,8 +14350,7 @@
 	)
 	(symbol
 		(lib_id "MODBUS PTC:0ZCJ0010FF2E")
-		(at 186.055 106.68 270)
-		(mirror x)
+		(at 100.965 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14351,7 +14361,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6056337-b94f-418e-a5ae-c613e262f141")
 		(property "Reference" "TH1"
-			(at 185.7375 99.06 90)
+			(at 101.2825 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14361,7 +14371,7 @@
 			)
 		)
 		(property "Value" "Thermistor_PTC"
-			(at 185.7375 101.6 90)
+			(at 101.2825 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14371,7 +14381,7 @@
 			)
 		)
 		(property "Footprint" "0ZCJ0010FF2E:RESC3216X125N"
-			(at 186.055 106.68 0)
+			(at 100.965 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14383,7 +14393,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/0ZCJ0010FF2E_Bel_Fuse.pdf"
-			(at 186.055 106.68 0)
+			(at 100.965 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14395,7 +14405,7 @@
 			)
 		)
 		(property "Description" "1206 SMT PPTC | 0.10 Ih | 60V"
-			(at 186.055 106.68 0)
+			(at 100.965 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14407,7 +14417,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/0ZCJ0010FF2E_Bel_Fuse.pdf"
-			(at 186.055 106.68 0)
+			(at 100.965 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14419,7 +14429,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Bel Fuse"
-			(at 186.055 106.68 0)
+			(at 100.965 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14431,7 +14441,7 @@
 			)
 		)
 		(property "MPN" "0ZCJ0010FF2E"
-			(at 185.7375 102.87 90)
+			(at 101.2825 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14441,7 +14451,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/0ZCJ0010FF2E/Bel+Circuit+Protection/view-part/"
-			(at 186.055 106.68 0)
+			(at 100.965 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14453,14 +14463,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "2263d7bd-450e-4b31-aa8f-f3046a06c6e0")
+			(uuid "1eafb9e8-6a0e-44b2-9aca-9727bab31357")
 		)
 		(pin "1"
-			(uuid "d96c86e9-312e-408d-96b8-6cb3a9aa4796")
+			(uuid "c83e5b4e-6d81-4b79-b07e-3f40ccf117e5")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "TH1")
 					(unit 1)
 				)
@@ -14777,14 +14787,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "897d779d-b49e-4cac-8022-86b7172580cc")
+			(uuid "fa2f4464-67ee-466a-942d-883e773fde86")
 		)
 		(pin "1"
-			(uuid "0b02280f-350d-492c-baad-4293e06417b4")
+			(uuid "73e1f9d9-e90f-4f9c-8677-1ed69d61ce84")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C20")
 					(unit 1)
 				)
@@ -14859,11 +14869,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "dabd9389-0620-4f06-a5a0-0389bca1c6b5")
+			(uuid "9c61db15-b73b-4dd2-8f12-369a4c8a8a0b")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR082")
 					(unit 1)
 				)
@@ -14872,7 +14882,8 @@
 	)
 	(symbol
 		(lib_id "power:GNDS")
-		(at 193.04 115.57 90)
+		(at 93.98 115.57 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14883,7 +14894,7 @@
 		(fields_autoplaced yes)
 		(uuid "a7ff66f9-9748-408e-a85f-1038e9041ea7")
 		(property "Reference" "#PWR062"
-			(at 199.39 115.57 0)
+			(at 87.63 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14894,7 +14905,7 @@
 			)
 		)
 		(property "Value" "GNDS"
-			(at 196.85 115.5699 90)
+			(at 90.17 115.5699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14905,7 +14916,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 115.57 0)
+			(at 93.98 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14916,7 +14927,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 115.57 0)
+			(at 93.98 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14927,7 +14938,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
-			(at 193.04 115.57 0)
+			(at 93.98 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14938,11 +14949,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "b234dda9-1508-43b2-bf9e-0f3c0573468f")
+			(uuid "a8aa0040-1b46-46c7-88fc-b13ed81f5878")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR062")
 					(unit 1)
 				)
@@ -15259,14 +15270,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "bad905fb-73d6-4366-80ef-a3bffe0669eb")
+			(uuid "148beff8-727a-4101-932a-ff8e87a52f10")
 		)
 		(pin "1"
-			(uuid "dea09eb1-513d-4468-b9f6-3e6919a0ee2d")
+			(uuid "c55814b4-d296-4792-a878-cb66ec87b79c")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C25")
 					(unit 1)
 				)
@@ -15341,11 +15352,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c4f6a38-0187-4847-bce8-0dbf5cf9469b")
+			(uuid "ddc3d30a-9475-4afa-8d03-888c1ff5dc07")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR065")
 					(unit 1)
 				)
@@ -15354,7 +15365,8 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 78.74 88.9 90)
+		(at 208.28 88.9 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15365,7 +15377,7 @@
 		(fields_autoplaced yes)
 		(uuid "b29a0f38-bbd3-41f8-b43f-bfbac24865fb")
 		(property "Reference" "#PWR054"
-			(at 82.55 88.9 0)
+			(at 204.47 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15376,7 +15388,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 74.93 88.8999 90)
+			(at 212.09 88.8999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15387,7 +15399,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 88.9 0)
+			(at 208.28 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15398,7 +15410,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 88.9 0)
+			(at 208.28 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15409,7 +15421,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 78.74 88.9 0)
+			(at 208.28 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15420,11 +15432,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "dfb2fd13-2a80-40e2-9ddd-4e273085bec6")
+			(uuid "fb247424-058e-47e7-a67f-8c42851d68d4")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR054")
 					(unit 1)
 				)
@@ -15547,14 +15559,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "20ee644e-7fb7-446b-a965-1728034648f5")
+			(uuid "74e11166-2b4f-4cf5-8531-f287b2c578ba")
 		)
 		(pin "1"
-			(uuid "68c931d7-fd91-409d-b5d8-c238d4de6c13")
+			(uuid "3b9f8e1d-39c1-4469-b120-b74035c2b5ed")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "TH8")
 					(unit 1)
 				)
@@ -15563,7 +15575,8 @@
 	)
 	(symbol
 		(lib_id "1S7BE_0303S3U:1S7BE_0303S3U")
-		(at 119.38 76.2 0)
+		(at 167.64 76.2 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15574,7 +15587,7 @@
 		(fields_autoplaced yes)
 		(uuid "b53e1f44-4ed5-4a11-9c4f-f7f779248eec")
 		(property "Reference" "PS1"
-			(at 119.38 63.5 0)
+			(at 167.64 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15584,7 +15597,7 @@
 			)
 		)
 		(property "Value" "1S7BE_0303S3U"
-			(at 119.38 66.04 0)
+			(at 167.64 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15594,7 +15607,7 @@
 			)
 		)
 		(property "Footprint" "1S7BE_0303S3U:CONV_1S7BE_0303S3U"
-			(at 119.38 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15606,7 +15619,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1S7BE_0303S3U_Gaptec.pdf"
-			(at 119.38 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15618,7 +15631,7 @@
 			)
 		)
 		(property "Description" "DC-DC"
-			(at 119.38 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15630,7 +15643,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/1S7BE_0303S3U_Gaptec.pdf"
-			(at 119.38 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15642,7 +15655,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Gaptec"
-			(at 119.38 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15654,7 +15667,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "10 mm"
-			(at 119.38 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15666,7 +15679,7 @@
 			)
 		)
 		(property "MPN" "1S7BE_0303S3U"
-			(at 119.38 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15678,7 +15691,7 @@
 			)
 		)
 		(property "PARTREV" "2024-1.2"
-			(at 119.38 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15690,7 +15703,7 @@
 			)
 		)
 		(property "Package" "SIP-7 Gaptec"
-			(at 119.38 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15702,7 +15715,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/1S7BE_0303S3U/Gaptec/view-part/"
-			(at 119.38 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15714,7 +15727,7 @@
 			)
 		)
 		(property "STANDARD" "IPC 7351B"
-			(at 119.38 76.2 0)
+			(at 167.64 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15726,23 +15739,23 @@
 			)
 		)
 		(pin "6"
-			(uuid "e26f4197-f277-4757-92f4-f01e8a158c02")
+			(uuid "b0da1d86-4d0e-4110-97fd-54178f220d8b")
 		)
 		(pin "5"
-			(uuid "ac876c45-1943-42c7-bffd-73e079ec132d")
+			(uuid "35296853-5f24-43f4-bd58-88345e273a1f")
 		)
 		(pin "1"
-			(uuid "1570506e-1825-4586-af5e-b2ce9b974f4c")
+			(uuid "f237ef9a-628a-42ec-9171-1464ec4134fb")
 		)
 		(pin "7"
-			(uuid "d7cb7e2d-732c-4267-8df0-8e350cbe4afe")
+			(uuid "fcfb32c3-2c94-4768-b7b3-a1fe0a086660")
 		)
 		(pin "2"
-			(uuid "55d67d43-1783-4651-964e-eb2479b9863e")
+			(uuid "668d63b5-107e-497f-8245-870de0d7914f")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "PS1")
 					(unit 1)
 				)
@@ -15865,14 +15878,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "60720d87-8a98-450b-8a18-5316d0bd96dd")
+			(uuid "fce33d30-4c6a-4e3e-ab66-0d85773b751d")
 		)
 		(pin "1"
-			(uuid "db43f5a9-c1bc-4904-af85-1bc45d6b1e54")
+			(uuid "3653bedf-4372-4ce6-b553-83dc84d9384a")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "TH4")
 					(unit 1)
 				)
@@ -15944,17 +15957,17 @@
 			)
 		)
 		(pin "2"
-			(uuid "76bc0cf3-d3cc-4794-b8af-12df13519ddf")
+			(uuid "37e76de4-dd45-48c3-afc9-51fc398c2b4b")
 		)
 		(pin "3"
-			(uuid "7a0659e1-0bd5-406e-a5b4-e7ae0a5e7709")
+			(uuid "543d0a9e-6ded-4201-b35b-cd76304a1142")
 		)
 		(pin "1"
-			(uuid "2c69924c-4a9c-4a4f-8854-ca93e110e5ae")
+			(uuid "8d20b2bb-08b0-4c44-a48d-7e2fdf25a33c")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "D19")
 					(unit 1)
 				)
@@ -15963,8 +15976,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 132.08 116.84 90)
-		(mirror x)
+		(at 154.94 116.84 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15974,7 +15986,7 @@
 		(dnp no)
 		(uuid "bfb00df2-ceb5-4eb6-a252-4c145f4b251f")
 		(property "Reference" "#PWR057"
-			(at 138.43 116.84 0)
+			(at 148.59 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15985,7 +15997,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 135.255 116.84 0)
+			(at 151.765 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15995,7 +16007,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 116.84 0)
+			(at 154.94 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16006,7 +16018,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 116.84 0)
+			(at 154.94 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16017,7 +16029,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 132.08 116.84 0)
+			(at 154.94 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16028,11 +16040,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "4e86ee2b-062c-478d-bb42-602930afdc12")
+			(uuid "ddf1b9b8-af5f-4ecd-9495-f35e2a9e9a5e")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR057")
 					(unit 1)
 				)
@@ -16154,14 +16166,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "514e36b7-31a7-4bc3-bd5d-273f6bae1b49")
+			(uuid "9fcfb2fc-3daa-4a4d-9088-5d97dc0e098e")
 		)
 		(pin "1"
-			(uuid "51c8bbc6-dd4c-4a3e-81ca-8b9750b20cd9")
+			(uuid "f864a2cd-71e3-42be-a5c5-8dc32d3bafdd")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "R23")
 					(unit 1)
 				)
@@ -16286,14 +16298,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "b6e4bfb6-562e-4b66-b8db-657202585aee")
+			(uuid "40ccd132-14c4-417f-82de-d0aa0bdc6e00")
 		)
 		(pin "1"
-			(uuid "1155ccb8-9a6d-4de7-9a23-f3886c1733e1")
+			(uuid "aebcd1c2-2389-41aa-bb38-a476440ba88b")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "R25")
 					(unit 1)
 				)
@@ -16609,14 +16621,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "e0b96101-6485-4eef-90a1-3398e3208770")
+			(uuid "bb17bbcc-0afe-41b0-bcc1-1cfd8c379cf0")
 		)
 		(pin "1"
-			(uuid "cbafa305-a9b4-4dff-acde-4f3cf876f1a3")
+			(uuid "8cd817d9-5b5e-4ab5-a274-08b9e201c085")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C24")
 					(unit 1)
 				)
@@ -16691,11 +16703,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "2dc5a10c-457a-4b42-8d14-0226f2822740")
+			(uuid "0186c76b-cf9b-4ff6-9b33-9267d79fe241")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR069")
 					(unit 1)
 				)
@@ -16769,11 +16781,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "94ae6cb5-63a3-4327-b1b7-39673b457718")
+			(uuid "dd808103-4ebf-4447-a41a-315df4bdffd6")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR087")
 					(unit 1)
 				)
@@ -16782,7 +16794,8 @@
 	)
 	(symbol
 		(lib_id "470 Ohm:RC0603FR-07470RL")
-		(at 146.05 68.58 0)
+		(at 140.97 68.58 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16793,7 +16806,7 @@
 		(fields_autoplaced yes)
 		(uuid "cfd9347b-8e77-4ec1-8c47-e71b930aaa2d")
 		(property "Reference" "R16"
-			(at 146.05 60.96 0)
+			(at 140.97 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16803,7 +16816,7 @@
 			)
 		)
 		(property "Value" "470 Ω"
-			(at 146.05 63.5 0)
+			(at 140.97 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16813,7 +16826,7 @@
 			)
 		)
 		(property "Footprint" "RC0603FR-07470RL:RESC1608X55"
-			(at 146.558 80.264 0)
+			(at 140.462 80.264 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16825,7 +16838,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
-			(at 146.558 80.264 0)
+			(at 140.462 80.264 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16837,7 +16850,7 @@
 			)
 		)
 		(property "Description" "470 Ohms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film"
-			(at 146.558 80.264 0)
+			(at 140.462 80.264 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16849,7 +16862,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
-			(at 146.558 80.264 0)
+			(at 140.462 80.264 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16861,7 +16874,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Yageo"
-			(at 146.558 80.264 0)
+			(at 140.462 80.264 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16873,7 +16886,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-07470RL"
-			(at 146.05 66.04 0)
+			(at 140.97 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16883,7 +16896,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0603FR-07470RL/Yageo/view-part/"
-			(at 146.558 80.264 0)
+			(at 140.462 80.264 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16895,14 +16908,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "4d48de0c-077c-4dc1-b977-e524a874f288")
+			(uuid "39d1a599-dbf8-4e65-821d-907ec3036f1c")
 		)
 		(pin "2"
-			(uuid "94df59ac-2a24-4f51-a12f-397e0c2c30a5")
+			(uuid "e4d098de-c5b0-42d7-8d4a-74605d51a3e9")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "R16")
 					(unit 1)
 				)
@@ -16911,8 +16924,7 @@
 	)
 	(symbol
 		(lib_id "5V Green LED:LTST-C191KGKT")
-		(at 156.21 68.58 0)
-		(mirror y)
+		(at 130.81 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16923,7 +16935,7 @@
 		(fields_autoplaced yes)
 		(uuid "d76d8a19-2cc2-49e4-bd16-fb8cc3601d1d")
 		(property "Reference" "D15"
-			(at 157.7975 60.96 0)
+			(at 129.2225 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16933,7 +16945,7 @@
 			)
 		)
 		(property "Value" "GREEN LED"
-			(at 157.7975 63.5 0)
+			(at 129.2225 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16943,7 +16955,7 @@
 			)
 		)
 		(property "Footprint" "LTST-C191KGKT:0603"
-			(at 156.21 68.58 0)
+			(at 130.81 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16955,7 +16967,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/LTST-C191KGKT_Lite-On_Inc..pdf"
-			(at 156.21 68.58 0)
+			(at 130.81 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16967,7 +16979,7 @@
 			)
 		)
 		(property "Description" "Green 571nm LED Indication - Discrete 2V 0603 (1608 Metric)"
-			(at 156.21 68.58 0)
+			(at 130.81 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16979,7 +16991,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/LTST-C191KGKT_Lite-On_Inc..pdf"
-			(at 156.21 68.58 0)
+			(at 130.81 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16991,7 +17003,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Lite-On Inc."
-			(at 156.21 68.58 0)
+			(at 130.81 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17003,7 +17015,7 @@
 			)
 		)
 		(property "MPN" "LTST-C191KGKT"
-			(at 157.7975 66.04 0)
+			(at 129.2225 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17013,7 +17025,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/LTST-C191KGKT/Lite-On/view-part/"
-			(at 156.21 68.58 0)
+			(at 130.81 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17025,14 +17037,14 @@
 			)
 		)
 		(pin ""
-			(uuid "ae502521-b0b1-4e42-a396-783bf36e8043")
+			(uuid "88f9c37b-0bab-4a79-834f-2d643be0e1b5")
 		)
 		(pin ""
-			(uuid "073b513b-54d6-430f-8529-f0dac8b9c79b")
+			(uuid "a12790a9-1a31-46d2-b96f-1756a33a3e84")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "D15")
 					(unit 1)
 				)
@@ -17041,7 +17053,8 @@
 	)
 	(symbol
 		(lib_id "power:GNDS")
-		(at 172.72 96.52 90)
+		(at 114.3 96.52 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17052,7 +17065,7 @@
 		(fields_autoplaced yes)
 		(uuid "d86e246a-9b9f-4752-a6e0-340a2384b3ea")
 		(property "Reference" "#PWR060"
-			(at 179.07 96.52 0)
+			(at 107.95 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17063,7 +17076,7 @@
 			)
 		)
 		(property "Value" "GNDS"
-			(at 176.53 96.5199 90)
+			(at 110.49 96.5199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17074,7 +17087,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 96.52 0)
+			(at 114.3 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17085,7 +17098,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 96.52 0)
+			(at 114.3 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17096,7 +17109,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
-			(at 172.72 96.52 0)
+			(at 114.3 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17107,11 +17120,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "4d01eb2d-5c04-4655-8a46-0a7bc334c541")
+			(uuid "38c9985e-b580-47a3-93a7-9222c0f506a0")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR060")
 					(unit 1)
 				)
@@ -17186,11 +17199,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "a40717a4-6407-426f-95a9-addd4fcd51e5")
+			(uuid "55fec1f6-0ffb-494c-926b-79eecd3cdd8c")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR068")
 					(unit 1)
 				)
@@ -17315,14 +17328,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "c624d987-2442-4e78-b5c3-f5c37b31eecf")
+			(uuid "d38f1afd-ab91-41e3-b551-4c653ba63325")
 		)
 		(pin "1"
-			(uuid "212745ce-f966-4e87-b0b0-a86daee04468")
+			(uuid "b156f9ea-4a60-4ace-8428-37df2aa41afb")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "R21")
 					(unit 1)
 				)
@@ -17447,14 +17460,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "ff577034-e95a-4da3-b3ae-1c481ce62da5")
+			(uuid "c098d176-8f44-481e-8d15-be3faaa26b0c")
 		)
 		(pin "2"
-			(uuid "13d97678-3570-4a64-be08-6c158d1c69ea")
+			(uuid "e1bd391f-2840-49f7-9f3e-e9ff9673cd4e")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C19")
 					(unit 1)
 				)
@@ -17463,7 +17476,8 @@
 	)
 	(symbol
 		(lib_id "MODBUS Termination Resistor:CRCW0805120RFKEA")
-		(at 148.59 111.76 270)
+		(at 138.43 111.76 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17474,7 +17488,7 @@
 		(fields_autoplaced yes)
 		(uuid "e27bd0c5-5ef3-4f2a-949c-9eddd66f8ac6")
 		(property "Reference" "R17"
-			(at 151.13 109.8549 90)
+			(at 135.89 109.8549 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17485,7 +17499,7 @@
 			)
 		)
 		(property "Value" "120 Ω"
-			(at 151.13 112.3949 90)
+			(at 135.89 112.3949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17496,7 +17510,7 @@
 			)
 		)
 		(property "Footprint" "CRCW0805120RFKEA:RESC2012X50N"
-			(at 136.144 112.014 0)
+			(at 150.876 112.014 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17508,7 +17522,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/CRCW0805120RFKEA_Vishay_Dale.pdf"
-			(at 136.144 112.014 0)
+			(at 150.876 112.014 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17520,7 +17534,7 @@
 			)
 		)
 		(property "Description" "Resistor,Thick Film,120 Ohms,0.125 W,1%,SMT,0805,TCR 37 ppm/DegC,Cut Tape | Vishay Dale CRCW0805120RFKEA"
-			(at 136.144 112.014 0)
+			(at 150.876 112.014 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17532,7 +17546,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/CRCW0805120RFKEA_Vishay_Dale.pdf"
-			(at 136.144 112.014 0)
+			(at 150.876 112.014 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17544,7 +17558,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Vishay Dale"
-			(at 136.144 112.014 0)
+			(at 150.876 112.014 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17556,7 +17570,7 @@
 			)
 		)
 		(property "MPN" "CRCW0805120RFKEA"
-			(at 151.13 114.3 90)
+			(at 135.89 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17567,7 +17581,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/CRCW0805120RFKEA/Vishay+Dale/view-part/"
-			(at 136.144 112.014 0)
+			(at 150.876 112.014 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17579,14 +17593,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "6de450d2-e5d6-49ec-a12f-c2ffe5c3d05c")
+			(uuid "43af7ade-ae57-4f31-8c06-79ad8fb495f3")
 		)
 		(pin "1"
-			(uuid "88cca4d1-0b24-4802-91e8-789a4bdcdef0")
+			(uuid "dfae4676-c7e3-4752-b3d8-3059365801d2")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "R17")
 					(unit 1)
 				)
@@ -17595,7 +17609,8 @@
 	)
 	(symbol
 		(lib_id "1µF 50V:GRT188R61H105KE13D")
-		(at 139.7 76.2 0)
+		(at 147.32 76.2 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17628,7 +17643,7 @@
 			)
 		)
 		(property "Footprint" "GRT188R61H105KE13D:CAPC1608X90N"
-			(at 139.954 87.63 0)
+			(at 147.066 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17640,7 +17655,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRT188R61H105KE13D_Murata.pdf"
-			(at 139.954 87.63 0)
+			(at 147.066 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17652,7 +17667,7 @@
 			)
 		)
 		(property "Description" "1 µF ±10% 50V Ceramic Capacitor X5R 0603 (1608 Metric)"
-			(at 139.954 87.63 0)
+			(at 147.066 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17664,7 +17679,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRT188R61H105KE13D_Murata.pdf"
-			(at 139.954 87.63 0)
+			(at 147.066 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17676,7 +17691,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 139.954 87.63 0)
+			(at 147.066 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17699,7 +17714,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/GRT188R61H105KE13D/Murata/view-part/"
-			(at 139.954 87.63 0)
+			(at 147.066 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17711,14 +17726,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "3724de42-4e9a-462e-bebf-521daffa38b1")
+			(uuid "24319768-50cd-4531-a3ab-ef0c276ef3bc")
 		)
 		(pin "2"
-			(uuid "ff0948c9-14cd-4c9f-84ef-762106171f3a")
+			(uuid "34c6070f-66e0-4b77-84ba-bcf9e1ddc83e")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C17")
 					(unit 1)
 				)
@@ -17793,17 +17808,17 @@
 			)
 		)
 		(pin "2"
-			(uuid "b66dc953-f31b-4111-9867-3ee0cf61b946")
+			(uuid "5247bc09-fa37-49d0-b992-4584c3d21e6c")
 		)
 		(pin "1"
-			(uuid "50944354-b429-4c38-baad-51d3be05b7f1")
+			(uuid "362f8687-91ea-4b5d-8e97-8593be9b53b0")
 		)
 		(pin "3"
-			(uuid "6a6c412a-ba50-4410-8ddf-702eec0689f8")
+			(uuid "7df4a477-93e9-44a5-837b-0c447d0baf9f")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "J13")
 					(unit 1)
 				)
@@ -18119,14 +18134,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "a074df0d-1ba4-4fbb-abdb-85c35b9cea83")
+			(uuid "3438f0db-8fc1-455e-9574-a222ded95a8e")
 		)
 		(pin "1"
-			(uuid "df0c3626-8718-4cd2-a436-ee7b3a80df35")
+			(uuid "5bb9f7e6-a60e-48fb-857a-c34eea809d0a")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C22")
 					(unit 1)
 				)
@@ -18201,11 +18216,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "64197458-9c19-4201-9531-b476ddc71232")
+			(uuid "e2cc2c9b-bf40-4b90-bb9d-36914383c862")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR066")
 					(unit 1)
 				)
@@ -18328,14 +18343,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "98186dfe-d410-410e-9389-7297854242c0")
+			(uuid "fd3bfc02-584a-49ae-a6b9-259eb6e860d2")
 		)
 		(pin "1"
-			(uuid "dda6d503-f8c8-4eae-b245-9275f9791b6b")
+			(uuid "405a0941-95b3-4eb8-936a-aa5b3cb42dd9")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "TH7")
 					(unit 1)
 				)
@@ -18409,11 +18424,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "80858d3a-e2fa-4934-a6a9-5b72c5b26ddd")
+			(uuid "e0be8722-64ef-4a89-b715-a0c3eff63f01")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR091")
 					(unit 1)
 				)
@@ -18487,11 +18502,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "50d611fa-f43d-43c0-82dd-47b61df636ca")
+			(uuid "c6379697-6b21-4768-bf66-8d1e02a8ef3f")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#FLG04")
 					(unit 1)
 				)
@@ -18567,98 +18582,98 @@
 			)
 		)
 		(pin "16"
-			(uuid "eba7dd41-94c3-4beb-9f3a-c663edfc26b5")
+			(uuid "a6bcd98e-7940-4d82-855b-75d41039be1c")
 		)
 		(pin "17"
-			(uuid "d53881a3-5981-4269-8b49-54edda16445a")
+			(uuid "f07a81ac-8607-49bb-b2ae-1c62a465a165")
 		)
 		(pin "14"
-			(uuid "9f095a68-bc3d-46b7-a065-47f3204b6452")
+			(uuid "3a794d76-6537-4381-8c54-9a35e54f88b5")
 		)
 		(pin "23"
-			(uuid "e818374f-3cd5-40c0-af8b-0d5eb9e0cc35")
+			(uuid "3e5791fd-3b72-490e-82e6-fdb4b5539815")
 		)
 		(pin "19"
-			(uuid "471d276f-1d46-4f1b-a00f-c73eab798ff0")
+			(uuid "cc0c3d4e-2072-41c8-a083-2dc7efafa925")
 		)
 		(pin "12"
-			(uuid "f99188a1-a0d1-460d-b7ee-1330f1921e39")
+			(uuid "351a7fce-5884-4cfe-86f3-2dbb95b36dac")
 		)
 		(pin "22"
-			(uuid "8cae07a3-f43a-4391-9126-284365cbc867")
+			(uuid "943d8d45-c239-4487-b1ad-62332d462c34")
 		)
 		(pin "21"
-			(uuid "d1c8111b-1d62-464c-a7dc-b0b9285409f2")
+			(uuid "314e32d9-e3e2-400d-8457-60963e6bbc5e")
 		)
 		(pin "25"
-			(uuid "06071226-3e99-4b23-9dd1-3de8edf6f114")
+			(uuid "f0c5e3c5-358c-478e-9694-3c95a16b1216")
 		)
 		(pin "20"
-			(uuid "55920e4e-01b0-4be0-9852-06a754c404ab")
+			(uuid "ac0242bc-fe6e-4452-bbee-5a74f76be2a8")
 		)
 		(pin "13"
-			(uuid "a9fc6a81-1dc9-4d7c-a3ef-dc66f48897d4")
+			(uuid "c3d8a70f-1044-4b43-8a3d-15bc05988405")
 		)
 		(pin "18"
-			(uuid "751a40c5-55ed-4fa4-8864-2680c79d4dae")
+			(uuid "12a67b2a-a5b3-4110-b0db-5ae1ed4c6353")
 		)
 		(pin "15"
-			(uuid "c57f5c89-cd18-4ea7-ad65-dd4c674c1b71")
+			(uuid "06d28eea-253b-474d-90c0-310c90f7fdc4")
 		)
 		(pin "10"
-			(uuid "d11f02e3-9b9f-442c-93f7-f2b4e2303414")
+			(uuid "8e10e7ce-feb5-401b-83f5-4766d5bb6a44")
 		)
 		(pin "24"
-			(uuid "afd0f003-c431-427d-97a9-c56a89627755")
+			(uuid "05294e32-f778-4783-9938-0d4ae30370fc")
 		)
 		(pin "11"
-			(uuid "538bd974-09fc-4d73-b646-4c6da67c8e7f")
+			(uuid "730487d5-d484-4596-9e7c-ee04add1b419")
 		)
 		(pin "30"
-			(uuid "da01c90c-0e36-40f3-b671-7179c0aa431f")
+			(uuid "bc5b5afa-7daa-4e34-aa43-47b02a204f40")
 		)
 		(pin "27"
-			(uuid "cf1c4d6b-1b56-4a28-b84a-3c8c07c68134")
+			(uuid "8a717da6-9664-4b91-92a4-04f086a0a40a")
 		)
 		(pin "29"
-			(uuid "11c24e52-cff6-4cbd-8abf-606bddbba70e")
+			(uuid "b6098d7f-de0b-400c-8db2-fd3c32a49ca6")
 		)
 		(pin "26"
-			(uuid "7fe838ba-476e-4a6b-857a-305670f468b4")
+			(uuid "47d0be58-0524-47d8-bd0e-6e3f754bca39")
 		)
 		(pin "28"
-			(uuid "8c6271bf-306c-463d-8dbf-d5b3a8044c22")
+			(uuid "124f2662-40eb-40e5-9acb-53441aa019cd")
 		)
 		(pin "2"
-			(uuid "6417fbd8-d37c-4f4c-9fea-862aeac271d0")
+			(uuid "6fbdb487-6519-41dd-946b-dfb51495a11f")
 		)
 		(pin "3"
-			(uuid "385ed8b4-646e-4c9b-b71d-a6fef16cc7f4")
+			(uuid "4f287ae7-1005-42d7-8ef2-75ca8dd4cb0c")
 		)
 		(pin "7"
-			(uuid "d7cab304-d42e-4570-8593-27c7dafcaa7a")
+			(uuid "1ecab140-45ce-448a-9718-900daa24cabd")
 		)
 		(pin "4"
-			(uuid "34cf8940-e842-4f5d-997c-d40fbb0b0f09")
+			(uuid "1793d3ec-9270-4aaa-acce-9492a040f588")
 		)
 		(pin "1"
-			(uuid "41b47763-01e4-40c0-902b-51fb5d178a4b")
+			(uuid "79b2cb1f-1c53-4957-a3c0-df7f6ae75463")
 		)
 		(pin "5"
-			(uuid "667fee45-8c25-4848-a4e8-ebf9e1c5b089")
+			(uuid "7f74976f-3dd7-4f52-a2ac-8b804f10b5ef")
 		)
 		(pin "6"
-			(uuid "c914a0fb-42a0-4264-a226-247f502f5c3f")
+			(uuid "58a96767-819f-44cc-b4a5-3e902040173b")
 		)
 		(pin "9"
-			(uuid "aecddfdf-a74d-438d-8ae8-b1b9b878bdd2")
+			(uuid "d6524204-4cd1-4a0d-902f-a665ed3d9521")
 		)
 		(pin "8"
-			(uuid "4f3f8891-a715-43f6-8e02-a061b72c5698")
+			(uuid "4e48cda4-f90e-4763-acf3-dcad61f237ea")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "A1")
 					(unit 1)
 				)
@@ -18783,14 +18798,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "af3a8415-0bd5-486a-9070-9fda584358b3")
+			(uuid "16b0e308-abd2-4e37-b3d1-54e1070c31ad")
 		)
 		(pin "1"
-			(uuid "0ee3b2fc-3ad9-401b-a687-fdf90191683b")
+			(uuid "58ec587a-128c-4eac-8686-2f5f1e938475")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "R19")
 					(unit 1)
 				)
@@ -18915,14 +18930,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "1d17254f-7d55-4ef9-ab16-2bd85b28c2dd")
+			(uuid "46e511ce-7654-437d-b659-acc0e900d985")
 		)
 		(pin "1"
-			(uuid "668af1ad-3e9c-4117-9afc-2bf14884e031")
+			(uuid "9f415f71-9b11-47b3-86e4-8d3dfdf6de78")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "R20")
 					(unit 1)
 				)
@@ -18997,56 +19012,56 @@
 			)
 		)
 		(pin "12"
-			(uuid "9cef3a7d-0c14-4e20-9dde-ce7ebac68105")
+			(uuid "c8de6d15-91fd-453d-8d8c-eb55454ce4d3")
 		)
 		(pin "11"
-			(uuid "c81698ad-85f6-4d3d-b5d2-0d889c9ab761")
+			(uuid "fb57be40-be3e-4f84-916e-2d80a5071006")
 		)
 		(pin "7"
-			(uuid "aa7e831b-d582-449f-b840-a5826c108502")
+			(uuid "aa4c1dbc-2ba8-43df-87ae-32cfd8a29763")
 		)
 		(pin "16"
-			(uuid "d8ecdd09-e63e-4934-9c8d-cfc4a5206dc3")
+			(uuid "7e5b8985-ebb9-45e6-8083-916d4816dfa7")
 		)
 		(pin "14"
-			(uuid "d3e0fd94-6022-458c-b767-88032c7bf8e4")
+			(uuid "2c567ed8-d3a4-4f4b-a7e8-69a5dffcbf84")
 		)
 		(pin "15"
-			(uuid "ef296140-fc4f-447e-a17c-7eafec33b549")
+			(uuid "8c650e74-af8c-4146-ad27-0b58d35a8b78")
 		)
 		(pin "9"
-			(uuid "9a147e80-7b57-4513-8b5e-64b82a140ee9")
+			(uuid "9f2b52ed-52f2-4128-888d-6c19eb7a0817")
 		)
 		(pin "2"
-			(uuid "447cc864-463d-4343-8b68-b22876e8958a")
+			(uuid "5fad5dd3-d6f1-439e-b499-4e4a2a146d3b")
 		)
 		(pin "1"
-			(uuid "98ff26d2-620a-48ea-a61a-ed9e62aabcf3")
+			(uuid "2ab95359-9ab9-42f7-9236-8c8924d99aa5")
 		)
 		(pin "3"
-			(uuid "fb1074a3-d65a-400e-9c0b-30d5eed1bbcf")
+			(uuid "1eed84e1-6f6a-40fb-9973-92b0013a2cb8")
 		)
 		(pin "13"
-			(uuid "7a075e91-bc6f-4051-a7b3-6faeb059e281")
+			(uuid "a442f20d-5d76-491d-986e-46cf29fd9b44")
 		)
 		(pin "6"
-			(uuid "d7a77faf-394c-4379-83c5-85be856120e1")
+			(uuid "32587159-421c-4d71-8206-855cb977dcbd")
 		)
 		(pin "5"
-			(uuid "d67d7412-60e0-41a0-9b67-6a0389e6657e")
+			(uuid "b5224334-7727-438f-b50f-977a4e4df148")
 		)
 		(pin "4"
-			(uuid "a9605d42-c0bf-42d8-9779-832959a13666")
+			(uuid "726aeadc-91f9-4781-b760-c1d728405a16")
 		)
 		(pin "8"
-			(uuid "7dbcb52a-1a47-4a75-ab3f-f13f20031157")
+			(uuid "202ed706-24f4-4567-b0df-3b6f29e36a92")
 		)
 		(pin "10"
-			(uuid "48206963-ef2f-4476-8d61-debc2c0ddfb4")
+			(uuid "8638eb70-8e41-4fdf-b62a-c0833b55f23b")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "U7")
 					(unit 1)
 				)
@@ -19055,7 +19070,8 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 129.54 91.44 0)
+		(at 157.48 91.44 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19066,7 +19082,7 @@
 		(fields_autoplaced yes)
 		(uuid "fcb18cef-3e4b-454f-a703-4ca4f9a741e9")
 		(property "Reference" "#PWR056"
-			(at 129.54 95.25 0)
+			(at 157.48 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19077,7 +19093,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 129.54 86.36 0)
+			(at 157.48 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19087,7 +19103,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 91.44 0)
+			(at 157.48 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19098,7 +19114,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 91.44 0)
+			(at 157.48 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19109,7 +19125,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 129.54 91.44 0)
+			(at 157.48 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19120,11 +19136,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "d2c93aa7-d505-4128-8726-4532da8ae072")
+			(uuid "c8049708-03e7-4ba5-992e-ebb35c6f34d5")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR056")
 					(unit 1)
 				)
@@ -19198,11 +19214,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "9e4e1ade-247f-4913-bff1-bcdbcec58aa5")
+			(uuid "132cb585-88e7-4bd6-852a-69d72052e802")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "#PWR072")
 					(unit 1)
 				)
@@ -19518,14 +19534,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "c2985ae9-859e-434b-b773-71b14cf4fb82")
+			(uuid "dd058feb-475e-454a-8098-e3fbf1f87574")
 		)
 		(pin "1"
-			(uuid "7f0316cc-b517-4439-97c7-f2878ebaa9f6")
+			(uuid "32c28b3c-5896-4b1e-a046-abd5262a5a17")
 		)
 		(instances
 			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/20dc8d98-5212-48ce-970c-8fdf5380d8a6/15092312-ce92-4bb9-9bf7-0c94f619fbac"
 					(reference "C23")
 					(unit 1)
 				)

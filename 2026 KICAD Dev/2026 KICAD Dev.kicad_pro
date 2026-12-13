@@ -54,7 +54,7 @@
         ""
       ],
       [
-        "pin_to_pin|1371600|812800|ac876c45-1943-42c7-bffd-73e079ec132d|50d611fa-f43d-43c0-82dd-47b61df636ca|/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d|/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d|/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d",
+        "pin_to_pin|1371600|812800|ac876c45-1943-42c7-bffd-73e079ec132d|50d611fa-f43d-43c0-82dd-47b61df636ca|||",
         ""
       ]
     ],
@@ -313,10 +313,29 @@
       {
         "bus_width": 12,
         "line_style": 0,
-        "name": "EXT_ENABLE",
+        "name": "EXT_BUS",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
+        "schematic_color": "rgb(176, 68, 232)",
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "EXT_ENABLE",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
         "schematic_color": "rgb(0, 140, 255)",
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "name": "EXT_SIGNAL",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(229, 42, 145)",
         "tuning_profile": "",
         "wire_width": 6
       },
@@ -325,9 +344,27 @@
         "line_style": 0,
         "name": "EXT_STATUS",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 3,
         "schematic_color": "rgb(255, 137, 0)",
         "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "INT_BUS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 7,
+        "schematic_color": "rgb(0, 158, 133)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
@@ -335,8 +372,17 @@
         "line_style": 0,
         "name": "INT_ENABLE",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 6,
         "schematic_color": "rgb(86, 123, 157)",
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "name": "INT_SIGNAL",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(173, 92, 92)",
         "tuning_profile": "",
         "wire_width": 6
       },
@@ -345,7 +391,7 @@
         "line_style": 0,
         "name": "INT_STATUS",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 4,
         "schematic_color": "rgb(166, 138, 98)",
         "tuning_profile": "",
         "wire_width": 6
@@ -372,6 +418,22 @@
       {
         "netclass": "EXT_STATUS",
         "pattern": "*EXT_STATUS"
+      },
+      {
+        "netclass": "EXT_BUS",
+        "pattern": "*EXT_BUS"
+      },
+      {
+        "netclass": "INT_BUS",
+        "pattern": "*INT_BUS"
+      },
+      {
+        "netclass": "EXT_SIGNAL",
+        "pattern": "*EXT_SIGNAL"
+      },
+      {
+        "netclass": "INT_SIGNAL",
+        "pattern": ".*_(TX|RX|RW)$"
       }
     ]
   },
@@ -644,7 +706,11 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
-      "": [],
+      "MODBUS_INT_BUS": [
+        "MODBUS_RW",
+        "USART1_RX",
+        "USART1_TX"
+      ],
       "Solenoids_INT_BUS": [
         "SOL1_INT_ENABLE",
         "SOL2_INT_ENABLE",
@@ -724,7 +790,7 @@
         "uuid": "46b3abaf-addb-4cb1-944c-2dd36cb95e54"
       }
     ],
-    "used_designators": "#FLG1-6,#FLG9-12,#FLG16-22,#PWR1-167,#PWR179-180,#PWR190-308,A1,BT1-2,C1-35,CB1-5,D1-104,F1-8,F21-32,J1-23,K1-4,LA1,M1-2,M6-9,PS1-3,Q1-16,Q28-34,R1-147,RL1,RN1-3,RV1,RV4-6,S1-2,SW1-6,SW10-11,SW13-17,T1-11,TH1-9,U1-27",
+    "used_designators": "#FLG1-6,#FLG9-12,#FLG16-22,#PWR1-167,#PWR179-180,#PWR190-308,A1,BT1-2,C1-35,CB1-5,D1-104,F1-8,F21-32,J1-23,K1-4,LA1,M1-2,M6-9,PS1-3,Q1-16,Q28-34,R1-147,RL1,RN1-3,RV1,RV4-6,S1-2,SW1-6,SW10-11,SW13-17,T1-11,TH1-10,U1-27",
     "variants": []
   },
   "sheets": [
@@ -733,28 +799,20 @@
       "Root"
     ],
     [
-      "a2a8fbd8-7d00-45a8-9499-6d943ae47cb0",
+      "b44783a6-0e90-44a4-a083-c096c524fb32",
       "3.3V Fused Circuit & Interlock Indicator"
     ],
     [
-      "e581e8e8-1332-4267-92c1-ea5a6096c49d",
+      "15092312-ce92-4bb9-9bf7-0c94f619fbac",
       "MODBUS Transmitter Circuit"
     ],
     [
-      "b0802d01-e8ee-44e3-b722-5903ebf9cfc2",
-      "SAS Enable Circuit"
-    ],
-    [
-      "9cbf26ba-5747-46b9-af2c-e2a93c225964",
-      "VFD Enable Circuit"
+      "20dc8d98-5212-48ce-970c-8fdf5380d8a6",
+      "Modbus_RS485"
     ],
     [
       "945e9354-b731-4a54-895f-d0a17e8f71ec",
       "Solenoid Enable Circuit 1"
-    ],
-    [
-      "8babd0cb-9080-477e-bb53-9f344c1f7856",
-      "MCU Verification Enable Circuit"
     ],
     [
       "a3f82f55-0318-4509-88d3-0efa9ab3fc0a",
@@ -797,10 +855,6 @@
       "Status Inputs 2"
     ],
     [
-      "ee680c98-c3ae-4cc2-aa98-0f6729ef1f7e",
-      "Status Inputs 8"
-    ],
-    [
       "dedd81f2-ae05-4cd0-beec-3a99b33f279f",
       "Status Inputs 3"
     ],
@@ -827,6 +881,14 @@
     [
       "49e02259-d650-42d5-86b9-c278f62db824",
       "Solenoid_Outputs"
+    ],
+    [
+      "1cd0203c-3b6e-49bb-898b-67d7e9c276a6",
+      "Power_and_Interlocks"
+    ],
+    [
+      "db6c8171-51e1-4dca-bd65-9acbb20e06a5",
+      "VFD_SAS"
     ]
   ],
   "text_variables": {},

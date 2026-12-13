@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "fb1b8476-f4f2-4232-804b-d28e3b2d2a65")
+	(uuid "0935259f-35dc-4014-baaa-a0acd7f8c316")
 	(paper "A4")
 	(lib_symbols
 		(symbol "8 Pin Terminal Block:1935226"
@@ -1323,92 +1323,68 @@
 	)
 	(text "UI Inputs and Safety Interlocks"
 		(exclude_from_sim no)
-		(at 118.872 44.958 0)
+		(at 145.542 42.418 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "73a334ac-98fa-45ed-a24e-0ed565389b0b")
 	)
 	(junction
-		(at 187.96 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1b24d0fa-640b-4fb0-b915-88911a1300e8")
-	)
-	(junction
-		(at 187.96 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "233f5923-d52e-437e-aa5c-26e37073fa8f")
-	)
-	(junction
-		(at 190.5 82.55)
+		(at 101.6 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b401357-29db-4865-9c75-89d3922889c7")
 	)
 	(junction
-		(at 190.5 92.71)
+		(at 101.6 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "41f150dd-8be6-4cee-8d71-d675204db15a")
 	)
 	(junction
-		(at 187.96 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "be4eef2e-0b4f-44a9-9c4a-361f120197e4")
-	)
-	(junction
-		(at 190.5 87.63)
+		(at 101.6 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f2ffb9b8-4434-4a38-9c15-9c8b56ad9d8a")
 	)
-	(junction
-		(at 187.96 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd7c3bbc-bf5a-4d99-a49a-fc09556fdaa2")
-	)
 	(no_connect
-		(at 203.2 82.55)
+		(at 88.9 82.55)
 		(uuid "250c170f-95c4-4393-b274-fa8693433f7c")
 	)
 	(no_connect
-		(at 213.36 95.25)
+		(at 78.74 95.25)
 		(uuid "5325409f-dc48-4433-8880-cf8ee1c36f7e")
 	)
 	(no_connect
-		(at 203.2 95.25)
+		(at 88.9 95.25)
 		(uuid "55dcf3ab-0421-4d9e-9eae-4f603511a648")
 	)
 	(no_connect
-		(at 203.2 85.09)
+		(at 88.9 85.09)
 		(uuid "5a01de87-51cb-426c-8e3a-5d5754d8cde7")
 	)
 	(no_connect
-		(at 203.2 80.01)
+		(at 88.9 80.01)
 		(uuid "7cb2afcd-7165-4f40-8b52-53792b319bf2")
 	)
 	(no_connect
-		(at 213.36 82.55)
+		(at 78.74 82.55)
 		(uuid "a69f6aa3-e611-4632-8f07-d0c470f3912e")
 	)
 	(no_connect
-		(at 213.36 90.17)
+		(at 78.74 90.17)
 		(uuid "dfae69af-e91a-4d93-9e02-d3a71c554194")
 	)
 	(no_connect
-		(at 203.2 90.17)
+		(at 88.9 90.17)
 		(uuid "ede5ce3b-a128-476d-9c3d-a1cfd165a171")
 	)
 	(bus_entry
-		(at 92.71 93.98)
-		(size -2.54 2.54)
+		(at 199.39 93.98)
+		(size 2.54 2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1416,8 +1392,8 @@
 		(uuid "3692bfad-e056-4128-b830-147a1c18ddc1")
 	)
 	(bus_entry
-		(at 92.71 101.6)
-		(size -2.54 2.54)
+		(at 199.39 101.6)
+		(size 2.54 2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1425,8 +1401,8 @@
 		(uuid "3c8594ec-e045-4741-8c9b-fc087b0c8b99")
 	)
 	(bus_entry
-		(at 92.71 86.36)
-		(size -2.54 2.54)
+		(at 199.39 86.36)
+		(size 2.54 2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1434,8 +1410,8 @@
 		(uuid "416bcf03-4123-432d-b62a-e839c53674c9")
 	)
 	(bus_entry
-		(at 92.71 78.74)
-		(size -2.54 2.54)
+		(at 199.39 78.74)
+		(size 2.54 2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1443,8 +1419,8 @@
 		(uuid "804286ea-0e7e-4074-8b3c-5a4984ee8b9e")
 	)
 	(bus_entry
-		(at 92.71 63.5)
-		(size -2.54 2.54)
+		(at 199.39 63.5)
+		(size 2.54 2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1452,8 +1428,8 @@
 		(uuid "992a8da9-75f0-4346-b2ba-8857f63e5302")
 	)
 	(bus_entry
-		(at 177.8 57.15)
-		(size 2.54 -2.54)
+		(at 114.3 57.15)
+		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1461,8 +1437,8 @@
 		(uuid "a1c8dd88-bae5-411c-b3dd-cff66a4815db")
 	)
 	(bus_entry
-		(at 177.8 64.77)
-		(size 2.54 -2.54)
+		(at 114.3 64.77)
+		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1470,8 +1446,8 @@
 		(uuid "b77874cd-6b31-4bec-a091-dff98dbac793")
 	)
 	(bus_entry
-		(at 92.71 55.88)
-		(size -2.54 2.54)
+		(at 199.39 55.88)
+		(size 2.54 2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1479,8 +1455,8 @@
 		(uuid "d6cb4a83-5904-4c93-9068-cabe7ef1c5bb")
 	)
 	(bus_entry
-		(at 92.71 71.12)
-		(size -2.54 2.54)
+		(at 199.39 71.12)
+		(size 2.54 2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1488,8 +1464,8 @@
 		(uuid "dafb1612-5ad3-4369-af2d-0ea47e005915")
 	)
 	(bus_entry
-		(at 177.8 72.39)
-		(size 2.54 -2.54)
+		(at 114.3 72.39)
+		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1498,7 +1474,7 @@
 	)
 	(polyline
 		(pts
-			(xy 203.2 80.01) (xy 200.66 80.01)
+			(xy 88.9 80.01) (xy 91.44 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1508,17 +1484,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 97.79) (xy 187.96 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03cb016b-f62d-40c4-b79c-5aa5a1d48912")
-	)
-	(wire
-		(pts
-			(xy 157.48 102.87) (xy 157.48 97.79)
+			(xy 134.62 102.87) (xy 134.62 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1528,17 +1494,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 87.63) (xy 149.86 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07b90202-7ce3-484a-b4ef-9d3984e7f832")
-	)
-	(wire
-		(pts
-			(xy 193.04 80.01) (xy 187.96 80.01)
+			(xy 99.06 80.01) (xy 142.24 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1548,7 +1504,7 @@
 	)
 	(polyline
 		(pts
-			(xy 203.2 90.17) (xy 200.66 90.17)
+			(xy 88.9 90.17) (xy 91.44 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1558,7 +1514,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 93.98) (xy 121.92 93.98)
+			(xy 199.39 93.98) (xy 170.18 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1568,7 +1524,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 72.39) (xy 149.86 72.39)
+			(xy 114.3 72.39) (xy 142.24 72.39)
 		)
 		(stroke
 			(width 0)
@@ -1578,7 +1534,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 97.79) (xy 190.5 97.79)
+			(xy 99.06 97.79) (xy 101.6 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1588,7 +1544,7 @@
 	)
 	(bus
 		(pts
-			(xy 90.17 107.95) (xy 72.39 107.95)
+			(xy 201.93 107.95) (xy 219.71 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1598,17 +1554,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 82.55) (xy 154.94 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20066925-085a-4faa-a5dc-e8e6a6cc1956")
-	)
-	(wire
-		(pts
-			(xy 190.5 92.71) (xy 190.5 87.63)
+			(xy 101.6 92.71) (xy 101.6 87.63)
 		)
 		(stroke
 			(width 0)
@@ -1618,7 +1564,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 82.55) (xy 193.04 82.55)
+			(xy 101.6 82.55) (xy 99.06 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1628,7 +1574,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 77.47) (xy 190.5 82.55)
+			(xy 101.6 77.47) (xy 101.6 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1638,7 +1584,7 @@
 	)
 	(polyline
 		(pts
-			(xy 215.9 82.55) (xy 213.36 82.55)
+			(xy 76.2 82.55) (xy 78.74 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1648,7 +1594,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 55.88) (xy 121.92 55.88)
+			(xy 199.39 55.88) (xy 170.18 55.88)
 		)
 		(stroke
 			(width 0)
@@ -1658,27 +1604,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 82.55) (xy 154.94 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d33c64a-cc29-487b-a447-a58dff6f2dda")
-	)
-	(wire
-		(pts
-			(xy 154.94 80.01) (xy 149.86 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40b52de1-313a-4169-903d-53f04e6aafc7")
-	)
-	(wire
-		(pts
-			(xy 190.5 87.63) (xy 193.04 87.63)
+			(xy 101.6 87.63) (xy 99.06 87.63)
 		)
 		(stroke
 			(width 0)
@@ -1688,27 +1614,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 80.01) (xy 187.96 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44a655f8-fff9-4740-9093-2efc4510fa87")
-	)
-	(wire
-		(pts
-			(xy 187.96 85.09) (xy 185.42 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45d32708-b4aa-4518-93c7-b286cb5adcbb")
-	)
-	(wire
-		(pts
-			(xy 154.94 95.25) (xy 154.94 92.71)
+			(xy 137.16 95.25) (xy 137.16 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1718,17 +1624,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 92.71) (xy 154.94 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54924b31-ce05-4820-917d-d85fe3ef9be2")
-	)
-	(wire
-		(pts
-			(xy 92.71 71.12) (xy 121.92 71.12)
+			(xy 199.39 71.12) (xy 170.18 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1738,7 +1634,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 86.36) (xy 121.92 86.36)
+			(xy 199.39 86.36) (xy 170.18 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1748,7 +1644,7 @@
 	)
 	(polyline
 		(pts
-			(xy 200.66 87.63) (xy 215.9 87.63)
+			(xy 91.44 87.63) (xy 76.2 87.63)
 		)
 		(stroke
 			(width 0)
@@ -1758,17 +1654,17 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 85.09) (xy 187.96 85.09)
+			(xy 138.43 86.36) (xy 142.24 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7fc7a628-8fc7-46dd-b024-b99454bcb535")
+		(uuid "7cff5ebd-7673-4970-b25e-aaf045c248c5")
 	)
 	(polyline
 		(pts
-			(xy 215.9 95.25) (xy 213.36 95.25)
+			(xy 76.2 95.25) (xy 78.74 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1778,7 +1674,7 @@
 	)
 	(polyline
 		(pts
-			(xy 200.66 92.71) (xy 215.9 92.71)
+			(xy 91.44 92.71) (xy 76.2 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1788,7 +1684,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 101.6) (xy 121.92 101.6)
+			(xy 199.39 101.6) (xy 170.18 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1798,7 +1694,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 63.5) (xy 121.92 63.5)
+			(xy 199.39 63.5) (xy 170.18 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1808,7 +1704,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 95.25) (xy 193.04 95.25)
+			(xy 99.06 95.25) (xy 134.62 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1818,7 +1714,7 @@
 	)
 	(polyline
 		(pts
-			(xy 215.9 92.71) (xy 215.9 90.17)
+			(xy 76.2 92.71) (xy 76.2 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1828,7 +1724,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 78.74) (xy 121.92 78.74)
+			(xy 199.39 78.74) (xy 170.18 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1838,17 +1734,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 90.17) (xy 185.42 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "987cfcfa-8a04-45e0-a51e-12fb9ff74b30")
-	)
-	(wire
-		(pts
-			(xy 177.8 57.15) (xy 149.86 57.15)
+			(xy 114.3 57.15) (xy 142.24 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1858,7 +1744,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 64.77) (xy 149.86 64.77)
+			(xy 114.3 64.77) (xy 142.24 64.77)
 		)
 		(stroke
 			(width 0)
@@ -1866,19 +1752,9 @@
 		)
 		(uuid "9e4271ff-9fd1-42e8-91c8-3ad33e7819ed")
 	)
-	(wire
-		(pts
-			(xy 187.96 85.09) (xy 187.96 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8d36434-43d9-45b5-85bc-f75df6417a18")
-	)
 	(polyline
 		(pts
-			(xy 200.66 97.79) (xy 215.9 97.79)
+			(xy 91.44 97.79) (xy 76.2 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1886,19 +1762,9 @@
 		)
 		(uuid "afe2d165-cebc-4430-a7bc-1fe2cc232345")
 	)
-	(wire
-		(pts
-			(xy 187.96 97.79) (xy 157.48 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b034d3b3-d4f4-4623-8820-2918cd5a5e39")
-	)
 	(bus
 		(pts
-			(xy 180.34 69.85) (xy 180.34 50.8)
+			(xy 111.76 69.85) (xy 111.76 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1908,7 +1774,7 @@
 	)
 	(polyline
 		(pts
-			(xy 215.9 97.79) (xy 215.9 95.25)
+			(xy 76.2 97.79) (xy 76.2 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1918,17 +1784,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 80.01) (xy 185.42 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b50be223-d533-4344-9dcd-d0885a143630")
-	)
-	(wire
-		(pts
-			(xy 190.5 87.63) (xy 190.5 82.55)
+			(xy 101.6 87.63) (xy 101.6 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1938,7 +1794,7 @@
 	)
 	(polyline
 		(pts
-			(xy 215.9 87.63) (xy 215.9 82.55)
+			(xy 76.2 87.63) (xy 76.2 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1948,7 +1804,7 @@
 	)
 	(polyline
 		(pts
-			(xy 215.9 90.17) (xy 213.36 90.17)
+			(xy 76.2 90.17) (xy 78.74 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1958,7 +1814,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 90.17) (xy 187.96 90.17)
+			(xy 99.06 90.17) (xy 137.16 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1968,17 +1824,17 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 90.17) (xy 187.96 92.71)
+			(xy 138.43 86.36) (xy 138.43 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c9b4627b-a77a-42bc-8f09-b4ac3ab48570")
+		(uuid "cb89a6c2-222a-45d4-83c7-760c99806c45")
 	)
 	(bus
 		(pts
-			(xy 180.34 50.8) (xy 184.15 50.8)
+			(xy 111.76 48.26) (xy 97.79 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1988,17 +1844,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 95.25) (xy 185.42 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc08e5e5-8d15-4023-b5b7-4e164e8f0d0e")
-	)
-	(wire
-		(pts
-			(xy 190.5 92.71) (xy 193.04 92.71)
+			(xy 101.6 92.71) (xy 99.06 92.71)
 		)
 		(stroke
 			(width 0)
@@ -2008,7 +1854,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 102.87) (xy 157.48 102.87)
+			(xy 142.24 102.87) (xy 134.62 102.87)
 		)
 		(stroke
 			(width 0)
@@ -2018,7 +1864,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 95.25) (xy 154.94 95.25)
+			(xy 142.24 95.25) (xy 137.16 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2028,7 +1874,7 @@
 	)
 	(polyline
 		(pts
-			(xy 203.2 85.09) (xy 200.66 85.09)
+			(xy 88.9 85.09) (xy 91.44 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2038,7 +1884,7 @@
 	)
 	(polyline
 		(pts
-			(xy 203.2 95.25) (xy 200.66 95.25)
+			(xy 88.9 95.25) (xy 91.44 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2048,7 +1894,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 97.79) (xy 190.5 92.71)
+			(xy 101.6 97.79) (xy 101.6 92.71)
 		)
 		(stroke
 			(width 0)
@@ -2056,9 +1902,19 @@
 		)
 		(uuid "f6d49236-8789-4eac-aef8-4dfed0fa0a45")
 	)
+	(wire
+		(pts
+			(xy 99.06 85.09) (xy 138.43 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f70eff00-7d4c-41b2-a568-d846cc264d94")
+	)
 	(bus
 		(pts
-			(xy 90.17 58.42) (xy 90.17 107.95)
+			(xy 201.93 58.42) (xy 201.93 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2067,299 +1923,170 @@
 		(uuid "fa396bb2-24d0-4ea0-9815-57699ee8efbd")
 	)
 	(label "SPRAY_AIR_INT_STATUS"
-		(at 120.65 55.88 180)
+		(at 171.45 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "094fc53e-e2df-4eef-aee3-64ed39f31e79")
 	)
 	(label "RESET_BUTTON_INT_STATUS"
-		(at 120.65 93.98 180)
+		(at 171.45 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "100109fa-12c5-49b6-8f31-3011f985ee9e")
 	)
-	(label "MANUAL_SWITCH_INT_STATUS"
-		(at 120.65 78.74 180)
+	(label "MANUAL_SWITCH_EXT_STATUS"
+		(at 105.41 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
+		)
+		(uuid "10a0e02f-dc36-4d38-9cc9-52eec345cb07")
+	)
+	(label "BLOWER_SWITCH_EXT_STATUS"
+		(at 105.41 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b547f07-00fc-4d2c-9ab9-f32157a597c8")
+	)
+	(label "MANUAL_SWITCH_INT_STATUS"
+		(at 171.45 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
 		(uuid "36e7d7cf-8ad9-46a7-bfcd-5f66adde7acd")
 	)
 	(label "BLOWER_SWITCH_INT_STATUS"
-		(at 120.65 101.6 180)
+		(at 171.45 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "44f2ae59-67fb-489b-9d29-8b09292866da")
 	)
 	(label "SPRAY_AIR_EXT_STATUS"
-		(at 151.13 57.15 0)
+		(at 140.97 57.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "51ae02c5-7949-4b26-9144-244a21cd3ff7")
 	)
 	(label "LIGHT_LENS_INT_STATUS"
-		(at 120.65 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "573ba382-e106-46cc-9ec4-6fb48a0fd1e1")
-	)
-	(label "AUTO_SWITCH_INT_STATUS"
-		(at 120.65 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a44f4f5c-f512-4b0b-800a-1971fbeac89e")
-	)
-	(label "DOOR_SWITCH_EXT_STATUS"
-		(at 151.13 72.39 0)
+		(at 171.45 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
+		)
+		(uuid "573ba382-e106-46cc-9ec4-6fb48a0fd1e1")
+	)
+	(label "RESET_BUTTON_EXT_STATUS"
+		(at 105.41 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f0e6991-0e3a-4893-a318-257f3bda98c9")
+	)
+	(label "AUTO_SWITCH_INT_STATUS"
+		(at 171.45 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a44f4f5c-f512-4b0b-800a-1971fbeac89e")
+	)
+	(label "AUTO_SWITCH_EXT_STATUS"
+		(at 105.41 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf623622-6ef1-42c3-8118-511b5ac06e00")
+	)
+	(label "DOOR_SWITCH_EXT_STATUS"
+		(at 140.97 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
 		)
 		(uuid "c8cf65c3-e476-4525-8d32-feb3d4b343ba")
 	)
 	(label "LIGHT_LENS_EXT_STATUS"
-		(at 151.13 64.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d32dce2d-7b54-4295-b30c-fec0c8abb33a")
-	)
-	(label "DOOR_SWITCH_INT_STATUS"
-		(at 120.65 71.12 180)
+		(at 140.97 64.77 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
+		(uuid "d32dce2d-7b54-4295-b30c-fec0c8abb33a")
+	)
+	(label "DOOR_SWITCH_INT_STATUS"
+		(at 171.45 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
 		(uuid "f237d3a6-e46c-4320-899b-9b19670de133")
 	)
-	(global_label "BLOWER_SWITCH_EXT_STATUS"
+	(hierarchical_label "{interlocks_EXT_BUS}"
 		(shape input)
-		(at 185.42 95.25 180)
-		(fields_autoplaced yes)
+		(at 97.79 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
-		)
-		(uuid "0d8b1315-bc5c-4200-b79d-ba4ce9580bb5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 155.3416 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "DOOR_SWITCH_EXT_STATUS"
-		(shape input)
-		(at 208.28 71.12 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1ac3cd44-1d82-4664-b0da-90d3a691ea22")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.0604 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "AUTO_SWITCH_EXT_STATUS"
-		(shape input)
-		(at 185.42 85.09 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2f6482dc-8fe1-4f8d-926a-c883568f9a4c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.1234 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "RESET_BUTTON_EXT_STATUS"
-		(shape input)
-		(at 185.42 90.17 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4999433c-a50c-42bb-b9b8-0499c2c6a6bd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.7326 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "SPRAY_AIR_EXT_STATUS"
-		(shape input)
-		(at 208.28 55.88 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7c52244f-0fa1-40c3-a4bc-ce6ae4f711fe")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 233.1575 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "LIGHT_LENS_EXT_STATUS"
-		(shape input)
-		(at 208.28 63.5 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a983b845-3007-4b84-a3d3-b4b7aff129e8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 233.9437 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MANUAL_SWITCH_EXT_STATUS"
-		(shape input)
-		(at 185.42 80.01 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f4d99bfb-37b1-44b8-88b4-8d12f435ebf0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 155.5229 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(hierarchical_label "interlocks_EXT_BUS"
-		(shape input)
-		(at 184.15 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
 		)
 		(uuid "6efba3ee-4c7f-4d11-8b53-2f26d12306fb")
 	)
 	(hierarchical_label "{ui_interlocks_INT_BUS}"
 		(shape input)
-		(at 72.39 107.95 180)
+		(at 219.71 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "9c50e079-8fe2-4a1d-8539-4426a4163b88")
 	)
 	(symbol
 		(lib_id "Switch:SW_DP3T")
-		(at 208.28 82.55 0)
-		(mirror y)
+		(at 83.82 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -2369,7 +2096,7 @@
 		(dnp no)
 		(uuid "24376795-e366-45a1-8659-9c8ace526f7e")
 		(property "Reference" "SW4"
-			(at 208.28 77.47 0)
+			(at 83.82 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2380,7 +2107,7 @@
 			)
 		)
 		(property "Value" "SW_DP3T"
-			(at 208.28 87.63 0)
+			(at 83.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2391,7 +2118,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 224.155 78.105 0)
+			(at 67.945 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2402,7 +2129,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 224.155 78.105 0)
+			(at 67.945 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2413,7 +2140,7 @@
 			)
 		)
 		(property "Description" "Switch, three position, dual pole triple throw, 3 position switch, SP3T"
-			(at 208.28 82.55 0)
+			(at 83.82 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2458,8 +2185,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPST")
-		(at 208.28 95.25 0)
-		(mirror y)
+		(at 83.82 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -2470,7 +2196,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e6eaa2f-c26c-41cd-9715-420bd4673a8e")
 		(property "Reference" "SW6"
-			(at 208.28 88.9 0)
+			(at 83.82 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2481,7 +2207,7 @@
 			)
 		)
 		(property "Value" "SW_SPST"
-			(at 208.28 91.44 0)
+			(at 83.82 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2492,7 +2218,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 95.25 0)
+			(at 83.82 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2503,7 +2229,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 95.25 0)
+			(at 83.82 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2514,7 +2240,7 @@
 			)
 		)
 		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 208.28 95.25 0)
+			(at 83.82 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2541,8 +2267,7 @@
 	)
 	(symbol
 		(lib_id "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS")
-		(at 190.5 77.47 0)
-		(mirror y)
+		(at 101.6 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2552,7 +2277,7 @@
 		(dnp no)
 		(uuid "62f9fbc0-ba97-4fb2-a9a5-4073a6fdfc6c")
 		(property "Reference" "#PWR012"
-			(at 190.5 81.28 0)
+			(at 101.6 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2563,7 +2288,7 @@
 			)
 		)
 		(property "Value" "+23.3VDC_ALL_INTERLOCKS"
-			(at 207.01 75.692 0)
+			(at 85.09 75.692 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2573,7 +2298,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 77.47 0)
+			(at 101.6 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2584,7 +2309,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 77.47 0)
+			(at 101.6 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2597,7 +2322,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
-			(at 190.5 77.47 0)
+			(at 101.6 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2621,8 +2346,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 208.28 90.17 0)
-		(mirror y)
+		(at 83.82 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -2632,7 +2356,7 @@
 		(dnp no)
 		(uuid "6adb353f-6af7-4803-8a96-4e1692f6fb77")
 		(property "Reference" "SW5"
-			(at 210.82 85.09 0)
+			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2644,7 +2368,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 208.28 91.694 0)
+			(at 83.82 91.694 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2655,7 +2379,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 85.09 0)
+			(at 83.82 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2666,7 +2390,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 85.09 0)
+			(at 83.82 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2677,7 +2401,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 208.28 90.17 0)
+			(at 83.82 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2704,7 +2428,8 @@
 	)
 	(symbol
 		(lib_id "8 Pin Terminal Block:1935226")
-		(at 198.12 87.63 0)
+		(at 93.98 87.63 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2714,7 +2439,7 @@
 		(dnp no)
 		(uuid "fc5470fa-f4c4-4674-843b-e27ed0feda9b")
 		(property "Reference" "J2"
-			(at 198.12 104.14 0)
+			(at 93.98 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2724,7 +2449,7 @@
 			)
 		)
 		(property "Value" "1935226"
-			(at 198.12 101.6 0)
+			(at 93.98 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2734,7 +2459,7 @@
 			)
 		)
 		(property "Footprint" "1935226:PHOENIX_1935226"
-			(at 198.12 87.63 0)
+			(at 93.98 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2746,7 +2471,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1935226_Phoenix_Contact.pdf"
-			(at 198.12 87.63 0)
+			(at 93.98 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2758,7 +2483,7 @@
 			)
 		)
 		(property "Description" "PCB Terminal Screw 5mm 16AWG 400V 17.5A 8 Position COMBICON PT Series | Phoenix Contact 1935226"
-			(at 198.12 87.63 0)
+			(at 93.98 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2770,7 +2495,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/1935226_Phoenix_Contact.pdf"
-			(at 198.12 87.63 0)
+			(at 93.98 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2782,7 +2507,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Phoenix Contact"
-			(at 198.12 87.63 0)
+			(at 93.98 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2794,7 +2519,7 @@
 			)
 		)
 		(property "MPN" "1935226"
-			(at 198.12 87.63 0)
+			(at 93.98 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2806,7 +2531,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/1935226/Phoenix+Contact/view-part/"
-			(at 198.12 87.63 0)
+			(at 93.98 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2851,7 +2576,7 @@
 		)
 	)
 	(sheet
-		(at 121.92 85.09)
+		(at 142.24 85.09)
 		(size 27.94 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2866,7 +2591,7 @@
 		)
 		(uuid "1d43d742-b069-419a-bf03-50342513f52f")
 		(property "Sheetname" "Status Inputs 5"
-			(at 121.92 84.3784 0)
+			(at 142.24 84.3784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2877,7 +2602,7 @@
 			)
 		)
 		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
-			(at 121.92 90.17 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2889,23 +2614,23 @@
 			)
 		)
 		(pin "EXT Status" input
-			(at 149.86 87.63 0)
+			(at 142.24 86.36 180)
 			(uuid "9e7cd0c2-d74b-4403-9835-1d0735753d39")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "INT Status" output
-			(at 121.92 86.36 180)
+			(at 170.18 86.36 0)
 			(uuid "df26b093-7a30-4ca0-9322-4821616a21e1")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(instances
@@ -2917,7 +2642,7 @@
 		)
 	)
 	(sheet
-		(at 121.92 92.71)
+		(at 142.24 92.71)
 		(size 27.94 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2932,7 +2657,7 @@
 		)
 		(uuid "294df4fa-1f3e-4c4a-9379-182a5d53cba8")
 		(property "Sheetname" "Status Inputs 6"
-			(at 121.92 91.9984 0)
+			(at 142.24 91.9984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2943,7 +2668,7 @@
 			)
 		)
 		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
-			(at 121.92 97.79 0)
+			(at 142.24 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2955,23 +2680,23 @@
 			)
 		)
 		(pin "EXT Status" input
-			(at 149.86 95.25 0)
+			(at 142.24 95.25 180)
 			(uuid "a83e1339-2710-4723-9457-6e69fd43444b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "INT Status" output
-			(at 121.92 93.98 180)
+			(at 170.18 93.98 0)
 			(uuid "58870f4d-aa00-479f-83ba-8a3b387f471b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(instances
@@ -2983,7 +2708,7 @@
 		)
 	)
 	(sheet
-		(at 121.92 62.23)
+		(at 142.24 62.23)
 		(size 27.94 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2998,7 +2723,7 @@
 		)
 		(uuid "72f653aa-2749-4ac2-9c1c-904061223bcd")
 		(property "Sheetname" "Status Inputs 2"
-			(at 121.92 61.5184 0)
+			(at 142.24 61.5184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3009,7 +2734,7 @@
 			)
 		)
 		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
-			(at 121.92 67.31 0)
+			(at 142.24 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3021,23 +2746,23 @@
 			)
 		)
 		(pin "EXT Status" input
-			(at 149.86 64.77 0)
+			(at 142.24 64.77 180)
 			(uuid "802c8d52-2182-4ea9-9a45-69238d2bc3ee")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "INT Status" output
-			(at 121.92 63.5 180)
+			(at 170.18 63.5 0)
 			(uuid "6a234f98-dedb-4e93-a684-7b59253c3db7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(instances
@@ -3049,7 +2774,7 @@
 		)
 	)
 	(sheet
-		(at 121.92 77.47)
+		(at 142.24 77.47)
 		(size 27.94 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3064,7 +2789,7 @@
 		)
 		(uuid "7ab83418-9634-4c4a-9083-26de95a82a22")
 		(property "Sheetname" "Status Inputs 4"
-			(at 121.92 76.7584 0)
+			(at 142.24 76.7584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3075,7 +2800,7 @@
 			)
 		)
 		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
-			(at 121.92 82.55 0)
+			(at 142.24 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3087,23 +2812,23 @@
 			)
 		)
 		(pin "EXT Status" input
-			(at 149.86 80.01 0)
+			(at 142.24 80.01 180)
 			(uuid "1b1c3870-6a01-4b05-91fd-eb69c221bce1")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "INT Status" output
-			(at 121.92 78.74 180)
+			(at 170.18 78.74 0)
 			(uuid "19ec28b2-13d6-4a75-bb3c-8acc0c785480")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(instances
@@ -3115,7 +2840,7 @@
 		)
 	)
 	(sheet
-		(at 121.92 100.33)
+		(at 142.24 100.33)
 		(size 27.94 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3130,7 +2855,7 @@
 		)
 		(uuid "d24730d8-5710-4d5a-9c97-8f9c51f0e3a5")
 		(property "Sheetname" "Status Inputs 7"
-			(at 121.92 99.6184 0)
+			(at 142.24 99.6184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3141,7 +2866,7 @@
 			)
 		)
 		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
-			(at 121.92 105.41 0)
+			(at 142.24 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3153,23 +2878,23 @@
 			)
 		)
 		(pin "EXT Status" input
-			(at 149.86 102.87 0)
+			(at 142.24 102.87 180)
 			(uuid "28989b8c-672b-462e-a49e-2db6c50a4652")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "INT Status" output
-			(at 121.92 101.6 180)
+			(at 170.18 101.6 0)
 			(uuid "659a69ab-80d2-4c59-9051-e71dd1bff39d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(instances
@@ -3181,7 +2906,7 @@
 		)
 	)
 	(sheet
-		(at 121.92 54.61)
+		(at 142.24 54.61)
 		(size 27.94 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3196,7 +2921,7 @@
 		)
 		(uuid "da8bbc93-3638-4a56-b28b-280e3f553f24")
 		(property "Sheetname" "Status Inputs 1"
-			(at 121.92 53.8984 0)
+			(at 142.24 53.8984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3207,7 +2932,7 @@
 			)
 		)
 		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
-			(at 121.92 49.784 0)
+			(at 142.24 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3218,23 +2943,23 @@
 			)
 		)
 		(pin "EXT Status" input
-			(at 149.86 57.15 0)
+			(at 142.24 57.15 180)
 			(uuid "278eb10f-a5f3-448f-bbfc-10cd7ec5d5ff")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "INT Status" output
-			(at 121.92 55.88 180)
+			(at 170.18 55.88 0)
 			(uuid "de37d459-548e-43ab-ad5b-d5ef8a67aab7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(instances
@@ -3246,7 +2971,7 @@
 		)
 	)
 	(sheet
-		(at 121.92 69.85)
+		(at 142.24 69.85)
 		(size 27.94 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3261,7 +2986,7 @@
 		)
 		(uuid "dedd81f2-ae05-4cd0-beec-3a99b33f279f")
 		(property "Sheetname" "Status Inputs 3"
-			(at 121.92 69.1384 0)
+			(at 142.24 69.1384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3272,7 +2997,7 @@
 			)
 		)
 		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
-			(at 121.92 74.93 0)
+			(at 142.24 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3284,23 +3009,23 @@
 			)
 		)
 		(pin "EXT Status" input
-			(at 149.86 72.39 0)
+			(at 142.24 72.39 180)
 			(uuid "7949bc29-5dd5-4e56-af61-c28576ae2f9d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "INT Status" output
-			(at 121.92 71.12 180)
+			(at 170.18 71.12 0)
 			(uuid "82e07057-03c7-434f-9247-4bb2cbe33622")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(instances
