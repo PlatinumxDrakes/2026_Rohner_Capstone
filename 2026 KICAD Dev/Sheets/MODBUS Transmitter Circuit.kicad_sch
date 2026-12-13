@@ -1000,6 +1000,389 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "470 Ohm:RC0603FR-07470RL"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 11.43 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "470 Ω"
+				(at 14.224 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "RC0603FR-07470RL:RESC1608X55"
+				(at 0.508 -11.684 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
+				(at 0.508 -11.684 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "470 Ohms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film"
+				(at 0.508 -11.684 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
+				(at 0.508 -11.684 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Yageo"
+				(at 0.508 -11.684 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "RC0603FR-07470RL"
+				(at 21.844 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.762 0.762)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0603FR-07470RL/Yageo/view-part/"
+				(at 0.508 -11.684 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "RC0603FR-07470RL_0_1"
+				(rectangle
+					(start 2.54 1.016)
+					(end -2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RC0603FR-07470RL_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "5V Green LED:LTST-C191KGKT"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 14.478 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "GREEN LED"
+				(at 16.764 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "LTST-C191KGKT:0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/LTST-C191KGKT_Lite-On_Inc..pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "Green 571nm LED Indication - Discrete 2V 0603 (1608 Metric)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/LTST-C191KGKT_Lite-On_Inc..pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Lite-On Inc."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "LTST-C191KGKT"
+				(at 28.448 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.762 0.762)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/LTST-C191KGKT/Lite-On/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "LTST-C191KGKT_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LTST-C191KGKT_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
@@ -4075,6 +4458,410 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "PH1-03-UA_1"
+			(body_styles demorgan)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 8.128 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Value" "PH1-03-UA"
+				(at 0 5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Footprint" "CONN_PH1-03-UA_ADM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "PH1-03-UA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PH1-03-UA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CONN_PH1-03-UA_ADM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PH1-03-UA_1_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PH1-03-UA_1_1_2"
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -7.62) (xy 12.7 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 8.89 0.8467)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 8.89 -0.8467)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 8.89 -1.6933)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 8.89 -3.3867)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -5.08) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -5.08) (xy 8.89 -4.2333)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -5.08) (xy 8.89 -5.9267)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -7.62) (xy 12.7 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3.3V"
 			(power global)
 			(pin_numbers
@@ -4814,7 +5601,7 @@
 	)
 	(text_box "Configure the J4 jumper based on the device's position on the RS-485 bus:\n\n• Bus Ends (Terminated - 120 Ω): \nJumper Pins 2-3\n\n• Intermediate Nodes (Unterminated): \nJumper Pins 1-2"
 		(exclude_from_sim no)
-		(at 193.04 60.9115 0)
+		(at 193.04 58.6508 0)
 		(size 25.4 26.4392)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -5520,6 +6307,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 68.58) (xy 160.02 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "248a3275-ff62-40c7-b351-24fc0ad635be")
+	)
+	(wire
+		(pts
 			(xy 662.94 111.76) (xy 698.5 111.76)
 		)
 		(stroke
@@ -6140,6 +6937,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 68.58) (xy 139.7 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73e8545a-52fc-4c3f-bd23-ed171641e60b")
+	)
+	(wire
+		(pts
 			(xy 684.53 130.81) (xy 684.53 134.62)
 		)
 		(stroke
@@ -6400,16 +7207,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 60.96) (xy 162.56 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1686391-1a66-40ab-b03c-30ad384e7cf4")
-	)
-	(wire
-		(pts
 			(xy 684.53 123.19) (xy 684.53 121.92)
 		)
 		(stroke
@@ -6540,6 +7337,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 68.58) (xy 152.4 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8bb328d-8f9a-4765-9d6e-a6161fb54172")
+	)
+	(wire
+		(pts
 			(xy 773.43 170.18) (xy 803.91 170.18)
 		)
 		(stroke
@@ -6650,13 +7457,23 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 71.12) (xy 165.1 73.66)
+			(xy 208.28 95.25) (xy 210.82 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c41bfccb-32a1-445a-83c1-5712f8a7b5e4")
+	)
+	(wire
+		(pts
+			(xy 139.7 68.58) (xy 139.7 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4349cbc-baae-4886-a4c1-b11be5eb82d8")
 	)
 	(wire
 		(pts
@@ -6840,7 +7657,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 60.96) (xy 165.1 63.5)
+			(xy 198.12 95.25) (xy 200.66 95.25)
 		)
 		(stroke
 			(width 0)
@@ -7621,7 +8438,7 @@
 	)
 	(hierarchical_label "MODBUS_RW"
 		(shape input)
-		(at 162.56 60.96 180)
+		(at 198.12 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7673,7 +8490,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 165.1 73.66 0)
+		(at 210.82 95.25 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7683,8 +8500,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09055798-3e7f-4fc4-9637-052264ec0002")
-		(property "Reference" "#PWR0200"
-			(at 165.1 80.01 0)
+		(property "Reference" "#PWR063"
+			(at 217.17 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7695,7 +8512,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 165.1 77.47 0)
+			(at 214.63 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7705,7 +8522,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 73.66 0)
+			(at 210.82 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7716,7 +8533,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 73.66 0)
+			(at 210.82 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7727,7 +8544,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 165.1 73.66 0)
+			(at 210.82 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7743,7 +8560,95 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0200")
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "PH1-03-UA_1")
+		(lib_id "3 pin male for saddle jumper:PH1-03-UA")
+		(at 148.59 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "097d032b-e73c-4b9d-845f-cee8bd1562a3")
+		(property "Reference" "J11"
+			(at 153.67 123.1899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PH1-03-UA"
+			(at 153.67 125.7299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CONN_PH1-03-UA_ADM"
+			(at 148.59 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "PH1-03-UA"
+			(at 148.59 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ec5d452c-8a2d-43d7-a80a-ce8cb374d33f")
+		)
+		(pin "1"
+			(uuid "23d3b675-68c8-4f98-b6f8-d58181ad5d70")
+		)
+		(pin "3"
+			(uuid "8063c70a-9b18-4023-b664-576dc6dc0e59")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -7893,7 +8798,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18f64496-b3ab-4a32-bd97-a00bac6c4fc4")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR090"
 			(at 849.63 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7953,7 +8858,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR04")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -7971,7 +8876,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b3dd96c-4d37-48c1-86db-9fbb63737e72")
-		(property "Reference" "#PWR0212"
+		(property "Reference" "#PWR080"
 			(at 715.01 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -8032,7 +8937,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0212")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -8050,7 +8955,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d6d3f6c-7ca6-4ee2-9c12-4961e6f07c46")
-		(property "Reference" "C1"
+		(property "Reference" "C18"
 			(at 166.37 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8353,7 +9258,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C1")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -8372,7 +9277,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "207ab2bf-b8b9-49cc-9ba1-5b9c94424c83")
-		(property "Reference" "TH6"
+		(property "Reference" "TH5"
 			(at 721.6775 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8483,7 +9388,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "TH6")
+					(reference "TH5")
 					(unit 1)
 				)
 			)
@@ -8501,7 +9406,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "297d7e86-db47-4025-a251-3c87cb9f306b")
-		(property "Reference" "#PWR0191"
+		(property "Reference" "#PWR052"
 			(at 82.55 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8562,7 +9467,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0191")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -8580,7 +9485,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a46174b-c24a-4ae9-8ac3-ffda2713651f")
-		(property "Reference" "C9"
+		(property "Reference" "C16"
 			(at 85.09 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8883,7 +9788,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C9")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -8901,7 +9806,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e5d8272-2459-4b05-b374-bf908fb63f95")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR074"
 			(at 618.49 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -8962,7 +9867,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0205")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -8980,7 +9885,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ba82b0b-1a97-4313-8be8-009ec7dc38bd")
-		(property "Reference" "#PWR0228"
+		(property "Reference" "#PWR093"
 			(at 909.32 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9041,7 +9946,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0228")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -9059,7 +9964,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4001fd49-faaa-41fd-b22e-8641c794b6bf")
-		(property "Reference" "#PWR0223"
+		(property "Reference" "#PWR086"
 			(at 789.94 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9120,7 +10025,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0223")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -9216,7 +10121,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41bb43a7-4c22-4486-8a48-78a4c686478c")
-		(property "Reference" "#PWR0211"
+		(property "Reference" "#PWR079"
 			(at 670.56 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9277,7 +10182,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0211")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -9295,7 +10200,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43a3c336-04a4-4d69-8001-8a305995589a")
-		(property "Reference" "#PWR0209"
+		(property "Reference" "#PWR078"
 			(at 674.37 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -9356,7 +10261,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0209")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -9374,7 +10279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45cadaa1-3ff1-458c-a855-73b2662161aa")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR067"
 			(at 455.93 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9435,7 +10340,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0112")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -9453,7 +10358,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b243a14-9013-48bd-b2c0-2033f88689ba")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR070"
 			(at 539.75 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9514,7 +10419,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0117")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -9532,7 +10437,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c060f25-b736-4e7b-9266-baa4568d3b63")
-		(property "Reference" "C12"
+		(property "Reference" "C21"
 			(at 527.05 89.5349 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9646,7 +10551,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C12")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -9664,7 +10569,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4cd41392-736d-4f7d-a1a4-837c7c459da8")
-		(property "Reference" "R21"
+		(property "Reference" "R22"
 			(at 687.07 125.0949 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9778,7 +10683,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "R21")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -9796,7 +10701,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4fcf79ff-80c3-499b-8b13-6a55efef72eb")
-		(property "Reference" "#PWR0207"
+		(property "Reference" "#PWR076"
 			(at 665.48 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -9856,7 +10761,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0207")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -9874,7 +10779,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "578abc4a-b74a-4588-a9a5-cb6499344d71")
-		(property "Reference" "#PWR0190"
+		(property "Reference" "#PWR073"
 			(at 598.17 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9935,7 +10840,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0190")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -9954,7 +10859,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5de69446-2445-49f7-b753-8aaeb13bb109")
-		(property "Reference" "TH7"
+		(property "Reference" "TH6"
 			(at 722.3125 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10065,139 +10970,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "TH7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "10k Ohm 0.1W Resistor:CRCW040210K0FKED")
-		(at 165.1 67.31 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f037963-e7aa-44d9-b083-200944d441c2")
-		(property "Reference" "R11"
-			(at 167.64 65.4049 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10 kΩ"
-			(at 167.64 67.9449 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CRCW040210K0FKED:RESC1005X40N"
-			(at 165.1 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/CRCW040210K0FKED_Vishay.pdf"
-			(at 165.1 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "Resistor;Thick Film;10 Kilohms;0.063 W;1%;SMT;0402;TCR 37 ppm/DegC;Tape and Reel | Vishay Dale CRCW040210K0FKED"
-			(at 165.1 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/CRCW040210K0FKED_Vishay.pdf"
-			(at 165.1 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Vishay Dale"
-			(at 165.1 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "CRCW040210K0FKED"
-			(at 167.64 69.85 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/CRCW040210K0FKED/Dale/view-part/"
-			(at 165.1 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "e56fd74b-9842-45d9-bf6d-87854af3102a")
-		)
-		(pin "1"
-			(uuid "6bb0b313-888d-4a6a-89f0-0d33baa3943a")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "R11")
+					(reference "TH6")
 					(unit 1)
 				)
 			)
@@ -10215,7 +10988,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64b92cf3-7adb-471b-b788-a7be9e9be02b")
-		(property "Reference" "#PWR0224"
+		(property "Reference" "#PWR089"
 			(at 848.36 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -10276,7 +11049,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0224")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -10293,7 +11066,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "64efb04d-a787-462d-96a3-078c98c38cde")
-		(property "Reference" "C24"
+		(property "Reference" "C26"
 			(at 858.52 110.744 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10599,92 +11372,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 148.59 124.46 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "67517e9a-eda0-4f3d-9d43-144a9ac74045")
-		(property "Reference" "J4"
-			(at 153.67 123.1899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x03"
-			(at 153.67 125.7299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 148.59 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 148.59 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e8020c1a-7cb6-41b1-8735-b30e621766cc")
-		)
-		(pin "1"
-			(uuid "9b511251-a677-48c7-82b0-819fedaf3811")
-		)
-		(pin "3"
-			(uuid "ce4d9d7b-8b3a-48ab-b9d6-23a48cca245c")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "J4")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -10702,7 +11390,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6822be69-7dca-4650-bbab-e225ffd74060")
-		(property "Reference" "#PWR0227"
+		(property "Reference" "#PWR092"
 			(at 872.49 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -10762,7 +11450,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0227")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -10779,7 +11467,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "683012cc-7797-43f8-9b37-7780d3979447")
-		(property "Reference" "D6"
+		(property "Reference" "D18"
 			(at 704.215 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10844,7 +11532,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "D6")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -10861,7 +11549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68cb161b-88f5-4a70-be03-5aff158ccfe4")
-		(property "Reference" "D1"
+		(property "Reference" "D17"
 			(at 561.975 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10926,7 +11614,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "D1")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -10944,7 +11632,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68f95f18-c39c-4611-9b9d-3af50211acb4")
-		(property "Reference" "#PWR0194"
+		(property "Reference" "#PWR055"
 			(at 97.79 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11004,7 +11692,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0194")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -11022,7 +11710,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a98dcf5-7c68-4420-a8b6-0041bd07805e")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR058"
 			(at 138.43 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -11083,7 +11771,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0203")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -11101,7 +11789,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fadc0dd-0eb5-448e-b824-71e2439b9065")
-		(property "Reference" "#PWR0206"
+		(property "Reference" "#PWR075"
 			(at 633.73 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -11161,7 +11849,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0206")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -11179,7 +11867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70264a0a-462e-422b-9ec2-b6abd8cf5d60")
-		(property "Reference" "J1"
+		(property "Reference" "J12"
 			(at 551.18 130.8099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11246,7 +11934,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "J1")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -11264,7 +11952,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7078d211-3c11-42da-a34d-4c105077997c")
-		(property "Reference" "U4"
+		(property "Reference" "U8"
 			(at 645.16 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11455,7 +12143,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "U4")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -11474,7 +12162,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70c16715-3437-408f-8bed-3c5a4afea192")
-		(property "Reference" "U2"
+		(property "Reference" "U9"
 			(at 821.69 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11580,7 +12268,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "U2")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -11598,7 +12286,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74789960-1c11-4046-a415-e06905afb30c")
-		(property "Reference" "U3"
+		(property "Reference" "U6"
 			(at 109.22 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11789,7 +12477,136 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "U3")
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "10k Ohm 0.1W Resistor:CRCW040210K0FKED")
+		(at 204.47 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "750eb267-1b3b-46a8-8cb8-2328c8579d0c")
+		(property "Reference" "R18"
+			(at 204.47 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 kΩ"
+			(at 204.47 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CRCW040210K0FKED:RESC1005X40N"
+			(at 204.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/CRCW040210K0FKED_Vishay.pdf"
+			(at 204.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Resistor;Thick Film;10 Kilohms;0.063 W;1%;SMT;0402;TCR 37 ppm/DegC;Tape and Reel | Vishay Dale CRCW040210K0FKED"
+			(at 204.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/CRCW040210K0FKED_Vishay.pdf"
+			(at 204.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Vishay Dale"
+			(at 204.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "CRCW040210K0FKED"
+			(at 204.47 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/CRCW040210K0FKED/Dale/view-part/"
+			(at 204.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "206b8015-ae7e-44b8-8174-be1a7fe7cd30")
+		)
+		(pin "1"
+			(uuid "e9c3c191-a55f-43a9-830c-231c01be2268")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -11806,7 +12623,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75b34191-2dc7-4be0-9f0f-bb9ce5a6de8b")
-		(property "Reference" "D5"
+		(property "Reference" "D16"
 			(at 168.275 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11871,7 +12688,86 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "D5")
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDS")
+		(at 162.56 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "815c3cac-fb7e-4877-b2eb-2bdca93f1a79")
+		(property "Reference" "#PWR061"
+			(at 168.91 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDS"
+			(at 166.37 68.5799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
+			(at 162.56 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f3a7b9d-174b-4d83-9120-7ab2679df4df")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -11889,7 +12785,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84fa041e-7de7-4fdb-9116-c8a09994aac1")
-		(property "Reference" "#PWR0109"
+		(property "Reference" "#PWR064"
 			(at 466.09 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -11950,7 +12846,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0109")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -11968,7 +12864,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85d54947-7e92-47fd-ac33-6909517acd95")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR085"
 			(at 788.67 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -12028,7 +12924,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR012")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -12046,7 +12942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "87a8efa3-d2b1-4739-9db2-98120c7b5196")
-		(property "Reference" "#PWR0230"
+		(property "Reference" "#PWR081"
 			(at 712.47 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -12106,7 +13002,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0230")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -12124,7 +13020,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b5ec74b-e2ac-4f9f-8f57-ac4a95c0e83f")
-		(property "Reference" "PS1"
+		(property "Reference" "PS2"
 			(at 502.92 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12294,7 +13190,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "PS1")
+					(reference "PS2")
 					(unit 1)
 				)
 			)
@@ -12312,7 +13208,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8c71fb1c-5ccf-41f5-ba28-602d12bc7983")
-		(property "Reference" "#PWR0192"
+		(property "Reference" "#PWR053"
 			(at 72.39 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -12373,7 +13269,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0192")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -12391,7 +13287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91376e74-109d-475e-8e04-a7dc5053afd4")
-		(property "Reference" "#PWR0208"
+		(property "Reference" "#PWR077"
 			(at 674.37 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -12451,7 +13347,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0208")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -12470,7 +13366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92657903-d10b-4762-8bab-bd29694b71b2")
-		(property "Reference" "TH4"
+		(property "Reference" "TH2"
 			(at 186.3725 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12581,7 +13477,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "TH4")
+					(reference "TH2")
 					(unit 1)
 				)
 			)
@@ -12600,7 +13496,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9358a6d8-ea68-44f2-b730-8ea4b358888f")
-		(property "Reference" "TH2"
+		(property "Reference" "TH3"
 			(at 574.9925 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12711,7 +13607,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "TH2")
+					(reference "TH3")
 					(unit 1)
 				)
 			)
@@ -12729,7 +13625,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "93f6c063-53c6-4cbc-809c-ffe1aba42458")
-		(property "Reference" "#PWR0118"
+		(property "Reference" "#PWR071"
 			(at 556.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -12789,7 +13685,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0118")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -12807,7 +13703,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9971a2b2-01d1-4723-bb74-8ad5da0a55a5")
-		(property "Reference" "J6"
+		(property "Reference" "J14"
 			(at 862.33 135.8899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12874,7 +13770,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "J6")
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -12892,7 +13788,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a0ce4c0-42f9-4b42-b667-aa3704f4dc09")
-		(property "Reference" "#PWR0222"
+		(property "Reference" "#PWR084"
 			(at 767.08 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -12953,7 +13849,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0222")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -12971,7 +13867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ba7edef-daa3-4298-9c71-bc94a784d8e7")
-		(property "Reference" "#PWR0198"
+		(property "Reference" "#PWR059"
 			(at 148.59 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -13032,7 +13928,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0198")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -13050,7 +13946,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c4f46eb-3a38-4697-9ebd-0dde89dc253f")
-		(property "Reference" "C13"
+		(property "Reference" "C15"
 			(at 85.09 73.0249 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13164,7 +14060,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C13")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -13182,7 +14078,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f448ad4-b99f-4197-afc7-66eb934a18c1")
-		(property "Reference" "#PWR0221"
+		(property "Reference" "#PWR083"
 			(at 777.24 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -13243,7 +14139,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0221")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -13261,7 +14157,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a105a69f-40d7-4a41-a83a-f7fa0b0fca2a")
-		(property "Reference" "#PWR0210"
+		(property "Reference" "#PWR088"
 			(at 814.07 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -13322,7 +14218,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0210")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -13454,7 +14350,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6056337-b94f-418e-a5ae-c613e262f141")
-		(property "Reference" "TH3"
+		(property "Reference" "TH1"
 			(at 185.7375 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13565,7 +14461,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "TH3")
+					(reference "TH1")
 					(unit 1)
 				)
 			)
@@ -13583,7 +14479,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a78b3dbe-cc96-49a3-8c27-aafd94ff1d32")
-		(property "Reference" "C3"
+		(property "Reference" "C20"
 			(at 462.534 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13889,7 +14785,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C3")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -13907,7 +14803,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7b691c7-354f-43c5-ae03-9860f7d5894f")
-		(property "Reference" "#PWR0214"
+		(property "Reference" "#PWR082"
 			(at 735.33 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13968,7 +14864,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0214")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -13986,7 +14882,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7ff66f9-9748-408e-a85f-1038e9041ea7")
-		(property "Reference" "#PWR0201"
+		(property "Reference" "#PWR062"
 			(at 199.39 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -14047,7 +14943,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0201")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -14065,7 +14961,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8e885c2-c168-45b4-b3fc-91870cce6c19")
-		(property "Reference" "C18"
+		(property "Reference" "C25"
 			(at 773.684 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14371,7 +15267,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C18")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -14389,7 +15285,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab9d664f-be5c-47e2-9b0d-9830feec5994")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR065"
 			(at 455.93 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -14450,7 +15346,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0110")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -14468,7 +15364,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b29a0f38-bbd3-41f8-b43f-bfbac24865fb")
-		(property "Reference" "#PWR0193"
+		(property "Reference" "#PWR054"
 			(at 82.55 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -14529,7 +15425,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0193")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -14548,7 +15444,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b4e09a76-8713-4701-bf16-f42e87cc0846")
-		(property "Reference" "TH9"
+		(property "Reference" "TH8"
 			(at 886.1425 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14659,7 +15555,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "TH9")
+					(reference "TH8")
 					(unit 1)
 				)
 			)
@@ -14677,7 +15573,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b53e1f44-4ed5-4a11-9c4f-f7f779248eec")
-		(property "Reference" "PS2"
+		(property "Reference" "PS1"
 			(at 119.38 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14847,7 +15743,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "PS2")
+					(reference "PS1")
 					(unit 1)
 				)
 			)
@@ -14866,7 +15762,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b83651e0-faf6-493c-890b-791a9db82a71")
-		(property "Reference" "TH1"
+		(property "Reference" "TH4"
 			(at 574.9925 127 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14977,7 +15873,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "TH1")
+					(reference "TH4")
 					(unit 1)
 				)
 			)
@@ -14994,7 +15890,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "baa0aa7a-0bf9-44e0-b1cf-b3fce85e2de1")
-		(property "Reference" "D14"
+		(property "Reference" "D19"
 			(at 873.125 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15059,7 +15955,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "D14")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -15077,7 +15973,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bfb00df2-ceb5-4eb6-a252-4c145f4b251f")
-		(property "Reference" "#PWR0196"
+		(property "Reference" "#PWR057"
 			(at 138.43 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -15137,7 +16033,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0196")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -15284,7 +16180,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1943580-93de-40e1-a059-7781b264fb67")
-		(property "Reference" "R26"
+		(property "Reference" "R25"
 			(at 864.616 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15398,7 +16294,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "R26")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -15415,7 +16311,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c545cc19-f14d-4254-877e-84f371be2f7f")
-		(property "Reference" "C22"
+		(property "Reference" "C24"
 			(at 702.31 106.934 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15721,7 +16617,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C22")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -15739,7 +16635,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c631d3ce-34b4-4bbb-b151-e35c77ef766c")
-		(property "Reference" "#PWR0113"
+		(property "Reference" "#PWR069"
 			(at 537.21 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -15800,7 +16696,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0113")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -15818,7 +16714,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c84d58ea-9e02-4752-acff-001b8a79e6f2")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR087"
 			(at 817.88 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -15878,7 +16774,266 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR03")
+					(reference "#PWR087")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "470 Ohm:RC0603FR-07470RL")
+		(at 146.05 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cfd9347b-8e77-4ec1-8c47-e71b930aaa2d")
+		(property "Reference" "R16"
+			(at 146.05 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470 Ω"
+			(at 146.05 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RC0603FR-07470RL:RESC1608X55"
+			(at 146.558 80.264 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
+			(at 146.558 80.264 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "470 Ohms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film"
+			(at 146.558 80.264 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
+			(at 146.558 80.264 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Yageo"
+			(at 146.558 80.264 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "RC0603FR-07470RL"
+			(at 146.05 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0603FR-07470RL/Yageo/view-part/"
+			(at 146.558 80.264 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "4d48de0c-077c-4dc1-b977-e524a874f288")
+		)
+		(pin "2"
+			(uuid "94df59ac-2a24-4f51-a12f-397e0c2c30a5")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "5V Green LED:LTST-C191KGKT")
+		(at 156.21 68.58 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d76d8a19-2cc2-49e4-bd16-fb8cc3601d1d")
+		(property "Reference" "D15"
+			(at 157.7975 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GREEN LED"
+			(at 157.7975 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LTST-C191KGKT:0603"
+			(at 156.21 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/LTST-C191KGKT_Lite-On_Inc..pdf"
+			(at 156.21 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Green 571nm LED Indication - Discrete 2V 0603 (1608 Metric)"
+			(at 156.21 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/LTST-C191KGKT_Lite-On_Inc..pdf"
+			(at 156.21 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Lite-On Inc."
+			(at 156.21 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "LTST-C191KGKT"
+			(at 157.7975 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/LTST-C191KGKT/Lite-On/view-part/"
+			(at 156.21 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin ""
+			(uuid "ae502521-b0b1-4e42-a396-783bf36e8043")
+		)
+		(pin ""
+			(uuid "073b513b-54d6-430f-8529-f0dac8b9c79b")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -15896,7 +17051,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d86e246a-9b9f-4752-a6e0-340a2384b3ea")
-		(property "Reference" "#PWR0199"
+		(property "Reference" "#PWR060"
 			(at 179.07 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -15957,7 +17112,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0199")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -15975,7 +17130,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc9681c6-a637-4815-a5fa-b59c17a85aef")
-		(property "Reference" "#PWR0116"
+		(property "Reference" "#PWR068"
 			(at 478.79 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -16036,7 +17191,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0116")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -16054,7 +17209,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0854281-247d-4437-8449-98ee044b874a")
-		(property "Reference" "R22"
+		(property "Reference" "R21"
 			(at 683.26 87.376 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16168,7 +17323,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "R22")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -16186,7 +17341,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1527beb-56d3-4259-b304-7a1f333adcd4")
-		(property "Reference" "C11"
+		(property "Reference" "C19"
 			(at 468.63 88.2649 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16300,7 +17455,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C11")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -16318,7 +17473,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e27bd0c5-5ef3-4f2a-949c-9eddd66f8ac6")
-		(property "Reference" "R20"
+		(property "Reference" "R17"
 			(at 151.13 109.8549 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16432,7 +17587,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "R20")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -16450,7 +17605,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2d959bd-caf8-48e8-ae2e-67f53f1860d6")
-		(property "Reference" "C14"
+		(property "Reference" "C17"
 			(at 143.51 74.2949 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16564,7 +17719,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C14")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -16582,7 +17737,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7fda905-803f-4ebc-91e7-59484f9b38f1")
-		(property "Reference" "J5"
+		(property "Reference" "J13"
 			(at 689.61 138.4299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16649,7 +17804,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "J5")
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -16666,7 +17821,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e8507eeb-b9fc-47a9-9a36-5054376943a5")
-		(property "Reference" "C4"
+		(property "Reference" "C22"
 			(at 547.37 105.664 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16972,7 +18127,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C4")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -16990,7 +18145,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed541103-756b-4f52-85cc-f6f85e860c7b")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR066"
 			(at 466.09 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -17051,7 +18206,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0111")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -17070,7 +18225,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed54368a-ec72-44ff-b9d1-5348002ab8b9")
-		(property "Reference" "TH8"
+		(property "Reference" "TH7"
 			(at 886.1425 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17181,7 +18336,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "TH8")
+					(reference "TH7")
 					(unit 1)
 				)
 			)
@@ -17199,7 +18354,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eebb23f5-6e74-4fc6-82f6-849cee483739")
-		(property "Reference" "#PWR0226"
+		(property "Reference" "#PWR091"
 			(at 867.41 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -17259,7 +18414,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0226")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -17277,7 +18432,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef3482cc-5ce0-4810-beb2-31e8bd2f2f2b")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG04"
 			(at 712.47 98.425 0)
 			(hide yes)
 			(show_name no)
@@ -17337,7 +18492,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#FLG01")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -17654,7 +18809,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f89e7ba3-3741-4dca-afde-886cf73df5a8")
-		(property "Reference" "R6"
+		(property "Reference" "R20"
 			(at 553.466 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17768,7 +18923,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "R6")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -17786,7 +18941,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f974708b-6ae9-4417-bdc5-1120a6afd290")
-		(property "Reference" "U1"
+		(property "Reference" "U7"
 			(at 510.54 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17892,7 +19047,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "U1")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -17910,7 +19065,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fcb18cef-3e4b-454f-a703-4ca4f9a741e9")
-		(property "Reference" "#PWR0202"
+		(property "Reference" "#PWR056"
 			(at 129.54 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -17970,7 +19125,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0202")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -17988,7 +19143,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd4c629c-28ca-4f96-8673-c1ad31437b6b")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR072"
 			(at 561.34 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -18048,7 +19203,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "#PWR0128")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -18065,7 +19220,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fda00e46-3ab0-4d0e-98be-cc1aaf07489a")
-		(property "Reference" "C17"
+		(property "Reference" "C23"
 			(at 621.03 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18371,7 +19526,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/e581e8e8-1332-4267-92c1-ea5a6096c49d"
-					(reference "C17")
+					(reference "C23")
 					(unit 1)
 				)
 			)

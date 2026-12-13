@@ -587,6 +587,173 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "220 ohm resistor:RC0402FR-07220RL"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at -0.254 9.144 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Value" "220"
+				(at -1.778 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Footprint" "RC0402FR-07220RL:RESC1005X40N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-07220RL_Yageo.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "220 Ohms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-07220RL_Yageo.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Yageo"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "RC0402FR-07220RL"
+				(at 0 4.826 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.762 0.762)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0402FR-07220RL/Yageo/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "RC0402FR-07220RL_0_1"
+				(rectangle
+					(start 2.54 1.016)
+					(end -2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RC0402FR-07220RL_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "3.3k resistor:RC1206FR-073K3L"
 			(pin_names
 				(offset 1.016)
@@ -882,173 +1049,6 @@
 				)
 			)
 			(symbol "RC0603FR-074K7L_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "470 Ohm:RC0603FR-07470RL"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 11.43 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "470 Ω"
-				(at 14.224 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "RC0603FR-07470RL:RESC1608X55"
-				(at 0.508 -11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
-				(at 0.508 -11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description" "470 Ohms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film"
-				(at 0.508 -11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
-				(at 0.508 -11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "Yageo"
-				(at 0.508 -11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MPN" "RC0603FR-07470RL"
-				(at 21.844 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 0.762 0.762)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0603FR-07470RL/Yageo/view-part/"
-				(at 0.508 -11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "RC0603FR-07470RL_0_1"
-				(rectangle
-					(start 2.54 1.016)
-					(end -2.54 -1.016)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "RC0603FR-07470RL_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 1.27)
@@ -1585,7 +1585,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SMAJ26A"
+		(symbol "Diode:SMAJ28A"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1608,7 +1608,7 @@
 					)
 				)
 			)
-			(property "Value" "SMAJ26A"
+			(property "Value" "SMAJ28A"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1640,7 +1640,7 @@
 					)
 				)
 			)
-			(property "Description" "400W unidirectional Transient Voltage Suppressor, 26.0Vr, SMA(DO-214AC)"
+			(property "Description" "400W unidirectional Transient Voltage Suppressor, 28.0Vr, SMA(DO-214AC)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1673,7 +1673,7 @@
 					)
 				)
 			)
-			(symbol "SMAJ26A_0_1"
+			(symbol "SMAJ28A_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
@@ -1699,7 +1699,7 @@
 					)
 				)
 			)
-			(symbol "SMAJ26A_1_1"
+			(symbol "SMAJ28A_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -3424,16 +3424,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 92.71) (xy 198.12 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "78a4926e-9b89-4559-9c4f-fa308d046e1f")
-	)
-	(wire
-		(pts
 			(xy 153.67 69.85) (xy 130.81 69.85)
 		)
 		(stroke
@@ -3491,6 +3481,16 @@
 			(type default)
 		)
 		(uuid "b5bd7e8a-36da-41bd-a2ba-767da3f73f08")
+	)
+	(wire
+		(pts
+			(xy 198.12 92.71) (xy 204.47 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2531611-1ce1-461f-83a1-4731b8777b5f")
 	)
 	(wire
 		(pts
@@ -3661,7 +3661,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "076ac9ec-5eb2-4713-b80b-a787ebdc6b57")
-		(property "Reference" "D8"
+		(property "Reference" "D22"
 			(at 128.27 98.1074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3775,7 +3775,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "D8")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -3792,7 +3792,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08e27ad6-fab0-48ca-9393-5af89a249e27")
-		(property "Reference" "T1"
+		(property "Reference" "Q2"
 			(at 146.05 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3923,7 +3923,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "T1")
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -3940,7 +3940,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b0914bb-763a-4daf-abf4-a5d1eed1024d")
-		(property "Reference" "R13"
+		(property "Reference" "R30"
 			(at 171.45 78.1049 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4054,7 +4054,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "R13")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -4073,7 +4073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c3420c4-114a-4517-845d-0684da4cca8d")
-		(property "Reference" "R15"
+		(property "Reference" "R26"
 			(at 128.27 86.9949 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4187,7 +4187,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "R15")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -4205,7 +4205,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ecd4526-40e5-4a02-ba74-b38c7d08d39b")
-		(property "Reference" "R141"
+		(property "Reference" "R29"
 			(at 163.83 111.1251 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4356,144 +4356,14 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "R141")
+					(reference "R29")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "470 Ohm:RC0603FR-07470RL")
-		(at 194.31 92.71 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "37f5dea6-9468-4924-87eb-b3e5d81af172")
-		(property "Reference" "R12"
-			(at 194.31 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "470 Ω"
-			(at 194.31 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RC0603FR-07470RL:RESC1608X55"
-			(at 193.802 104.394 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
-			(at 193.802 104.394 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "470 Ohms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film"
-			(at 193.802 104.394 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
-			(at 193.802 104.394 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 193.802 104.394 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "RC0603FR-07470RL"
-			(at 194.31 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0603FR-07470RL/Yageo/view-part/"
-			(at 193.802 104.394 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "1"
-			(uuid "c29c6561-ea23-425d-9b77-cb1e13ad4a02")
-		)
-		(pin "2"
-			(uuid "dc179c64-9e62-4468-a418-4c182fb49709")
-		)
-		(instances
-			(project "2026 KICAD Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SMAJ26A")
+		(lib_id "Diode:SMAJ28A")
 		(at 130.81 74.93 90)
 		(unit 1)
 		(body_style 1)
@@ -4503,7 +4373,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45b05260-8d02-45e3-85f3-dd75e6e17939")
-		(property "Reference" "D7"
+		(property "Reference" "D21"
 			(at 128.27 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4513,7 +4383,7 @@
 				)
 			)
 		)
-		(property "Value" "SMAJ26A"
+		(property "Value" "SMAJ28A"
 			(at 133.35 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4545,7 +4415,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 26.0Vr, SMA(DO-214AC)"
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 28.0Vr, SMA(DO-214AC)"
 			(at 130.81 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4565,7 +4435,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "D7")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -4584,7 +4454,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f36d957-a20c-41cd-aa0f-852006c07eb8")
-		(property "Reference" "R125"
+		(property "Reference" "R28"
 			(at 154.94 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4695,7 +4565,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "R125")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -4713,7 +4583,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5117292a-08f0-4e42-9e77-693aeb0deef2")
-		(property "Reference" "#PWR0216"
+		(property "Reference" "#PWR095"
 			(at 129.54 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4776,7 +4646,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "#PWR0216")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -4795,7 +4665,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56374a8e-e7d7-40d4-b83f-6c47322d7aff")
-		(property "Reference" "#PWR0213"
+		(property "Reference" "#PWR098"
 			(at 210.82 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4856,7 +4726,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "#PWR0213")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -4875,7 +4745,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c21adae-0709-40f1-8396-6c78ce03451e")
-		(property "Reference" "U9"
+		(property "Reference" "U10"
 			(at 179.07 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4885,7 +4755,7 @@
 				)
 			)
 		)
-		(property "Value" "PC817"
+		(property "Value" "LTV-816S-TA1-D"
 			(at 179.07 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4946,7 +4816,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "U9")
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -4964,7 +4834,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94f782d4-eba0-4d55-b994-1b91345876c6")
-		(property "Reference" "R142"
+		(property "Reference" "R32"
 			(at 194.31 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5111,7 +4981,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "R142")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -5129,7 +4999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9741d7a4-49c1-4344-9d69-f47ef5bc9e83")
-		(property "Reference" "U10"
+		(property "Reference" "U11"
 			(at 179.07 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5139,7 +5009,7 @@
 				)
 			)
 		)
-		(property "Value" "PC817"
+		(property "Value" "LTV-816S-TA1-D"
 			(at 179.07 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5200,7 +5070,136 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "U10")
+					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "220 ohm resistor:RC0402FR-07220RL")
+		(at 194.31 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ba863d6b-b003-4a0b-87bf-b6a4a153d545")
+		(property "Reference" "R31"
+			(at 194.31 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 194.31 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RC0402FR-07220RL:RESC1005X40N"
+			(at 194.31 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-07220RL_Yageo.pdf"
+			(at 194.31 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "220 Ohms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
+			(at 194.31 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-07220RL_Yageo.pdf"
+			(at 194.31 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Yageo"
+			(at 194.31 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "RC0402FR-07220RL"
+			(at 194.31 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0402FR-07220RL/Yageo/view-part/"
+			(at 194.31 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "fb693aa7-955f-4046-a6f1-3de59b861cc9")
+		)
+		(pin "2"
+			(uuid "0e83187b-682b-4879-a6ef-48cd0dcee246")
+		)
+		(instances
+			(project "2026 KICAD Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -5219,7 +5218,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2120e3d-4b39-40d9-b81c-1e2d5fd5ca35")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR097"
 			(at 185.42 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5280,7 +5279,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "#PWR011")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -5299,7 +5298,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d00d9dca-c978-47b4-994f-990641f7aa4b")
-		(property "Reference" "D9"
+		(property "Reference" "D20"
 			(at 123.19 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5448,7 +5447,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "D9")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -5465,7 +5464,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3d66236-1f9f-4684-9f17-0eaf6c398821")
-		(property "Reference" "#PWR0217"
+		(property "Reference" "#PWR094"
 			(at 111.76 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -5525,7 +5524,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "#PWR0217")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -5542,7 +5541,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e5ec79d5-e7f6-4188-911a-aa863db02140")
-		(property "Reference" "R14"
+		(property "Reference" "R27"
 			(at 156.21 86.9949 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5656,7 +5655,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "R14")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -5673,7 +5672,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "e89b30e5-d083-4e2e-b27e-f0303af931e5")
-		(property "Reference" "#PWR0215"
+		(property "Reference" "#PWR096"
 			(at 168.91 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -5734,7 +5733,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/b0802d01-e8ee-44e3-b722-5903ebf9cfc2"
-					(reference "#PWR0215")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)

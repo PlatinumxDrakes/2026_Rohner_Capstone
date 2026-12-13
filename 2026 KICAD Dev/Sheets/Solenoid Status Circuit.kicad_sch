@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "04f8a067-c762-4f0e-963e-c518a40e9a95")
-	(paper "A4")
+	(paper "B")
 	(lib_symbols
 		(symbol "1k ohm resistor:RC0402FR-071KL"
 			(pin_names
@@ -721,7 +721,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SMAJ26A"
+		(symbol "Diode:SMAJ28A"
 			(pin_numbers
 				(hide yes)
 			)
@@ -744,7 +744,7 @@
 					)
 				)
 			)
-			(property "Value" "SMAJ26A"
+			(property "Value" "SMAJ28A"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -776,7 +776,7 @@
 					)
 				)
 			)
-			(property "Description" "400W unidirectional Transient Voltage Suppressor, 26.0Vr, SMA(DO-214AC)"
+			(property "Description" "400W unidirectional Transient Voltage Suppressor, 28.0Vr, SMA(DO-214AC)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -809,7 +809,7 @@
 					)
 				)
 			)
-			(symbol "SMAJ26A_0_1"
+			(symbol "SMAJ28A_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
@@ -835,7 +835,7 @@
 					)
 				)
 			)
-			(symbol "SMAJ26A_1_1"
+			(symbol "SMAJ28A_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -2330,7 +2330,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "13b1990c-2722-491d-9878-b606aae2b7d7")
-		(property "Reference" "D92"
+		(property "Reference" "D30"
 			(at 129.54 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2479,7 +2479,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "D92")
+					(reference "D30")
 					(unit 1)
 				)
 			)
@@ -2496,7 +2496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18e204f3-8b58-4ee1-916a-cb6e76ef8a08")
-		(property "Reference" "D96"
+		(property "Reference" "D32"
 			(at 129.54 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2645,7 +2645,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "D96")
+					(reference "D32")
 					(unit 1)
 				)
 			)
@@ -2663,7 +2663,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c14c2c5-9080-46f6-9e87-d054c22a4099")
-		(property "Reference" "R7"
+		(property "Reference" "R37"
 			(at 118.11 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2774,7 +2774,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "R7")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -2792,7 +2792,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2158681c-d46a-4966-9bdf-ea625aff1966")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR0101"
 			(at 190.5 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2853,7 +2853,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "#PWR010")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -2871,7 +2871,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2175cd03-f599-4327-ba21-45221b140d6d")
-		(property "Reference" "R8"
+		(property "Reference" "R38"
 			(at 118.11 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2982,7 +2982,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "R8")
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -2999,7 +2999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26e2fde1-29db-426b-a8ae-9cb5637472e4")
-		(property "Reference" "D84"
+		(property "Reference" "D28"
 			(at 129.54 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3148,7 +3148,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "D84")
+					(reference "D28")
 					(unit 1)
 				)
 			)
@@ -3166,7 +3166,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33a2350d-b836-4309-a85f-c1ed4caedba2")
-		(property "Reference" "R9"
+		(property "Reference" "R39"
 			(at 118.11 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3277,7 +3277,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "R9")
+					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -3294,7 +3294,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65f45942-9892-4b67-95ee-23ed246140f2")
-		(property "Reference" "D82"
+		(property "Reference" "D26"
 			(at 129.54 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3443,14 +3443,14 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "D82")
+					(reference "D26")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ26A")
+		(lib_id "Diode:SMAJ28A")
 		(at 157.48 97.79 90)
 		(mirror x)
 		(unit 1)
@@ -3461,26 +3461,24 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6710c25c-a0a0-470d-a280-8d3fa86077e3")
-		(property "Reference" "D79"
-			(at 154.94 96.5199 90)
+		(property "Reference" "D33"
+			(at 149.86 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "SMAJ26A"
-			(at 154.94 99.0599 90)
+		(property "Value" "SMAJ28A"
+			(at 152.4 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
@@ -3505,7 +3503,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 26.0Vr, SMA(DO-214AC)"
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 28.0Vr, SMA(DO-214AC)"
 			(at 157.48 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3525,7 +3523,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "D79")
+					(reference "D33")
 					(unit 1)
 				)
 			)
@@ -3542,7 +3540,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67b3fce5-7263-43a4-beec-3f0ee15a1946")
-		(property "Reference" "D81"
+		(property "Reference" "D25"
 			(at 129.54 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3691,7 +3689,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "D81")
+					(reference "D25")
 					(unit 1)
 				)
 			)
@@ -3708,7 +3706,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "681fa5a4-d7aa-4fa3-a80e-61dc8c0330fd")
-		(property "Reference" "D83"
+		(property "Reference" "D27"
 			(at 129.54 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3857,7 +3855,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "D83")
+					(reference "D27")
 					(unit 1)
 				)
 			)
@@ -3874,7 +3872,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7249160e-1f1d-4aa1-ab80-a2e548138f95")
-		(property "Reference" "U16"
+		(property "Reference" "U13"
 			(at 184.15 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3884,7 +3882,7 @@
 				)
 			)
 		)
-		(property "Value" "PC817"
+		(property "Value" "LTV-816S-TA1-D"
 			(at 184.15 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3945,7 +3943,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "U16")
+					(reference "U13")
 					(unit 1)
 				)
 			)
@@ -3963,7 +3961,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8828ac03-476f-4db9-b0ef-001ef004e458")
-		(property "Reference" "R5"
+		(property "Reference" "R36"
 			(at 118.11 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4074,7 +4072,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "R5")
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -4091,7 +4089,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a13849af-e4b9-4539-aac6-bf05e2dd3d42")
-		(property "Reference" "D85"
+		(property "Reference" "D29"
 			(at 129.54 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4240,7 +4238,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "D85")
+					(reference "D29")
 					(unit 1)
 				)
 			)
@@ -4258,7 +4256,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a5519151-5447-42f3-b8af-4c03a97fa5d2")
-		(property "Reference" "R4"
+		(property "Reference" "R35"
 			(at 118.11 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4369,7 +4367,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "R4")
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -4387,7 +4385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b77248dc-89f6-4e8a-9b5e-a0f925dfd024")
-		(property "Reference" "R3"
+		(property "Reference" "R34"
 			(at 118.11 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4498,7 +4496,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "R3")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -4516,7 +4514,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd969d1d-d82d-4395-b3b2-587599275552")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR0100"
 			(at 154.94 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4578,7 +4576,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "#PWR014")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -4596,7 +4594,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6e33dd8-fed1-42d1-803b-d62321dc31d9")
-		(property "Reference" "R27"
+		(property "Reference" "R41"
 			(at 118.11 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4707,7 +4705,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "R27")
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -4724,7 +4722,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d83527b1-382f-4f98-8fdf-787374430aa1")
-		(property "Reference" "D93"
+		(property "Reference" "D31"
 			(at 129.54 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4873,7 +4871,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "D93")
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -4891,7 +4889,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2f3146b-96b3-4c1d-8ecf-1cd48af95682")
-		(property "Reference" "R10"
+		(property "Reference" "R40"
 			(at 118.11 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5002,7 +5000,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "R10")
+					(reference "R40")
 					(unit 1)
 				)
 			)
@@ -5020,7 +5018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8fcc58b-43d5-40ab-ab6d-e4b538754d50")
-		(property "Reference" "R115"
+		(property "Reference" "R42"
 			(at 168.91 99.6951 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5171,7 +5169,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "R115")
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -5188,7 +5186,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fbf32d36-0c7a-473f-8dfa-2dde1d08f74c")
-		(property "Reference" "R114"
+		(property "Reference" "R43"
 			(at 199.39 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5335,7 +5333,7 @@
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/2056862c-dc6c-4fb1-9a35-c14c1f2a9430"
-					(reference "R114")
+					(reference "R43")
 					(unit 1)
 				)
 			)
