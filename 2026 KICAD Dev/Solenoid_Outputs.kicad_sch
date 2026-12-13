@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "2832418e-f2d1-4ea0-baf9-4d98645e336a")
+	(uuid "9f72f119-9787-4ebd-8f96-144c38b469d3")
 	(paper "B")
 	(lib_symbols
 		(symbol "16 terminal 395943016:395943016"
@@ -6678,7 +6678,7 @@
 		)
 		(uuid "66bc0131-a290-4655-98f8-9059e83f1428")
 	)
-	(hierarchical_label "Solenoids_INT_ENABLE"
+	(hierarchical_label "{Solenoids_INT_BUS}"
 		(shape input)
 		(at 215.9 138.43 0)
 		(effects

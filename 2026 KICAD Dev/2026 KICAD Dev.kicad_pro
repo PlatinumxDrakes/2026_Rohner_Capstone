@@ -309,6 +309,46 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "EXT_ENABLE",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(0, 140, 255)",
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "EXT_STATUS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(255, 137, 0)",
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "INT_ENABLE",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgb(86, 123, 157)",
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "INT_STATUS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(166, 138, 98)",
+        "tuning_profile": "",
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -316,7 +356,24 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "INT_ENABLE",
+        "pattern": "*INT_ENABLE"
+      },
+      {
+        "netclass": "EXT_ENABLE",
+        "pattern": "*EXT_ENABLE"
+      },
+      {
+        "netclass": "INT_STATUS",
+        "pattern": "*INT_STATUS"
+      },
+      {
+        "netclass": "EXT_STATUS",
+        "pattern": "*EXT_STATUS"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -586,7 +643,39 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "": [],
+      "Solenoids_INT_BUS": [
+        "SOL1_INT_ENABLE",
+        "SOL2_INT_ENABLE",
+        "SOL3_INT_ENABLE",
+        "SOL4_INT_ENABLE",
+        "SOL5_INT_ENABLE",
+        "SOL6_INT_ENABLE",
+        "SOL7_INT_ENABLE",
+        "SOL8_INT_ENABLE"
+      ],
+      "VFD_SAS_INT_BUS": [
+        "SAS_INT_ENABLE",
+        "VFD_RUN_INT_ENABLE",
+        "VFD_RUNNING_INT_STATUS",
+        "SAS_INT_STATUS"
+      ],
+      "interlocks_EXT_BUS": [
+        "SPRAY_AIR_EXT_STATUS",
+        "LIGHT_LENS_EXT_STATUS",
+        "DOOR_SWITCH_EXT_STATUS"
+      ],
+      "ui_interlocks_INT_BUS": [
+        "BLOWER_SWITCH_INT_STATUS",
+        "RESET_BUTTON_INT_STATUS",
+        "AUTO_SWITCH_INT_STATUS",
+        "MANUAL_SWITCH_INT_STATUS",
+        "DOOR_SWITCH_INT_STATUS",
+        "LIGHT_LENS_INT_STATUS",
+        "SPRAY_AIR_INT_STATUS"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -696,35 +785,39 @@
       "Solenoid Enable Circuit 8"
     ],
     [
-      "09d78457-e25e-4b45-b5c4-2bf131cf09bc",
-      "Status Inputs 2"
+      "12c98ffc-2645-4c0a-a643-a9d30ccdf710",
+      "Status_Inputs"
     ],
     [
-      "b38b6bb1-646a-40bb-b66e-743c999a78ac",
-      "Status Inputs 3"
+      "da8bbc93-3638-4a56-b28b-280e3f553f24",
+      "Status Inputs 1"
+    ],
+    [
+      "72f653aa-2749-4ac2-9c1c-904061223bcd",
+      "Status Inputs 2"
     ],
     [
       "ee680c98-c3ae-4cc2-aa98-0f6729ef1f7e",
       "Status Inputs 8"
     ],
     [
-      "81bf6aa3-13de-4859-ad21-ccaaa342104b",
-      "Status Inputs 1"
+      "dedd81f2-ae05-4cd0-beec-3a99b33f279f",
+      "Status Inputs 3"
     ],
     [
-      "6a6c537a-7150-4552-aac6-182d07976856",
+      "7ab83418-9634-4c4a-9083-26de95a82a22",
       "Status Inputs 4"
     ],
     [
-      "421fa27b-839b-4a5f-af89-3b2677a77667",
+      "1d43d742-b069-419a-bf03-50342513f52f",
       "Status Inputs 5"
     ],
     [
-      "5dcb2150-d977-45c8-88a7-89c39b583368",
+      "294df4fa-1f3e-4c4a-9379-182a5d53cba8",
       "Status Inputs 6"
     ],
     [
-      "408a6210-7351-4f78-acff-0edaba5d74a3",
+      "d24730d8-5710-4d5a-9c97-8f9c51f0e3a5",
       "Status Inputs 7"
     ],
     [
