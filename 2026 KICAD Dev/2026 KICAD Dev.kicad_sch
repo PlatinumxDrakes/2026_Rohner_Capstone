@@ -4025,7 +4025,7 @@
 	)
 	(bus
 		(pts
-			(xy 306.07 71.12) (xy 353.06 71.12)
+			(xy 303.53 71.12) (xy 313.69 71.12)
 		)
 		(stroke
 			(width 0)
@@ -4102,6 +4102,16 @@
 			(type default)
 		)
 		(uuid "17914727-0bd8-4a0e-8908-40b9b07a0816")
+	)
+	(wire
+		(pts
+			(xy 205.74 102.87) (xy 205.74 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "187351b3-dbf9-4298-ad19-bc89f353684c")
 	)
 	(polyline
 		(pts
@@ -4205,7 +4215,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 92.71) (xy 297.18 63.5)
+			(xy 299.72 92.71) (xy 299.72 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4275,7 +4285,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 105.41) (xy 205.74 111.76)
+			(xy 203.2 105.41) (xy 203.2 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4285,7 +4295,7 @@
 	)
 	(bus
 		(pts
-			(xy 284.48 58.42) (xy 353.06 58.42)
+			(xy 297.18 58.42) (xy 313.69 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4305,7 +4315,7 @@
 	)
 	(bus
 		(pts
-			(xy 264.16 135.89) (xy 317.5 135.89)
+			(xy 264.16 135.89) (xy 308.61 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4325,7 +4335,7 @@
 	)
 	(bus
 		(pts
-			(xy 260.35 105.41) (xy 306.07 105.41)
+			(xy 260.35 105.41) (xy 303.53 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4345,7 +4355,7 @@
 	)
 	(bus
 		(pts
-			(xy 306.07 105.41) (xy 306.07 71.12)
+			(xy 303.53 105.41) (xy 303.53 71.12)
 		)
 		(stroke
 			(width 0)
@@ -4455,7 +4465,7 @@
 	)
 	(bus
 		(pts
-			(xy 353.06 49.53) (xy 273.05 49.53)
+			(xy 313.69 49.53) (xy 255.27 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4513,6 +4523,16 @@
 		)
 		(uuid "58ac3880-97d4-4f20-b713-be7e237ca0e7")
 	)
+	(wire
+		(pts
+			(xy 189.23 102.87) (xy 205.74 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59523fe6-0927-48de-9a9d-f212307704ed")
+	)
 	(polyline
 		(pts
 			(xy 20.32 45.72) (xy 20.32 48.26)
@@ -4525,7 +4545,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 52.07) (xy 353.06 52.07)
+			(xy 255.27 52.07) (xy 313.69 52.07)
 		)
 		(stroke
 			(width 0)
@@ -4685,7 +4705,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 92.71) (xy 297.18 92.71)
+			(xy 189.23 92.71) (xy 299.72 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4765,7 +4785,7 @@
 	)
 	(bus
 		(pts
-			(xy 284.48 71.12) (xy 284.48 58.42)
+			(xy 297.18 71.12) (xy 297.18 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4782,6 +4802,16 @@
 			(type default)
 		)
 		(uuid "7f77336d-932d-4981-af69-7d272ee8f9a5")
+	)
+	(wire
+		(pts
+			(xy 205.74 113.03) (xy 223.52 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81e4844a-bdc1-4368-82bf-bc98d8d06205")
 	)
 	(polyline
 		(pts
@@ -4845,7 +4875,7 @@
 	)
 	(bus
 		(pts
-			(xy 353.06 77.47) (xy 317.5 77.47)
+			(xy 313.69 77.47) (xy 308.61 77.47)
 		)
 		(stroke
 			(width 0)
@@ -5045,7 +5075,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 63.5) (xy 353.06 63.5)
+			(xy 299.72 63.5) (xy 313.69 63.5)
 		)
 		(stroke
 			(width 0)
@@ -5075,7 +5105,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 111.76) (xy 223.52 111.76)
+			(xy 203.2 115.57) (xy 223.52 115.57)
 		)
 		(stroke
 			(width 0)
@@ -5355,7 +5385,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 105.41) (xy 205.74 105.41)
+			(xy 189.23 105.41) (xy 203.2 105.41)
 		)
 		(stroke
 			(width 0)
@@ -5415,7 +5445,7 @@
 	)
 	(bus
 		(pts
-			(xy 259.08 71.12) (xy 284.48 71.12)
+			(xy 259.08 71.12) (xy 297.18 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5435,7 +5465,7 @@
 	)
 	(bus
 		(pts
-			(xy 317.5 77.47) (xy 317.5 135.89)
+			(xy 308.61 77.47) (xy 308.61 135.89)
 		)
 		(stroke
 			(width 0)
@@ -7995,6 +8025,16 @@
 				(justify right)
 			)
 		)
+		(pin "VFD_RUN_EXT_+24VDC" input
+			(at 189.23 102.87 0)
+			(uuid "2e872e42-e980-4df5-8be2-78774cf3acd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "2026 KICAD Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
@@ -8060,7 +8100,7 @@
 		)
 	)
 	(sheet
-		(at 242.57 38.1)
+		(at 224.79 38.1)
 		(size 30.48 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8076,7 +8116,7 @@
 		)
 		(uuid "49e02259-d650-42d5-86b9-c278f62db824")
 		(property "Sheetname" "Solenoid_Outputs"
-			(at 242.57 37.3884 0)
+			(at 224.79 37.3884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8087,7 +8127,7 @@
 			)
 		)
 		(property "Sheetfile" "Solenoid_Outputs.kicad_sch"
-			(at 242.57 59.0046 0)
+			(at 224.79 59.0046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8098,7 +8138,7 @@
 			)
 		)
 		(pin "ANY_SOL_INT_STATUS" input
-			(at 273.05 52.07 0)
+			(at 255.27 52.07 0)
 			(uuid "9b467206-605e-48bf-8dba-0dbea18752db")
 			(effects
 				(font
@@ -8108,7 +8148,7 @@
 			)
 		)
 		(pin "{Solenoids_INT_BUS}" input
-			(at 273.05 49.53 0)
+			(at 255.27 49.53 0)
 			(uuid "cc1c7b02-9eab-457a-82dd-ba5f703ae9e7")
 			(effects
 				(font
@@ -8126,7 +8166,7 @@
 		)
 	)
 	(sheet
-		(at 353.06 43.18)
+		(at 313.69 43.18)
 		(size 41.91 39.37)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8141,7 +8181,7 @@
 		)
 		(uuid "bfefde17-47fb-49a7-9ccf-7b9199053bf4")
 		(property "Sheetname" "MCU_and_peripherals"
-			(at 353.06 42.4684 0)
+			(at 313.69 42.4684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8152,7 +8192,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu_and_peripherals.kicad_sch"
-			(at 352.806 39.116 0)
+			(at 313.436 39.116 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8164,7 +8204,7 @@
 			)
 		)
 		(pin "ANY_SOL_INT_STATUS" input
-			(at 353.06 52.07 180)
+			(at 313.69 52.07 180)
 			(uuid "3d577691-62b2-41e4-9998-dc58b5a6e19f")
 			(effects
 				(font
@@ -8174,7 +8214,7 @@
 			)
 		)
 		(pin "{Solenoids_INT_BUS}" input
-			(at 353.06 49.53 180)
+			(at 313.69 49.53 180)
 			(uuid "b3f6a589-8361-4b89-9a0e-6664d23f4f58")
 			(effects
 				(font
@@ -8184,7 +8224,7 @@
 			)
 		)
 		(pin "{VFD_SAS_INT_BUS}" input
-			(at 353.06 71.12 180)
+			(at 313.69 71.12 180)
 			(uuid "a12eb4d9-a67e-4710-aac7-20c0951cb97b")
 			(effects
 				(font
@@ -8194,7 +8234,7 @@
 			)
 		)
 		(pin "{ui_interlocks_INT_BUS}" input
-			(at 353.06 58.42 180)
+			(at 313.69 58.42 180)
 			(uuid "70e82097-368b-4b4f-9b04-cebefd671585")
 			(effects
 				(font
@@ -8204,7 +8244,7 @@
 			)
 		)
 		(pin "MCU_VERIFICATION_INT_ENABLE" input
-			(at 353.06 63.5 180)
+			(at 313.69 63.5 180)
 			(uuid "07bcb20a-5502-46fb-af82-46b1132076be")
 			(effects
 				(font
@@ -8214,7 +8254,7 @@
 			)
 		)
 		(pin "{MODBUS_INT_BUS}" input
-			(at 353.06 77.47 180)
+			(at 313.69 77.47 180)
 			(uuid "221e4b43-3dc8-4a23-9326-f3367283383b")
 			(effects
 				(font
@@ -8280,8 +8320,18 @@
 			)
 		)
 		(pin "VFD_RUN_SWITCHED_EXT_+24VDC" input
-			(at 223.52 111.76 180)
+			(at 223.52 115.57 180)
 			(uuid "c71e7376-484e-4750-b675-61e663d4d472")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VFD_RUN_EXT_+24VDC" input
+			(at 223.52 113.03 180)
+			(uuid "7685b299-b13c-4c58-821c-d87c1a2a3f14")
 			(effects
 				(font
 					(size 1.27 1.27)

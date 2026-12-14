@@ -434,6 +434,10 @@
       {
         "netclass": "INT_SIGNAL",
         "pattern": ".*_(TX|RX|RW)$"
+      },
+      {
+        "netclass": "EXT_ENABLE",
+        "pattern": "*EXT_+24VDC"
       }
     ]
   },

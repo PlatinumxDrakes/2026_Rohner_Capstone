@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "6b3ee387-7a6a-4ab9-8886-202a9c39b781")
+	(uuid "5d7bcc05-bcd3-4882-a083-6b6d60058b2f")
 	(paper "B")
 	(lib_symbols
 		(symbol "16 terminal 395943016:395943016"
@@ -3536,12 +3536,6 @@
 		(uuid "8874d6dc-da84-42d2-9989-f62f5095b06e")
 	)
 	(junction
-		(at 55.88 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8d22d4b2-fc46-43bd-b4b9-5b6062155d5f")
-	)
-	(junction
 		(at 55.88 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3636,6 +3630,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7736522-d2b0-48c1-a6fc-8deba34d936f")
+	)
+	(junction
+		(at 55.88 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb5990e0-31fa-4b43-a8bb-43bebee93846")
 	)
 	(bus_entry
 		(at 205.74 87.63)
@@ -4028,6 +4028,16 @@
 			(type default)
 		)
 		(uuid "3979a6bf-bc47-4ec6-9bee-1932d95776d1")
+	)
+	(wire
+		(pts
+			(xy 53.34 125.73) (xy 55.88 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a53c9e3-27fa-4993-b339-26199fc4fac0")
 	)
 	(wire
 		(pts
@@ -4601,16 +4611,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 125.73) (xy 55.88 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a31fbfb8-c630-4643-a9cc-24fda828f631")
-	)
-	(wire
-		(pts
 			(xy 55.88 105.41) (xy 55.88 110.49)
 		)
 		(stroke
@@ -4678,16 +4678,6 @@
 			(type default)
 		)
 		(uuid "b4d99c2e-b037-4fb9-8615-3b773b79259d")
-	)
-	(wire
-		(pts
-			(xy 53.34 125.73) (xy 55.88 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6133c5c-a5c3-46f6-a4b3-b111ad611ff7")
 	)
 	(wire
 		(pts
@@ -4931,13 +4921,13 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 125.73) (xy 55.9705 125.73)
+			(xy 55.88 125.73) (xy 55.88 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d7999095-0108-43b2-94a4-d87244ad7576")
+		(uuid "d9f8b561-4279-4426-b70f-9e012209e823")
 	)
 	(polyline
 		(pts

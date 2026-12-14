@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "5b153fd4-265c-414e-ad5d-b15096951a58")
+	(uuid "f7da6d8d-7af5-4f65-8ea3-ced46e9e3f30")
 	(paper "A4")
 	(lib_symbols
 		(symbol "10k Ohm 0.1W Resistor:CRCW040210K0FKED"
@@ -6859,30 +6859,6 @@
 		)
 		(uuid "f56c9fd9-9cc8-4b61-833e-73bc04fd1d37")
 	)
-	(global_label "VFD_RUN_EXT_+24VDC"
-		(shape input)
-		(at 91.44 82.55 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2c93b954-08ed-4a6f-8b4c-5764ec81116c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.6523 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(hierarchical_label "{interlocks_EXT_BUS}"
 		(shape input)
 		(at 95.25 119.38 0)
@@ -6904,6 +6880,17 @@
 			(justify left)
 		)
 		(uuid "34daf04d-49aa-4dba-8f1d-f7e785019477")
+	)
+	(hierarchical_label "VFD_RUN_EXT_+24VDC"
+		(shape input)
+		(at 91.44 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ed5b47a-3df1-452a-8019-d551827ff9c0")
 	)
 	(hierarchical_label "VFD_RUN_SWITCHED_EXT_+24VDC"
 		(shape input)

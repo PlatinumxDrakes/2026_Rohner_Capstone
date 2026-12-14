@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "295e43e6-ac50-49b1-9148-fb11144aae43")
+	(uuid "d68e33e3-497d-446f-8a18-0f1283fe56e8")
 	(paper "A4")
 	(lib_symbols
 		(symbol "10k Ohm 0.1W Resistor:CRCW040210K0FKED"
@@ -4691,6 +4691,12 @@
 		(uuid "84df08fc-790c-4de6-bde7-c8f7b0ab3fd3")
 	)
 	(junction
+		(at 33.02 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d6cc903-c5aa-4f68-81a3-0b2236cf780d")
+	)
+	(junction
 		(at 128.27 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4701,6 +4707,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aceed7b5-a0e1-4a37-9658-f36e76232d24")
+	)
+	(junction
+		(at 31.75 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae0ac989-bb11-4aea-99ee-b078f044cd2a")
 	)
 	(junction
 		(at 30.48 66.04)
@@ -4715,12 +4727,6 @@
 		(uuid "ba0713e1-3c70-4d71-a140-d043391bdf8d")
 	)
 	(junction
-		(at 30.48 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bbad67da-4437-4939-b84b-4982ff9131d8")
-	)
-	(junction
 		(at 128.27 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4733,7 +4739,7 @@
 		(uuid "db01919d-3104-4cd1-824f-bb282f14ad29")
 	)
 	(junction
-		(at 30.48 53.34)
+		(at 30.48 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee91bc79-a288-47d7-82f0-51fabd4fdbe2")
@@ -4822,7 +4828,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 66.04) (xy 33.02 66.04)
+			(xy 30.48 66.04) (xy 31.75 66.04)
 		)
 		(stroke
 			(width 0)
@@ -4962,7 +4968,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 50.8) (xy 30.48 53.34)
+			(xy 30.48 46.99) (xy 30.48 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4979,6 +4985,16 @@
 			(type default)
 		)
 		(uuid "301a0f58-7537-4591-922a-cb5995ce9644")
+	)
+	(wire
+		(pts
+			(xy 25.4 60.96) (xy 33.02 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30dcbc1c-d890-4abe-9ffd-ba9a45e4f6bc")
 	)
 	(wire
 		(pts
@@ -5052,23 +5068,23 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 58.42) (xy 30.48 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e215c2d-7339-483d-9774-15aef9bf2bb2")
-	)
-	(wire
-		(pts
-			(xy 25.4 58.42) (xy 30.48 58.42)
+			(xy 31.75 52.07) (xy 33.02 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5f43b017-97c7-408a-9006-7aa7e6e1b248")
+	)
+	(wire
+		(pts
+			(xy 33.02 57.15) (xy 33.02 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60e4ee44-faa4-4b83-bef1-e9c964ed718a")
 	)
 	(wire
 		(pts
@@ -5109,16 +5125,6 @@
 			(type default)
 		)
 		(uuid "6d48d83b-3ee8-4db0-a608-e6347afb36dc")
-	)
-	(wire
-		(pts
-			(xy 27.94 48.26) (xy 30.48 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "714c3b19-9de2-4de8-ad68-c656e1f159fa")
 	)
 	(wire
 		(pts
@@ -5172,7 +5178,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 50.8) (xy 64.77 30.48)
+			(xy 64.77 46.99) (xy 64.77 30.48)
 		)
 		(stroke
 			(width 0)
@@ -5189,16 +5195,6 @@
 			(type default)
 		)
 		(uuid "83c63583-47b5-477b-bbd1-a226eb7d3bfe")
-	)
-	(wire
-		(pts
-			(xy 30.48 58.42) (xy 33.02 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85964517-3849-4aae-89d4-8ceafea1bf1e")
 	)
 	(wire
 		(pts
@@ -5222,6 +5218,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 52.07) (xy 31.75 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87df2b99-0a00-4f89-9309-db340c168514")
+	)
+	(wire
+		(pts
 			(xy 128.27 96.52) (xy 128.27 99.06)
 		)
 		(stroke
@@ -5242,7 +5248,17 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 55.88) (xy 63.5 99.06)
+			(xy 31.75 58.42) (xy 25.4 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9214e72d-b2ed-43d3-82ef-9bfc6f71e9b2")
+	)
+	(wire
+		(pts
+			(xy 63.5 54.61) (xy 63.5 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5312,6 +5328,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 60.96) (xy 34.29 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c8d0aa6-8a21-4fe6-a0b9-7f3752ac76f6")
+	)
+	(wire
+		(pts
 			(xy 166.37 43.18) (xy 162.56 43.18)
 		)
 		(stroke
@@ -5362,7 +5388,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 48.26) (xy 27.94 55.88)
+			(xy 27.94 45.72) (xy 27.94 55.88)
 		)
 		(stroke
 			(width 0)
@@ -5442,7 +5468,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 55.88) (xy 63.5 55.88)
+			(xy 31.75 54.61) (xy 63.5 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5562,6 +5588,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 54.61) (xy 31.75 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cad0d24b-c8dd-4a25-a98c-6d7f93368701")
+	)
+	(wire
+		(pts
 			(xy 134.62 90.17) (xy 137.16 90.17)
 		)
 		(stroke
@@ -5622,7 +5658,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 50.8) (xy 64.77 50.8)
+			(xy 30.48 46.99) (xy 64.77 46.99)
 		)
 		(stroke
 			(width 0)
@@ -5662,23 +5698,13 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 53.34) (xy 33.02 53.34)
+			(xy 30.48 49.53) (xy 33.02 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f58e7dc9-7bc8-45a4-bbe9-e16fb7d2a54e")
-	)
-	(wire
-		(pts
-			(xy 25.4 60.96) (xy 33.02 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6234d39-806b-42a8-8ef2-812c65b24b0c")
 	)
 	(wire
 		(pts
@@ -5742,7 +5768,7 @@
 	)
 	(global_label "VFD_RUN_EXT_ENABLE"
 		(shape input)
-		(at 33.02 58.42 0)
+		(at 33.02 52.07 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5752,31 +5778,7 @@
 		)
 		(uuid "36ff05a1-f208-446f-908b-93cb7a03c30f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 56.6275 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VFD_RUN_EXT_+24VDC"
-		(shape input)
-		(at 33.02 60.96 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "62eca673-6d63-494b-a0e9-1571ade29a31")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.2323 60.96 0)
+			(at 56.6275 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5790,7 +5792,7 @@
 	)
 	(global_label "VFD_RUNNING_EXT_STATUS"
 		(shape input)
-		(at 33.02 66.04 0)
+		(at 31.75 66.04 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5800,7 +5802,7 @@
 		)
 		(uuid "754bf11b-6ecf-4a83-a4ff-d0b7e59a7ac7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 60.6796 66.04 0)
+			(at 59.4096 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5814,7 +5816,7 @@
 	)
 	(global_label "SAS_EXT_ENABLE"
 		(shape input)
-		(at 33.02 53.34 0)
+		(at 33.02 49.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5824,7 +5826,7 @@
 		)
 		(uuid "d045a387-d109-4164-aad2-671298ab80d3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 51.7893 53.34 0)
+			(at 51.7893 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5835,6 +5837,41 @@
 				(justify left)
 			)
 		)
+	)
+	(global_label "VFD_RUN_EXT_+24VDC"
+		(shape input)
+		(at 33.02 57.15 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f6c65f80-c615-4b8d-8293-bb548741f628")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 57.2323 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(hierarchical_label "VFD_RUN_EXT_+24VDC"
+		(shape input)
+		(at 34.29 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0da2f441-4178-4e87-944e-c74e95f6e271")
 	)
 	(hierarchical_label "{VFD_SAS_INT_BUS}"
 		(shape input)
@@ -8077,7 +8114,7 @@
 	)
 	(symbol
 		(lib_id "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS")
-		(at 30.48 48.26 270)
+		(at 27.94 45.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8087,7 +8124,7 @@
 		(dnp no)
 		(uuid "9b48a30e-eeed-40fc-bb98-2c40c6d2c3d7")
 		(property "Reference" "#PWR031"
-			(at 26.67 48.26 0)
+			(at 24.13 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8098,7 +8135,7 @@
 			)
 		)
 		(property "Value" "+23.3VDC_ALL_INTERLOCKS"
-			(at 34.036 48.26 90)
+			(at 31.496 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8109,7 +8146,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 48.26 0)
+			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8120,7 +8157,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 48.26 0)
+			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8133,7 +8170,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
-			(at 30.48 48.26 0)
+			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
