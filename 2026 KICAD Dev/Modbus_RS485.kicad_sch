@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "0d3ce8f9-6ad7-475e-8593-a14ef04b8408")
+	(uuid "e0778256-2952-4a73-bf68-ceddc7b73242")
 	(paper "A4")
 	(lib_symbols
 		(symbol "8 Pin Terminal Block:1935226"

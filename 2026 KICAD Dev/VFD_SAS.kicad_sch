@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "63e1c345-ee1b-4129-a333-9348254a1484")
+	(uuid "295e43e6-ac50-49b1-9148-fb11144aae43")
 	(paper "A4")
 	(lib_symbols
 		(symbol "10k Ohm 0.1W Resistor:CRCW040210K0FKED"
@@ -1081,8 +1081,12 @@
 			(embedded_fonts no)
 		)
 		(symbol "5V Red LED:LTST-C190KRKT"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1260,14 +1264,14 @@
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
-					(name ""
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number ""
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1278,14 +1282,14 @@
 				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
-					(name ""
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number ""
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8056,10 +8060,10 @@
 				(justify bottom)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "e3cc82c5-e342-4e05-bf23-1a5ba8a8427b")
 		)
-		(pin ""
+		(pin "2"
 			(uuid "1d0fc32e-5366-44a4-923d-506c237ba220")
 		)
 		(instances

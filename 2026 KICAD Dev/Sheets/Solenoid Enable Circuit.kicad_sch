@@ -682,8 +682,12 @@
 			(embedded_fonts no)
 		)
 		(symbol "5V Red LED:LTST-C190KRKT"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -861,14 +865,14 @@
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
-					(name ""
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number ""
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -879,14 +883,14 @@
 				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
-					(name ""
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number ""
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4598,10 +4602,10 @@
 				(justify bottom)
 			)
 		)
-		(pin ""
+		(pin "2"
 			(uuid "b772ed74-9b67-4de3-bba9-7ed8ee4fecd7")
 		)
-		(pin ""
+		(pin "1"
 			(uuid "6f22f6da-ee86-4a2c-9678-1734eac25921")
 		)
 		(instances

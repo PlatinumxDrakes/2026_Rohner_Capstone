@@ -3,8 +3,12 @@
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
 	(symbol "LTST-C191KGKT"
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
 			(offset 1.016)
+			(hide yes)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -182,14 +186,14 @@
 			(pin passive line
 				(at -3.81 0 0)
 				(length 2.54)
-				(name ""
+				(name "K"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number ""
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -200,14 +204,14 @@
 			(pin passive line
 				(at 3.81 0 180)
 				(length 2.54)
-				(name ""
+				(name "A"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number ""
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)

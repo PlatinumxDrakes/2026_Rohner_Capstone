@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "dd99d53a-09c0-4f31-8e17-1f2a5b16087b")
+	(uuid "ec4bde7c-f7b4-4738-b0c6-7fe7883fc5f1")
 	(paper "B")
 	(lib_symbols
 		(symbol "0.1µF:CL21B104KBCNNNC"
@@ -2129,32 +2129,29 @@
 			(embedded_fonts no)
 		)
 		(symbol "ABP2MDAN010ND2A3XX:Pressure Transmitter"
-			(power global)
-			(exclude_from_sim yes)
+			(exclude_from_sim no)
 			(in_bom no)
 			(on_board no)
-			(in_pos_files no)
+			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U04"
-				(at -6.35 1.2701 0)
+			(property "Reference" "U"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
 			(property "Value" "Pressure Transmitter"
-				(at -6.35 -0.635 0)
+				(at 17.272 13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 0.762 0.762)
 					)
-					(justify right)
 				)
 			)
 			(property "Footprint" ""
@@ -2191,14 +2188,13 @@
 				)
 			)
 			(property "MPN" "ABP2MDAN010ND2A3XX"
-				(at -6.35 -1.905 0)
+				(at 17.018 12.446 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 0.762 0.762)
 					)
-					(justify right)
 				)
 			)
 			(symbol "Pressure Transmitter_0_1"
@@ -5754,6 +5750,12 @@
 		(uuid "76d6c42d-8774-4e83-8553-d444e4dda09b")
 	)
 	(junction
+		(at 373.38 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78ea8201-8c75-4f82-971d-b85ac1ae9168")
+	)
+	(junction
 		(at 26.67 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5782,12 +5784,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8174be4d-348d-4460-a4f2-837a852e1605")
-	)
-	(junction
-		(at 373.38 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8a4e9a70-c998-42cb-ac2c-1806ace29f76")
 	)
 	(junction
 		(at 26.67 130.81)
@@ -7564,16 +7560,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 100.33) (xy 373.38 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c6a4911-1b6f-4794-bad0-d8cd87df21b9")
-	)
-	(wire
-		(pts
 			(xy 26.67 125.73) (xy 29.21 125.73)
 		)
 		(stroke
@@ -8071,6 +8057,16 @@
 			(type default)
 		)
 		(uuid "cf2d3796-d722-4f4e-b63e-b7f99c79e402")
+	)
+	(wire
+		(pts
+			(xy 373.38 99.06) (xy 373.38 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d042607e-953e-4101-b63a-05ec22334455")
 	)
 	(bus
 		(pts
@@ -12683,16 +12679,6 @@
 		)
 		(uuid "829a5e1d-b09a-45bd-af58-ec9b21dfbac8")
 	)
-	(label "DEBUG_SWCLK"
-		(at 262.89 102.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "840931de-ce45-4985-a214-7ace24f8d365")
-	)
 	(label "VFD_RUN_INT_ENABLE"
 		(at 190.5 110.49 180)
 		(effects
@@ -12702,6 +12688,16 @@
 			(justify right bottom)
 		)
 		(uuid "905da63a-b40d-4365-9be7-90350b8ab9b7")
+	)
+	(label "DEBUG_SWDIO"
+		(at 275.59 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "93453929-a15c-48ba-8afb-c6e76d16b618")
 	)
 	(label "NRST"
 		(at 262.89 62.23 0)
@@ -12802,6 +12798,16 @@
 			(justify right bottom)
 		)
 		(uuid "b7f2d958-5b73-4520-be13-43d8bedd4e41")
+	)
+	(label "DEBUG_SWCLK"
+		(at 275.59 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ba6d29fe-c361-43e8-bb6a-dd32fb73dc3e")
 	)
 	(label "USART1_RX"
 		(at 262.89 92.71 0)
@@ -12932,16 +12938,6 @@
 			(justify left bottom)
 		)
 		(uuid "f0d21ccc-1df7-4de3-bb67-85c93a9269ec")
-	)
-	(label "DEBUG_SWDIO"
-		(at 262.89 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f62da526-0846-41dd-b15b-4fc2c9785ee7")
 	)
 	(label "ANY_SOL_INT_STATUS"
 		(at 190.5 100.33 180)
