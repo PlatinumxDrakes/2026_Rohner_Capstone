@@ -1285,6 +1285,7 @@
 		(symbol "M7 Diode:M7"
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1433,19 +1434,7 @@
 					(justify bottom)
 				)
 			)
-			(symbol "M7_0_0"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			(symbol "M7_0_1"
 				(polyline
 					(pts
 						(xy -1.27 1.27) (xy -1.27 -1.27)
@@ -1460,7 +1449,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -1.27) (xy 1.27 0)
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1472,72 +1461,50 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27)
+						(xy 1.27 0) (xy -1.27 0)
 					)
 					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "M7_1_1"
 				(pin passive line
-					(at -5.08 0 0)
+					(at 3.81 0 180)
 					(length 2.54)
-					(name ""
+					(name "A"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "A"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at -3.81 0 0)
 					(length 2.54)
-					(name ""
+					(name "K"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "C"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -2111,7 +2078,7 @@
 			(uuid "d29ae5a2-b40b-49cd-b339-076099becf56")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
 					(reference "R95")
 					(unit 1)
@@ -2260,7 +2227,7 @@
 			(uuid "0ad3ee4b-7911-40be-bc51-329dbc2f8096")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
 					(reference "U18")
 					(unit 2)
@@ -2364,7 +2331,7 @@
 			(uuid "c66f3698-5208-426c-b814-c81f7c120667")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
 					(reference "#PWR0148")
 					(unit 1)
@@ -2466,7 +2433,7 @@
 			(uuid "6e95d3c4-c213-4ab9-91a8-0cd20e82605f")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
 					(reference "#PWR0149")
 					(unit 1)
@@ -2500,8 +2467,7 @@
 	)
 	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 114.3 63.5 0)
-		(mirror x)
+		(at 114.3 63.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2509,7 +2475,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6347f75e-3642-4ecc-a793-e4b99ec4af36")
 		(property "Reference" "D66"
 			(at 114.3 57.15 0)
@@ -2658,7 +2623,7 @@
 			(uuid "34ed8d1b-d3e0-4133-b694-8af5c48de563")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
 					(reference "D70")
 					(unit 1)
@@ -2846,7 +2811,7 @@
 			(uuid "425503b7-276f-43fe-84dd-28efe60dcfe1")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
 					(reference "R97")
 					(unit 1)
@@ -3040,7 +3005,7 @@
 			(uuid "48641db0-5a32-4620-8301-84f2711f14a3")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
 					(reference "R96")
 					(unit 1)
@@ -3145,7 +3110,7 @@
 			(uuid "3d664213-50a2-47d6-8360-a06f168c4fb5")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
 					(reference "D71")
 					(unit 1)

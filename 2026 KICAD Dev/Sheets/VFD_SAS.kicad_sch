@@ -1855,7 +1855,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS"
+		(symbol "Custom Power symbols:+23.3VDC_All_Interlocks"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1880,7 +1880,7 @@
 					)
 				)
 			)
-			(property "Value" "+23.3VDC_ALL_INTERLOCKS"
+			(property "Value" "+23.3VDC_All_Interlocks"
 				(at 0 3.556 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1915,7 +1915,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+			(property "Description" "Power symbol creates a global label with name \"+23.3VDC_All_Interlocks\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1937,7 +1937,7 @@
 					)
 				)
 			)
-			(symbol "+23.3VDC_ALL_INTERLOCKS_0_1"
+			(symbol "+23.3VDC_All_Interlocks_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -1975,7 +1975,7 @@
 					)
 				)
 			)
-			(symbol "+23.3VDC_ALL_INTERLOCKS_1_1"
+			(symbol "+23.3VDC_All_Interlocks_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -1997,7 +1997,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Custom Power symbols:+23.3VDC_FUSED"
+		(symbol "Custom Power symbols:+23.3VDC_Fused"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -2022,7 +2022,7 @@
 					)
 				)
 			)
-			(property "Value" "+23.3VDC_FUSED"
+			(property "Value" "+23.3VDC_Fused"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2054,7 +2054,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FUSED\""
+			(property "Description" "Power symbol creates a global label with name \"+23.3VDC_Fused\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2076,7 +2076,7 @@
 					)
 				)
 			)
-			(symbol "+23.3VDC_FUSED_0_1"
+			(symbol "+23.3VDC_Fused_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -2114,7 +2114,7 @@
 					)
 				)
 			)
-			(symbol "+23.3VDC_FUSED_1_1"
+			(symbol "+23.3VDC_Fused_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -3886,6 +3886,7 @@
 		(symbol "M7 Diode:M7"
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4034,19 +4035,7 @@
 					(justify bottom)
 				)
 			)
-			(symbol "M7_0_0"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			(symbol "M7_0_1"
 				(polyline
 					(pts
 						(xy -1.27 1.27) (xy -1.27 -1.27)
@@ -4061,7 +4050,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -1.27) (xy 1.27 0)
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -4073,72 +4062,50 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27)
+						(xy 1.27 0) (xy -1.27 0)
 					)
 					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "M7_1_1"
 				(pin passive line
-					(at -5.08 0 0)
+					(at 3.81 0 180)
 					(length 2.54)
-					(name ""
+					(name "A"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "A"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at -3.81 0 0)
 					(length 2.54)
-					(name ""
+					(name "K"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "C"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -4563,7 +4530,7 @@
 		)
 		(uuid "5635d2c9-4aab-4c30-9d7d-cc4e04f2163b")
 	)
-	(text "VFD RUN ENABLE ISOLATION CIRCUIT WITH SAFETY OPTO ISOLATOR STATUS CHECKING"
+	(text "VFD Run Enable ISOLATION CIRCUIT WITH SAFETY OPTO ISOLATOR Status CHECKING"
 		(exclude_from_sim no)
 		(at 67.31 81.28 0)
 		(effects
@@ -4596,7 +4563,7 @@
 		)
 		(uuid "84469906-5441-4a72-a84c-496abd66519e")
 	)
-	(text_box "VFD Output: N.O. OptoIsolator that allows VFD's 24VDC+ to hit the VFD's DIN to run motor\nSpray Air Solenoid Output: Sends 24V out to SAS to allow spraying\nJUMPER: Spares"
+	(text_box "VFD Output: N.O. OptoIsolator that allows VFD's 24VDC+ to hit the VFD's DIN to Run motor\nSpray Air Solenoid Output: Sends 24V out to SAS to allow spraying\nJUMPER: Spares"
 		(exclude_from_sim no)
 		(at 16.51 15.24 0)
 		(size 29.21 27.94)
@@ -4616,7 +4583,7 @@
 		)
 		(uuid "2960784d-e1b7-4d8c-b9ec-5a493c523a8d")
 	)
-	(text_box "With R109 = 470 Ω at 3.3 V, U6 (PC817) gets about 4.5 mA of LED current. An unranked PC817 has a minimum CTR of 50% (before temperature and aging derating), which only guarantees ~2.2 mA of saturated collector current. Because many 24 V VFD digital inputs draw 5-10 mA, a low-CTR PC817 can drop out of saturation and fail to assert DI START/RUN reliably."
+	(text_box "With R109 = 470 Ω at 3.3 V, U6 (PC817) gets about 4.5 mA of LED current. An unranked PC817 has a minimum CTR of 50% (before temperature and aging derating), which only guarantees ~2.2 mA of saturated collector current. Because many 24 V VFD digital inputs draw 5-10 mA, a low-CTR PC817 can drop out of saturation and fail to assert DI START/Run reliably."
 		(exclude_from_sim no)
 		(at 247.65 78.74 0)
 		(size 35.56 31.75)
@@ -5726,7 +5693,7 @@
 		)
 		(uuid "fa0b57dc-3104-4b37-ae41-6e8961f89ef9")
 	)
-	(label "VFD_RUNNING_INT_STATUS"
+	(label "VFD_Running_INT_Status"
 		(at 238.76 124.46 180)
 		(effects
 			(font
@@ -5736,7 +5703,7 @@
 		)
 		(uuid "3ac016c0-55b5-4c16-945b-94df5933a922")
 	)
-	(label "VFD_RUN_INT_ENABLE"
+	(label "VFD_Run_INT_Enable"
 		(at 237.49 90.17 180)
 		(effects
 			(font
@@ -5746,7 +5713,7 @@
 		)
 		(uuid "4104ee05-ac10-4609-9a00-3203959b3686")
 	)
-	(label "SAS_INT_STATUS"
+	(label "SAS_INT_Status"
 		(at 237.49 58.42 180)
 		(effects
 			(font
@@ -5756,7 +5723,7 @@
 		)
 		(uuid "c327c261-0d64-441f-8801-18c477b62b84")
 	)
-	(label "SAS_INT_ENABLE"
+	(label "SAS_INT_Enable"
 		(at 237.49 43.18 180)
 		(effects
 			(font
@@ -5766,7 +5733,7 @@
 		)
 		(uuid "f2024b2d-2e31-4594-a973-07228ed3d2b5")
 	)
-	(global_label "VFD_RUN_EXT_ENABLE"
+	(global_label "VFD_Run_EXT_Enable"
 		(shape input)
 		(at 33.02 52.07 0)
 		(fields_autoplaced yes)
@@ -5790,7 +5757,7 @@
 			)
 		)
 	)
-	(global_label "VFD_RUNNING_EXT_STATUS"
+	(global_label "VFD_Running_EXT_Status"
 		(shape input)
 		(at 31.75 66.04 0)
 		(fields_autoplaced yes)
@@ -5814,7 +5781,7 @@
 			)
 		)
 	)
-	(global_label "SAS_EXT_ENABLE"
+	(global_label "SAS_EXT_Enable"
 		(shape input)
 		(at 33.02 49.53 0)
 		(fields_autoplaced yes)
@@ -5838,7 +5805,7 @@
 			)
 		)
 	)
-	(global_label "VFD_RUN_EXT_+24VDC"
+	(global_label "VFD_Run_EXT_+24VDC"
 		(shape input)
 		(at 33.02 57.15 0)
 		(fields_autoplaced yes)
@@ -5862,7 +5829,7 @@
 			)
 		)
 	)
-	(hierarchical_label "VFD_RUN_EXT_+24VDC"
+	(hierarchical_label "VFD_Run_EXT_+24VDC"
 		(shape input)
 		(at 34.29 60.96 0)
 		(effects
@@ -5884,7 +5851,7 @@
 		)
 		(uuid "1ebc3e89-561a-4fb6-a775-02c38821a6fe")
 	)
-	(hierarchical_label "VFD_RUN_SWITCHED_EXT_+24VDC"
+	(hierarchical_label "VFD_Run_Switched_EXT_+24VDC"
 		(shape input)
 		(at 102.87 86.36 180)
 		(effects
@@ -5977,7 +5944,7 @@
 			(uuid "c22388c0-8ab5-443e-a4a9-880d54060afb")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "U21")
 					(unit 1)
@@ -6125,7 +6092,7 @@
 			(uuid "85eda0f3-5a57-459d-b901-3e5885e62a7e")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "Q14")
 					(unit 1)
@@ -6294,7 +6261,7 @@
 			(uuid "089cbfd8-8103-4ac4-9f2e-272a34b04144")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "R37")
 					(unit 1)
@@ -6375,7 +6342,7 @@
 			(uuid "35688ebd-0c09-4eeb-97e7-3b0bfd28edc4")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "TH10")
 					(unit 1)
@@ -6456,7 +6423,7 @@
 			(uuid "502ddfcd-5d6a-4661-832d-cc42fc403dbd")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "D29")
 					(unit 1)
@@ -6535,7 +6502,7 @@
 			(uuid "602c7f3f-1fd1-48cd-b994-5dd34e090a22")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "D26")
 					(unit 1)
@@ -6615,7 +6582,7 @@
 			(uuid "e248cad2-0b31-4eb9-af19-53881b562c56")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "#PWR0105")
 					(unit 1)
@@ -6695,7 +6662,7 @@
 			(uuid "ef4947b0-e2ba-4d5c-93ed-916cbe2384f4")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "#PWR0104")
 					(unit 1)
@@ -6825,7 +6792,7 @@
 			(uuid "3340308c-969b-435d-8bcd-047d946bffee")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "R36")
 					(unit 1)
@@ -6990,7 +6957,7 @@
 			(uuid "053f6932-1f86-46fc-ac06-f970bb0ba067")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "R40")
 					(unit 1)
@@ -7154,7 +7121,7 @@
 			(uuid "73ddc471-9bda-425c-8186-4c3bc56abf5c")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "R122")
 					(unit 1)
@@ -7284,7 +7251,7 @@
 			(uuid "71098c6e-a470-42c3-a1fd-a5e9afbd9dda")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "R104")
 					(unit 1)
@@ -7293,9 +7260,8 @@
 		)
 	)
 	(symbol
-		(lib_id "M7 Diode:M7")
-		(at 110.49 86.36 0)
-		(mirror x)
+		(lib_id "Custom Power symbols:+23.3VDC_All_Interlocks")
+		(at 110.49 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7304,8 +7270,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5824ea9b-4700-4461-baf5-81198b164d0e")
-		(property "Reference" "D28"
-			(at 110.49 83.82 0)
+		(property "Reference" "#PWR28"
+			(at 110.49 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7314,17 +7281,18 @@
 				)
 			)
 		)
-		(property "Value" "M7"
-			(at 110.49 88.9 0)
+		(property "Value" "+23.3VDC_All_Interlocks"
+			(at 110.49 89.916 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "M7:DIO_M7"
+		(property "Footprint" ""
 			(at 110.49 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7333,10 +7301,22 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
+		(property "Datasheet" ""
+			(at 110.49 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_All_Interlocks\""
 			(at 110.49 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7345,115 +7325,15 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "Description" "Diode, SMA, 1000V, 1A, 150°C"
-			(at 110.49 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 110.49 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Diotec Semiconductor"
-			(at 110.49 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "2.5mm"
-			(at 110.49 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "M7"
-			(at 110.49 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "2025-03-20"
-			(at 110.49 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/M7/Diotec/view-part/"
-			(at 110.49 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 110.49 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "A"
+		(pin "1"
 			(uuid "4568ddf6-e622-449d-b24c-8e95917580ba")
 		)
-		(pin "C"
-			(uuid "99f2eec1-abf2-4081-a020-41d407de6983")
-		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
-					(reference "D28")
+					(reference "#PWR28")
 					(unit 1)
 				)
 			)
@@ -7532,7 +7412,7 @@
 			(uuid "33654d2f-0d3b-49a8-a3c6-f620992883a1")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "D83")
 					(unit 1)
@@ -7612,7 +7492,7 @@
 			(uuid "acd84043-b47e-4f3c-bc7b-819ae3f4860b")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "#PWR0155")
 					(unit 1)
@@ -7689,7 +7569,7 @@
 			(uuid "f381b68b-20d4-48be-bcf8-d2cb75086dff")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "#PWR0100")
 					(unit 1)
@@ -7822,7 +7702,7 @@
 			(uuid "61351946-8ede-4859-a201-fd632e93b4c6")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "R34")
 					(unit 1)
@@ -7971,7 +7851,7 @@
 			(uuid "61ebe8a3-fad7-4ade-b889-1c32fb040d64")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "J9")
 					(unit 1)
@@ -8104,7 +7984,7 @@
 			(uuid "1d0fc32e-5366-44a4-923d-506c237ba220")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "D27")
 					(unit 1)
@@ -8113,7 +7993,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS")
+		(lib_id "Custom Power symbols:+23.3VDC_All_Interlocks")
 		(at 27.94 45.72 270)
 		(unit 1)
 		(body_style 1)
@@ -8123,7 +8003,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b48a30e-eeed-40fc-bb98-2c40c6d2c3d7")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR31"
 			(at 24.13 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8134,7 +8014,7 @@
 				)
 			)
 		)
-		(property "Value" "+23.3VDC_ALL_INTERLOCKS"
+		(property "Value" "+23.3VDC_All_Interlocks"
 			(at 31.496 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8169,7 +8049,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_All_Interlocks\""
 			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8184,16 +8064,16 @@
 			(uuid "032ecd29-2a1d-4765-8c27-207ef5355c4c")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
-					(reference "#PWR031")
+					(reference "#PWR31")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS")
+		(lib_id "Custom Power symbols:+23.3VDC_All_Interlocks")
 		(at 101.6 60.96 90)
 		(mirror x)
 		(unit 1)
@@ -8204,7 +8084,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a919e7bc-d394-46a3-bd4e-d9fc8cfe67e7")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR101"
 			(at 105.41 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8215,7 +8095,7 @@
 				)
 			)
 		)
-		(property "Value" "+23.3VDC_ALL_INTERLOCKS"
+		(property "Value" "+23.3VDC_All_Interlocks"
 			(at 98.044 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8250,7 +8130,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_All_Interlocks\""
 			(at 101.6 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8265,9 +8145,9 @@
 			(uuid "f2551178-68a3-4dee-b7fb-0d87bf0430d5")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
-					(reference "#PWR0101")
+					(reference "#PWR101")
 					(unit 1)
 				)
 			)
@@ -8354,7 +8234,7 @@
 			(uuid "7cad6ec1-299d-4380-ae6c-2410180328cc")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "U14")
 					(unit 1)
@@ -8363,7 +8243,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_FUSED")
+		(lib_id "Custom Power symbols:+23.3VDC_Fused")
 		(at 148.59 20.32 270)
 		(unit 1)
 		(body_style 1)
@@ -8373,7 +8253,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "b6d927ca-4c07-447c-9341-4db43be1774c")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR102"
 			(at 144.78 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -8384,15 +8264,14 @@
 				)
 			)
 		)
-		(property "Value" "+23.3VDC_FUSED"
-			(at 152.4 20.3199 90)
+		(property "Value" "+23.3VDC_Fused"
+			(at 152.146 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -8417,7 +8296,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_FUSED\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_Fused\""
 			(at 148.59 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -8432,9 +8311,9 @@
 			(uuid "c30e30dd-03fc-46cc-a00f-8943ba68fdda")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
-					(reference "#PWR0102")
+					(reference "#PWR102")
 					(unit 1)
 				)
 			)
@@ -8557,7 +8436,7 @@
 			(uuid "0ad3ee4b-7911-40be-bc51-329dbc2f8096")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "U22")
 					(unit 4)
@@ -8637,7 +8516,7 @@
 			(uuid "f40b03a1-cbca-4827-855a-a723e81c59f9")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "#PWR0103")
 					(unit 1)
@@ -8647,8 +8526,7 @@
 	)
 	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 87.63 119.38 0)
-		(mirror x)
+		(at 87.63 119.38 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8656,7 +8534,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cc0c96a8-1a24-4c2c-9772-698234ef8181")
 		(property "Reference" "D82"
 			(at 87.63 113.03 0)
@@ -8805,7 +8682,7 @@
 			(uuid "98733cff-bff5-411f-82f8-ac6cad08ea45")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "D82")
 					(unit 1)
@@ -8936,7 +8813,7 @@
 			(uuid "9c77b8c6-1363-44f3-938c-f1564b7c6d66")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "R38")
 					(unit 1)
@@ -9065,7 +8942,7 @@
 			(uuid "cb032ca3-eb6e-40c7-b0ff-decc533374e1")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "R41")
 					(unit 1)
@@ -9196,7 +9073,7 @@
 			(uuid "ff4ddbd8-c79e-4e96-b47d-2ba27630d54d")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "R35")
 					(unit 1)
@@ -9286,7 +9163,7 @@
 			(uuid "418aa7ff-d921-4b4d-ac93-70750c76d89c")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "U13")
 					(unit 1)
@@ -9296,8 +9173,7 @@
 	)
 	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 99.06 30.48 0)
-		(mirror x)
+		(at 99.06 30.48 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9305,7 +9181,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "eb7c16fa-e78e-410d-a67f-d44f06474810")
 		(property "Reference" "D25"
 			(at 99.06 24.13 0)
@@ -9454,7 +9329,7 @@
 			(uuid "b15a422d-42b3-4174-80d2-f772b23d901c")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "D25")
 					(unit 1)
@@ -9532,7 +9407,7 @@
 			(uuid "5cadc98f-9834-49c6-b20e-1457f7ae38c4")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "#PWR0164")
 					(unit 1)
@@ -9702,7 +9577,7 @@
 			(uuid "cd666c6d-9057-412f-bae5-169f80aa9eab")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "R121")
 					(unit 1)
@@ -9831,7 +9706,7 @@
 			(uuid "5b2e2c61-6e7a-4d75-9829-340cb1688c25")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "R39")
 					(unit 1)

@@ -286,7 +286,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "2026 KICAD Dev.kicad_pro",
+    "filename": "2026_KICAD_Dev.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -323,7 +323,7 @@
       {
         "bus_width": 12,
         "line_style": 0,
-        "name": "EXT_ENABLE",
+        "name": "EXT_Enable",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 5,
         "schematic_color": "rgb(0, 140, 255)",
@@ -332,7 +332,7 @@
       },
       {
         "bus_width": 12,
-        "name": "EXT_SIGNAL",
+        "name": "EXT_Signal",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgb(229, 42, 145)",
@@ -342,7 +342,7 @@
       {
         "bus_width": 12,
         "line_style": 0,
-        "name": "EXT_STATUS",
+        "name": "EXT_Status",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
         "schematic_color": "rgb(255, 137, 0)",
@@ -370,7 +370,7 @@
       {
         "bus_width": 12,
         "line_style": 0,
-        "name": "INT_ENABLE",
+        "name": "INT_Enable",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 6,
         "schematic_color": "rgb(86, 123, 157)",
@@ -379,7 +379,7 @@
       },
       {
         "bus_width": 12,
-        "name": "INT_SIGNAL",
+        "name": "INT_Signal",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgb(173, 92, 92)",
@@ -389,7 +389,7 @@
       {
         "bus_width": 12,
         "line_style": 0,
-        "name": "INT_STATUS",
+        "name": "INT_Status",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 4,
         "schematic_color": "rgb(166, 138, 98)",
@@ -404,20 +404,20 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "INT_ENABLE",
-        "pattern": "*INT_ENABLE"
+        "netclass": "INT_Enable",
+        "pattern": "*INT_Enable"
       },
       {
-        "netclass": "EXT_ENABLE",
-        "pattern": "*EXT_ENABLE"
+        "netclass": "EXT_Enable",
+        "pattern": "*EXT_Enable"
       },
       {
-        "netclass": "INT_STATUS",
-        "pattern": "*INT_STATUS"
+        "netclass": "INT_Status",
+        "pattern": "*INT_Status"
       },
       {
-        "netclass": "EXT_STATUS",
-        "pattern": "*EXT_STATUS"
+        "netclass": "EXT_Status",
+        "pattern": "*EXT_Status"
       },
       {
         "netclass": "EXT_BUS",
@@ -428,15 +428,15 @@
         "pattern": "*INT_BUS"
       },
       {
-        "netclass": "EXT_SIGNAL",
-        "pattern": "*EXT_SIGNAL"
+        "netclass": "EXT_Signal",
+        "pattern": "*EXT_Signal"
       },
       {
-        "netclass": "INT_SIGNAL",
+        "netclass": "INT_Signal",
         "pattern": ".*_(TX|RX|RW)$"
       },
       {
-        "netclass": "EXT_ENABLE",
+        "netclass": "EXT_Enable",
         "pattern": "*EXT_+24VDC"
       }
     ]
@@ -537,31 +537,31 @@
           "group_by": false,
           "label": "DATASHEET_URL",
           "name": "DATASHEET_URL",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "D_max",
           "name": "D_max",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "D_min",
           "name": "D_min",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "D_nom",
           "name": "D_nom",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "E_max",
           "name": "E_max",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -663,43 +663,43 @@
           "group_by": false,
           "label": "Sim.Pins",
           "name": "Sim.Pins",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Sim.Type",
           "name": "Sim.Type",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "A_nom",
           "name": "A_nom",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Description",
           "name": "Description",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "A_min",
           "name": "A_min",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "#",
           "name": "${ITEM_NUMBER}",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "A_max",
           "name": "A_max",
-          "show": false
+          "show": true
         }
       ],
       "filter_string": "",
@@ -710,40 +710,40 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
+      "Interlocks_EXT_BUS": [
+        "Spray_Air_EXT_Status",
+        "Light_Lens_EXT_Status",
+        "Door_Switch_EXT_Status"
+      ],
       "MODBUS_INT_BUS": [
         "MODBUS_RW",
         "USART1_RX",
         "USART1_TX"
       ],
       "Solenoids_INT_BUS": [
-        "SOL1_INT_ENABLE",
-        "SOL2_INT_ENABLE",
-        "SOL3_INT_ENABLE",
-        "SOL4_INT_ENABLE",
-        "SOL5_INT_ENABLE",
-        "SOL6_INT_ENABLE",
-        "SOL7_INT_ENABLE",
-        "SOL8_INT_ENABLE"
+        "SOL1_INT_Enable",
+        "SOL2_INT_Enable",
+        "SOL3_INT_Enable",
+        "SOL4_INT_Enable",
+        "SOL5_INT_Enable",
+        "SOL6_INT_Enable",
+        "SOL7_INT_Enable",
+        "SOL8_INT_Enable"
+      ],
+      "UI_Interlocks_INT_BUS": [
+        "Blower_Switch_INT_Status",
+        "Reset_Button_INT_Status",
+        "Auto_Switch_INT_Status",
+        "Manual_Switch_INT_Status",
+        "Door_Switch_INT_Status",
+        "Light_Lens_INT_Status",
+        "Spray_Air_INT_Status"
       ],
       "VFD_SAS_INT_BUS": [
-        "SAS_INT_ENABLE",
-        "VFD_RUN_INT_ENABLE",
-        "VFD_RUNNING_INT_STATUS",
-        "SAS_INT_STATUS"
-      ],
-      "interlocks_EXT_BUS": [
-        "SPRAY_AIR_EXT_STATUS",
-        "LIGHT_LENS_EXT_STATUS",
-        "DOOR_SWITCH_EXT_STATUS"
-      ],
-      "ui_interlocks_INT_BUS": [
-        "BLOWER_SWITCH_INT_STATUS",
-        "RESET_BUTTON_INT_STATUS",
-        "AUTO_SWITCH_INT_STATUS",
-        "MANUAL_SWITCH_INT_STATUS",
-        "DOOR_SWITCH_INT_STATUS",
-        "LIGHT_LENS_INT_STATUS",
-        "SPRAY_AIR_INT_STATUS"
+        "SAS_INT_Enable",
+        "VFD_RUN_INT_Enable",
+        "VFD_RUNNING_INT_Status",
+        "SAS_INT_Status"
       ]
     },
     "connection_grid_size": 50.0,
@@ -789,26 +789,22 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "2026 KICAD Dev.kicad_sch",
-        "name": "Root",
+        "filename": "2026_KICAD_Dev.kicad_sch",
+        "name": "2026_KICAD_Dev",
         "uuid": "46b3abaf-addb-4cb1-944c-2dd36cb95e54"
       }
     ],
-    "used_designators": "#FLG1-12,#FLG16-22,#PWR1-167,#PWR179-180,#PWR190-308,A1,BT1-2,C1-35,CB1-5,D1-104,F1-8,F21-32,J1-23,K1-4,LA1,M1-2,M6-9,PS1-3,Q1-16,Q28-34,R1-147,RL1,RN1-3,RV1,RV4-6,S1-2,SW1-6,SW10-11,SW13-17,T1-11,TH1-10,U1-27",
+    "used_designators": "#FLG1-12,#FLG16-22,#PWR1-308,A1-2,BT1-2,C1-42,CB1-5,D1-104,F1-8,F21-32,J1-23,K1-4,LA1,M1-2,M6-9,PS1-4,Q1-16,Q28-34,R1-147,RL1,RN1-3,RV1,RV4-6,S1-2,SW1-6,SW10-11,SW13-17,T1-11,TH1-17,U1-27",
     "variants": []
   },
   "sheets": [
     [
       "46b3abaf-addb-4cb1-944c-2dd36cb95e54",
-      "Root"
+      "2026_KICAD_Dev"
     ],
     [
       "b44783a6-0e90-44a4-a083-c096c524fb32",
       "3.3V Fused Circuit & Interlock Indicator"
-    ],
-    [
-      "15092312-ce92-4bb9-9bf7-0c94f619fbac",
-      "MODBUS Transmitter Circuit"
     ],
     [
       "20dc8d98-5212-48ce-970c-8fdf5380d8a6",
@@ -880,7 +876,7 @@
     ],
     [
       "bfefde17-47fb-49a7-9ccf-7b9199053bf4",
-      "MCU_and_peripherals"
+      "MCU_And_Peripherals"
     ],
     [
       "49e02259-d650-42d5-86b9-c278f62db824",
@@ -888,7 +884,7 @@
     ],
     [
       "1cd0203c-3b6e-49bb-898b-67d7e9c276a6",
-      "Power_and_Interlocks"
+      "Power_And_Interlocks"
     ],
     [
       "db6c8171-51e1-4dca-bd65-9acbb20e06a5",

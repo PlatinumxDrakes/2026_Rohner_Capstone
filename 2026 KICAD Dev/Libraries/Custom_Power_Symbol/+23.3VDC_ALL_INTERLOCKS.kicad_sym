@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "+23.3VDC_ALL_INTERLOCKS"
+	(symbol "+23.3VDC_All_Interlocks"
 		(extends "+23.3VDC_FIRE_&_SYS_INT")
 		(property "Reference" "#PWR"
 			(at 0 -3.81 0)
@@ -15,7 +15,7 @@
 				)
 			)
 		)
-		(property "Value" "+23.3VDC_ALL_INTERLOCKS"
+		(property "Value" "+23.3VDC_All_Interlocks"
 			(at 0 3.556 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50,7 +50,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_All_Interlocks\""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

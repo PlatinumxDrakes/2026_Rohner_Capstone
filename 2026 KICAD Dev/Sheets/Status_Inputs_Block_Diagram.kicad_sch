@@ -560,7 +560,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS"
+		(symbol "Custom Power symbols:+23.3VDC_All_Interlocks"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -585,7 +585,7 @@
 					)
 				)
 			)
-			(property "Value" "+23.3VDC_ALL_INTERLOCKS"
+			(property "Value" "+23.3VDC_All_Interlocks"
 				(at 0 3.556 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -620,7 +620,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+			(property "Description" "Power symbol creates a global label with name \"+23.3VDC_All_Interlocks\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -642,7 +642,7 @@
 					)
 				)
 			)
-			(symbol "+23.3VDC_ALL_INTERLOCKS_0_1"
+			(symbol "+23.3VDC_All_Interlocks_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -680,7 +680,7 @@
 					)
 				)
 			)
-			(symbol "+23.3VDC_ALL_INTERLOCKS_1_1"
+			(symbol "+23.3VDC_All_Interlocks_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -1922,7 +1922,7 @@
 		)
 		(uuid "fa396bb2-24d0-4ea0-9815-57699ee8efbd")
 	)
-	(label "SPRAY_AIR_INT_STATUS"
+	(label "Spray_Air_INT_Status"
 		(at 171.45 55.88 0)
 		(effects
 			(font
@@ -1932,7 +1932,7 @@
 		)
 		(uuid "094fc53e-e2df-4eef-aee3-64ed39f31e79")
 	)
-	(label "RESET_BUTTON_INT_STATUS"
+	(label "Reset_Button_INT_Status"
 		(at 171.45 93.98 0)
 		(effects
 			(font
@@ -1942,7 +1942,7 @@
 		)
 		(uuid "100109fa-12c5-49b6-8f31-3011f985ee9e")
 	)
-	(label "MANUAL_SWITCH_EXT_STATUS"
+	(label "Manual_Switch_EXT_Status"
 		(at 105.41 80.01 0)
 		(effects
 			(font
@@ -1952,7 +1952,7 @@
 		)
 		(uuid "10a0e02f-dc36-4d38-9cc9-52eec345cb07")
 	)
-	(label "BLOWER_SWITCH_EXT_STATUS"
+	(label "Blower_Switch_EXT_Status"
 		(at 105.41 95.25 0)
 		(effects
 			(font
@@ -1962,7 +1962,7 @@
 		)
 		(uuid "1b547f07-00fc-4d2c-9ab9-f32157a597c8")
 	)
-	(label "MANUAL_SWITCH_INT_STATUS"
+	(label "Manual_Switch_INT_Status"
 		(at 171.45 78.74 0)
 		(effects
 			(font
@@ -1972,7 +1972,7 @@
 		)
 		(uuid "36e7d7cf-8ad9-46a7-bfcd-5f66adde7acd")
 	)
-	(label "BLOWER_SWITCH_INT_STATUS"
+	(label "Blower_Switch_INT_Status"
 		(at 171.45 101.6 0)
 		(effects
 			(font
@@ -1982,7 +1982,7 @@
 		)
 		(uuid "44f2ae59-67fb-489b-9d29-8b09292866da")
 	)
-	(label "SPRAY_AIR_EXT_STATUS"
+	(label "Spray_Air_EXT_Status"
 		(at 140.97 57.15 180)
 		(effects
 			(font
@@ -1992,7 +1992,7 @@
 		)
 		(uuid "51ae02c5-7949-4b26-9144-244a21cd3ff7")
 	)
-	(label "LIGHT_LENS_INT_STATUS"
+	(label "Light_Lens_INT_Status"
 		(at 171.45 63.5 0)
 		(effects
 			(font
@@ -2002,7 +2002,7 @@
 		)
 		(uuid "573ba382-e106-46cc-9ec4-6fb48a0fd1e1")
 	)
-	(label "RESET_BUTTON_EXT_STATUS"
+	(label "Reset_Button_EXT_Status"
 		(at 105.41 90.17 0)
 		(effects
 			(font
@@ -2012,7 +2012,7 @@
 		)
 		(uuid "8f0e6991-0e3a-4893-a318-257f3bda98c9")
 	)
-	(label "AUTO_SWITCH_INT_STATUS"
+	(label "Auto_Switch_INT_Status"
 		(at 171.45 86.36 0)
 		(effects
 			(font
@@ -2022,7 +2022,7 @@
 		)
 		(uuid "a44f4f5c-f512-4b0b-800a-1971fbeac89e")
 	)
-	(label "AUTO_SWITCH_EXT_STATUS"
+	(label "Auto_Switch_EXT_Status"
 		(at 105.41 85.09 0)
 		(effects
 			(font
@@ -2032,7 +2032,7 @@
 		)
 		(uuid "bf623622-6ef1-42c3-8118-511b5ac06e00")
 	)
-	(label "DOOR_SWITCH_EXT_STATUS"
+	(label "Door_Switch_EXT_Status"
 		(at 140.97 72.39 180)
 		(effects
 			(font
@@ -2042,7 +2042,7 @@
 		)
 		(uuid "c8cf65c3-e476-4525-8d32-feb3d4b343ba")
 	)
-	(label "LIGHT_LENS_EXT_STATUS"
+	(label "Light_Lens_EXT_Status"
 		(at 140.97 64.77 180)
 		(effects
 			(font
@@ -2052,7 +2052,7 @@
 		)
 		(uuid "d32dce2d-7b54-4295-b30c-fec0c8abb33a")
 	)
-	(label "DOOR_SWITCH_INT_STATUS"
+	(label "Door_Switch_INT_Status"
 		(at 171.45 71.12 0)
 		(effects
 			(font
@@ -2062,7 +2062,7 @@
 		)
 		(uuid "f237d3a6-e46c-4320-899b-9b19670de133")
 	)
-	(hierarchical_label "{interlocks_EXT_BUS}"
+	(hierarchical_label "{Interlocks_EXT_BUS}"
 		(shape input)
 		(at 97.79 48.26 180)
 		(effects
@@ -2073,7 +2073,7 @@
 		)
 		(uuid "6efba3ee-4c7f-4d11-8b53-2f26d12306fb")
 	)
-	(hierarchical_label "{ui_interlocks_INT_BUS}"
+	(hierarchical_label "{UI_Interlocks_INT_BUS}"
 		(shape input)
 		(at 219.71 107.95 0)
 		(effects
@@ -2175,7 +2175,7 @@
 			(uuid "37885172-b8b2-49d6-b0cd-ce667db6c9f4")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
 					(reference "SW4")
 					(unit 1)
@@ -2257,7 +2257,7 @@
 			(uuid "d4598e36-04af-457f-8e15-c7f8998619a4")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
 					(reference "SW6")
 					(unit 1)
@@ -2266,7 +2266,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_ALL_INTERLOCKS")
+		(lib_id "Custom Power symbols:+23.3VDC_All_Interlocks")
 		(at 101.6 77.47 0)
 		(unit 1)
 		(body_style 1)
@@ -2276,7 +2276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62f9fbc0-ba97-4fb2-a9a5-4073a6fdfc6c")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR12"
 			(at 101.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2287,14 +2287,15 @@
 				)
 			)
 		)
-		(property "Value" "+23.3VDC_ALL_INTERLOCKS"
-			(at 85.09 75.692 0)
+		(property "Value" "+23.3VDC_All_Interlocks"
+			(at 101.6 73.914 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -2321,7 +2322,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_ALL_INTERLOCKS\""
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_All_Interlocks\""
 			(at 101.6 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -2336,9 +2337,9 @@
 			(uuid "ada70b8c-c103-43aa-8a23-fb0808f93d6b")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
-					(reference "#PWR012")
+					(reference "#PWR12")
 					(unit 1)
 				)
 			)
@@ -2418,7 +2419,7 @@
 			(uuid "ce0c2ea6-48c5-41c7-8e66-59ae979a2869")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
 					(reference "SW5")
 					(unit 1)
@@ -2567,7 +2568,7 @@
 			(uuid "2f627081-fd4f-4143-a19a-f3ff5c8ff7b0")
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
 					(reference "J2")
 					(unit 1)
@@ -2601,7 +2602,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
+		(property "Sheetfile" "Status_Inputs_Individual_Circuit.kicad_sch"
 			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2634,7 +2635,7 @@
 			)
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
 					(page "21")
 				)
@@ -2667,7 +2668,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
+		(property "Sheetfile" "Status_Inputs_Individual_Circuit.kicad_sch"
 			(at 142.24 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2700,7 +2701,7 @@
 			)
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
 					(page "22")
 				)
@@ -2733,7 +2734,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
+		(property "Sheetfile" "Status_Inputs_Individual_Circuit.kicad_sch"
 			(at 142.24 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -2766,7 +2767,7 @@
 			)
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
 					(page "17")
 				)
@@ -2799,7 +2800,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
+		(property "Sheetfile" "Status_Inputs_Individual_Circuit.kicad_sch"
 			(at 142.24 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2832,7 +2833,7 @@
 			)
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
 					(page "20")
 				)
@@ -2865,7 +2866,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
+		(property "Sheetfile" "Status_Inputs_Individual_Circuit.kicad_sch"
 			(at 142.24 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2898,7 +2899,7 @@
 			)
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
 					(page "23")
 				)
@@ -2931,7 +2932,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
+		(property "Sheetfile" "Status_Inputs_Individual_Circuit.kicad_sch"
 			(at 142.24 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2963,7 +2964,7 @@
 			)
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
 					(page "16")
 				)
@@ -2996,7 +2997,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Sheets/Status Inputs.kicad_sch"
+		(property "Sheetfile" "Status_Inputs_Individual_Circuit.kicad_sch"
 			(at 142.24 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3029,7 +3030,7 @@
 			)
 		)
 		(instances
-			(project "2026 KICAD Dev"
+			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710"
 					(page "19")
 				)
