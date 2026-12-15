@@ -6222,7 +6222,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2bcaadaf-283a-493f-b98f-7a226cca06c9")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR04"
 			(at 15.24 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6283,7 +6283,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR01")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -6301,7 +6301,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e0ec4a4-5d58-44d3-9aaf-99c773f895fa")
-		(property "Reference" "SW3"
+		(property "Reference" "SW2"
 			(at 71.12 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6363,7 +6363,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "SW3")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -6636,7 +6636,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5dbe9b75-39c6-49c6-8328-4da699618d2f")
-		(property "Reference" "#PWR8"
+		(property "Reference" "#PWR06"
 			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -6699,7 +6699,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR8")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -7127,7 +7127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8eee4c36-1c1f-4d8d-b832-96798b212abd")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR03"
 			(at 25.4 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7187,7 +7187,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR05")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -7282,7 +7282,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "a201972e-2668-400f-b463-584d6f66df1e")
-		(property "Reference" "SW2"
+		(property "Reference" "SW3"
 			(at 55.88 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7344,7 +7344,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "SW2")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -7362,7 +7362,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a213a143-a3bd-4596-9631-afee4fdb9192")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR05"
 			(at 20.32 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7423,7 +7423,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR03")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -7440,7 +7440,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "a45cd770-05d5-4567-b566-e0e454307078")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR09"
 			(at 52.07 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -7501,7 +7501,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR07")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -7519,7 +7519,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0f3823d-a69f-4c76-b9e2-c8ff3a5e39a2")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR01"
 			(at 25.4 13.97 0)
 			(hide yes)
 			(show_name no)
@@ -7579,7 +7579,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR04")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -7676,7 +7676,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f43528be-3880-4b10-bf99-205ee67cdf9a")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR08"
 			(at 72.39 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -7737,7 +7737,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR09")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -7755,7 +7755,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "fc814d55-60a0-4d71-8fa6-4418b3223968")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR07"
 			(at 39.37 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -7816,7 +7816,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(reference "#PWR06")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -7883,7 +7883,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(page "15")
+					(page "16")
 				)
 			)
 		)
@@ -7969,7 +7969,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(page "26")
+					(page "2")
 				)
 			)
 		)
@@ -8025,7 +8025,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(page "4")
+					(page "5")
 				)
 			)
 		)
@@ -8091,7 +8091,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(page "25")
+					(page "7")
 				)
 			)
 		)
@@ -8196,7 +8196,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(page "24")
+					(page "6")
 				)
 			)
 		)
@@ -8272,7 +8272,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54"
-					(page "27")
+					(page "4")
 				)
 			)
 		)

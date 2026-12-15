@@ -37,4 +37,5 @@
 	(lib (name "3 pin male for saddle jumper") (type "KiCad") (uri "${KIPRJMOD}/Libraries/PH1_03_UA") (options "") (descr ""))
 	(lib (name "220 ohm resistor") (type "KiCad") (uri "${KIPRJMOD}/Libraries/RC0402FR_07220RL") (options "") (descr ""))
 	(lib (name "100 ohm") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ERJ_2RKF1000X") (options "") (descr ""))
+	(lib (name "optoisolator Singular") (type "KiCad") (uri "${KIPRJMOD}/Libraries/LTV_817S_TA1") (options "") (descr ""))
 )

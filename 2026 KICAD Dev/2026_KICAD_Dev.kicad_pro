@@ -263,7 +263,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
@@ -456,7 +456,7 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 0,
-      "sort_order": 0
+      "sort_order": 1
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -803,12 +803,28 @@
       "2026_KICAD_Dev"
     ],
     [
+      "1cd0203c-3b6e-49bb-898b-67d7e9c276a6",
+      "Power_And_Interlocks"
+    ],
+    [
       "b44783a6-0e90-44a4-a083-c096c524fb32",
       "3.3V Fused Circuit & Interlock Indicator"
     ],
     [
+      "db6c8171-51e1-4dca-bd65-9acbb20e06a5",
+      "VFD_SAS"
+    ],
+    [
       "20dc8d98-5212-48ce-970c-8fdf5380d8a6",
       "Modbus_RS485"
+    ],
+    [
+      "bfefde17-47fb-49a7-9ccf-7b9199053bf4",
+      "MCU_And_Peripherals"
+    ],
+    [
+      "49e02259-d650-42d5-86b9-c278f62db824",
+      "Solenoid_Outputs"
     ],
     [
       "945e9354-b731-4a54-895f-d0a17e8f71ec",
@@ -873,22 +889,6 @@
     [
       "d24730d8-5710-4d5a-9c97-8f9c51f0e3a5",
       "Status Inputs 7"
-    ],
-    [
-      "bfefde17-47fb-49a7-9ccf-7b9199053bf4",
-      "MCU_And_Peripherals"
-    ],
-    [
-      "49e02259-d650-42d5-86b9-c278f62db824",
-      "Solenoid_Outputs"
-    ],
-    [
-      "1cd0203c-3b6e-49bb-898b-67d7e9c276a6",
-      "Power_And_Interlocks"
-    ],
-    [
-      "db6c8171-51e1-4dca-bd65-9acbb20e06a5",
-      "VFD_SAS"
     ]
   ],
   "text_variables": {},

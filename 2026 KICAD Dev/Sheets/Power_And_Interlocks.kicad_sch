@@ -3692,9 +3692,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Isolator:PC817"
+		(symbol "LTV-817S-TA1_1"
 			(pin_names
-				(offset 1.016)
+				(offset 0.254)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3702,29 +3702,27 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -5.08 5.08 0)
+				(at -0.508 12.192 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.524 1.524)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "PC817"
-				(at 0 5.08 0)
+			(property "Value" "LTV-817S-TA1"
+				(at 1.524 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.524 1.524)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
-				(at -5.08 -5.08 0)
+			(property "Footprint" "LTV-817S_LTO"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3733,10 +3731,9 @@
 						(size 1.27 1.27)
 						(italic yes)
 					)
-					(justify left)
 				)
 			)
-			(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
+			(property "Datasheet" "LTV-817S-TA1"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3744,22 +3741,11 @@
 				(effects
 					(font
 						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+						(italic yes)
 					)
 				)
 			)
-			(property "ki_keywords" "NPN DC Optocoupler"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3770,7 +3756,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
+			(property "ki_keywords" "LTV-817S-TA1"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3781,7 +3767,18 @@
 					)
 				)
 			)
-			(symbol "PC817_0_1"
+			(property "ki_fp_filters" "LTV-817S_LTO LTV-817S_LTO-M LTV-817S_LTO-L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LTV-817S-TA1_1_0_1"
 				(rectangle
 					(start -5.08 3.81)
 					(end 5.08 -3.81)
@@ -3795,7 +3792,7 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 2.54) (xy -2.54 2.54) (xy -2.54 -0.635)
+						(xy -5.08 2.54) (xy -2.54 2.54) (xy -2.54 0.635)
 					)
 					(stroke
 						(width 0)
@@ -3819,7 +3816,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -0.635) (xy -2.54 -2.54) (xy -5.08 -2.54)
+						(xy -2.54 0.635) (xy -2.54 -2.54) (xy -5.08 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -3938,7 +3935,7 @@
 					)
 				)
 			)
-			(symbol "PC817_1_1"
+			(symbol "LTV-817S-TA1_1_1_1"
 				(pin passive line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -5393,13 +5390,13 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 121.92) (xy 171.45 123.19)
+			(xy 156.21 124.46) (xy 171.45 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1d637e16-a636-4f36-81c9-49d1027a649e")
+		(uuid "1e47b4d6-9072-4069-828d-68dbfdad012a")
 	)
 	(wire
 		(pts
@@ -5500,6 +5497,16 @@
 			(type default)
 		)
 		(uuid "30850dfe-1924-4e0d-a843-2720d4c6c355")
+	)
+	(wire
+		(pts
+			(xy 156.21 92.71) (xy 156.21 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33b174de-e446-45e2-9e36-c105e11544f6")
 	)
 	(polyline
 		(pts
@@ -5851,16 +5858,6 @@
 		)
 		(uuid "7c201670-f201-4d52-8cee-b5ed9a8d0076")
 	)
-	(wire
-		(pts
-			(xy 171.45 132.08) (xy 168.91 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e6444d7-adc7-4449-b020-38042d6a714b")
-	)
 	(polyline
 		(pts
 			(xy 45.72 66.04) (xy 46.99 66.04)
@@ -5893,7 +5890,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 130.81) (xy 171.45 132.08)
+			(xy 171.45 124.46) (xy 171.45 121.92)
 		)
 		(stroke
 			(width 0)
@@ -5930,6 +5927,16 @@
 			(type default)
 		)
 		(uuid "8c3d8c3e-c90d-4d8c-9dab-9c3feaf885db")
+	)
+	(wire
+		(pts
+			(xy 156.21 121.92) (xy 156.21 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cd06913-7b3d-4fb7-9cc3-4a756b393a09")
 	)
 	(polyline
 		(pts
@@ -6363,16 +6370,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 91.44) (xy 194.31 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5873672-336d-49ea-8e21-b0e803787cba")
-	)
-	(wire
-		(pts
 			(xy 116.84 68.58) (xy 54.61 68.58)
 		)
 		(stroke
@@ -6420,6 +6417,16 @@
 			(type default)
 		)
 		(uuid "f87668e2-e945-416a-94d5-c6fbc89f67a5")
+	)
+	(wire
+		(pts
+			(xy 156.21 91.44) (xy 194.31 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa4c3bdf-2c2e-45dd-abf7-91b16a18cab8")
 	)
 	(wire
 		(pts
@@ -6957,7 +6964,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a560cc2-ea73-4677-95c8-d2f846d420b0")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR013"
 			(at 55.88 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7018,7 +7025,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR021")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -7036,7 +7043,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0cc4bdc1-b040-49ac-95e0-f97549d790da")
-		(property "Reference" "Q15"
+		(property "Reference" "Q1"
 			(at 186.69 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7167,86 +7174,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "Q15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Custom Power symbols:+23.3VDC_Fused")
-		(at 168.91 132.08 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0dfc65ad-d270-4c88-b469-ed8c772f54eb")
-		(property "Reference" "#PWR015"
-			(at 172.72 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+23.3VDC_Fused"
-			(at 165.1 132.0799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 168.91 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_Fused\""
-			(at 168.91 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "05d2df40-f6eb-4cbb-aacf-79904ddf95bc")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR015")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -7264,7 +7192,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25f1738c-a67c-4544-b46f-500dba1d3334")
-		(property "Reference" "D98"
+		(property "Reference" "D6"
 			(at 166.37 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7328,7 +7256,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "D98")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -7347,7 +7275,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2cbb22bb-56f0-47fb-9ae7-6194229db45d")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR010"
 			(at 125.73 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7408,111 +7336,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 171.45 127 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "325cc1e7-27d8-4469-8df6-b7555a272e00")
-		(property "Reference" "D100"
-			(at 173.99 125.7299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 173.99 128.2699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 167.005 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 171.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 171.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 171.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 171.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d20e0b63-72fd-4984-9283-cb872d98d2dd")
-		)
-		(pin "1"
-			(uuid "71c98893-adf0-43db-852b-a2ded9bd1dbc")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "D100")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -7530,7 +7354,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c9f3bd2-3762-4ab7-9c83-9429f476885d")
-		(property "Reference" "R118"
+		(property "Reference" "R4"
 			(at 196.85 108.5849 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7644,7 +7468,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "R118")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -7662,7 +7486,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40b39b3e-c027-41f7-bada-4e5369cd7132")
-		(property "Reference" "D99"
+		(property "Reference" "D8"
 			(at 173.99 114.6174 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7776,15 +7600,17 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "D99")
+					(reference "D8")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
-		(at 161.29 91.44 270)
+		(lib_name "LTV-817S-TA1_1")
+		(lib_id "optoisolator Singular:LTV-817S-TA1")
+		(at 219.71 116.84 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7793,9 +7619,53 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4ccd089d-12e2-4395-bf74-b5da1bd86474")
-		(property "Reference" "#PWR045"
-			(at 154.94 91.44 0)
+		(uuid "46238eee-592a-4d61-94eb-b8196b2969ff")
+		(property "Reference" "U2"
+			(at 219.71 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "LTV-817S-TA1"
+			(at 219.71 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "LTV-817S_LTO"
+			(at 219.71 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "LTV-817S-TA1"
+			(at 219.71 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 219.71 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7805,57 +7675,22 @@
 				)
 			)
 		)
-		(property "Value" "GNDA"
-			(at 157.48 91.4399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
+		(pin "2"
+			(uuid "fc2d0d40-2afe-4714-a79a-f4bfd17132bc")
 		)
-		(property "Footprint" ""
-			(at 161.29 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 161.29 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(pin "4"
+			(uuid "b4719aba-0612-4d8d-abba-8a2a1871f717")
 		)
 		(pin "1"
-			(uuid "c9e7c675-f329-4ea4-9586-327f915e960a")
+			(uuid "de2b8c50-9ba4-4fee-8614-ca955069771d")
+		)
+		(pin "3"
+			(uuid "211a1c6e-ab5e-46c0-a166-e0229d22889c")
 		)
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR045")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -7874,7 +7709,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "568bab79-c9b8-4aac-949d-125be499ac1c")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR015"
 			(at 199.39 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7935,7 +7770,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR016")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -7953,7 +7788,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c0844b2-816a-4298-8fcc-5127b1531598")
-		(property "Reference" "#PWR162"
+		(property "Reference" "#PWR016"
 			(at 208.28 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8014,7 +7849,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR162")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -8033,7 +7868,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5cf1c407-6e8d-446c-92f3-fcdced63b766")
-		(property "Reference" "#PWR10"
+		(property "Reference" "#PWR018"
 			(at 97.79 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8094,7 +7929,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR10")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -8113,7 +7948,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6bbc0ba5-fc2e-49e7-a88b-1d7c7f7f4b74")
-		(property "Reference" "J4"
+		(property "Reference" "J2"
 			(at 49.53 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8244,7 +8079,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "J4")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -8263,7 +8098,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d238571-3cf6-41fb-b0eb-266d9c2505e1")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR022"
 			(at 88.9 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8324,7 +8159,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR018")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -8343,7 +8178,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6dd0ff56-312c-4dbd-94f1-5b6d8dc0570a")
-		(property "Reference" "D4"
+		(property "Reference" "D5"
 			(at 186.69 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8405,97 +8240,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Isolator:PC817")
-		(at 219.71 116.84 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6f935b21-20fb-4e39-8dfd-5643b711d1e9")
-		(property "Reference" "U20"
-			(at 219.71 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LTV-816S-TA1-D"
-			(at 219.71 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
-			(at 224.79 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
-			(at 219.71 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
-			(at 219.71 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "428909ba-db0c-43a9-9c14-99d0353515dd")
-		)
-		(pin "4"
-			(uuid "985f86e3-a99c-4dde-941a-54c1f4c2fdf7")
-		)
-		(pin "2"
-			(uuid "aa4a2cce-1113-4375-86cb-f72031b8412e")
-		)
-		(pin "3"
-			(uuid "2403a5cc-dd64-4aba-b795-d245fbbaf068")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "U20")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -8513,7 +8258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "71a6a504-9977-47d7-8ba4-1af1e3ced7c4")
-		(property "Reference" "R117"
+		(property "Reference" "R3"
 			(at 173.99 106.0449 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8627,7 +8372,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "R117")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -8646,7 +8391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "731c1017-c9ed-4b61-8922-dc4e76863b89")
-		(property "Reference" "D2"
+		(property "Reference" "D4"
 			(at 123.19 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8795,7 +8540,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "D2")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -8980,7 +8725,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d1234ad-51eb-456f-ab8d-6b622774b8b9")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR012"
 			(at 63.5 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9041,7 +8786,85 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR014")
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 156.21 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7eb2e496-c5ef-4abe-9e19-fc33243265a2")
+		(property "Reference" "#PWR017"
+			(at 156.21 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 156.21 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 156.21 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9303e3eb-cdc8-4c1b-8c02-12ca016a9aaf")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -9060,7 +8883,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "857d2909-45f0-4c65-a3ff-2f36b00d1165")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR014"
 			(at 156.21 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9121,7 +8944,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR020")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -9139,7 +8962,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a3f8293-7229-433e-9aff-749a4d08788c")
-		(property "Reference" "D5"
+		(property "Reference" "D3"
 			(at 101.9175 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9250,7 +9073,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "D5")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -9269,7 +9092,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "93ef62b8-8432-462f-80e9-b8e85cb39417")
-		(property "Reference" "D1"
+		(property "Reference" "D9"
 			(at 63.5 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9418,7 +9241,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "D1")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -9437,7 +9260,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "955430eb-a8a6-4781-9a8a-78ebdfb251a4")
-		(property "Reference" "D9"
+		(property "Reference" "D1"
 			(at 110.49 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9499,7 +9322,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "D9")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -9517,7 +9340,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "96257726-67e5-41ec-8f45-e885c3e1c310")
-		(property "Reference" "R119"
+		(property "Reference" "R2"
 			(at 212.09 99.6949 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9631,7 +9454,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "R119")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -9649,7 +9472,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d1c66e7-962c-44a6-a075-f68423adf4c4")
-		(property "Reference" "D6"
+		(property "Reference" "D10"
 			(at 76.2 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9711,7 +9534,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "D6")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -9730,7 +9553,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7a02175-f4e6-4443-b165-dd0a3fb859dc")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG03"
 			(at 69.85 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -9791,7 +9614,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#FLG01")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -9810,7 +9633,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b1131874-3d8b-474e-babe-f60884e73dfa")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 121.285 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -9871,7 +9694,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -9890,7 +9713,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c00f7214-174d-4c95-b11b-8dac73a534bd")
-		(property "Reference" "#PWR0163"
+		(property "Reference" "#PWR019"
 			(at 236.22 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9951,7 +9774,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR0163")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -9970,7 +9793,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc6cac86-811f-4cb8-a158-c274da9831ca")
-		(property "Reference" "#PWR17"
+		(property "Reference" "#PWR021"
 			(at 68.58 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10033,7 +9856,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR17")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -10051,7 +9874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3f2ab11-110a-4868-8ec9-0c207b9f3525")
-		(property "Reference" "R120"
+		(property "Reference" "R5"
 			(at 234.95 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10162,7 +9985,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "R120")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -10182,7 +10005,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da859483-3af3-4431-b2cc-06ecccf17863")
-		(property "Reference" "J3"
+		(property "Reference" "J1"
 			(at 49.53 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10298,7 +10121,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "J3")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -10316,7 +10139,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e25cc921-aeae-4873-8806-4558ea0fb8c4")
-		(property "Reference" "D3"
+		(property "Reference" "D2"
 			(at 73.66 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10400,7 +10223,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "D3")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -10514,7 +10337,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3426d33-9bf9-475f-a4b3-f0a2f1568bce")
-		(property "Reference" "#FLG07"
+		(property "Reference" "#FLG02"
 			(at 61.595 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -10575,7 +10398,85 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#FLG07")
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom Power symbols:+23.3VDC_Fused")
+		(at 156.21 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f825585d-37a3-489c-a244-6990d08f731f")
+		(property "Reference" "#PWR020"
+			(at 156.21 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+23.3VDC_Fused"
+			(at 156.21 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_Fused\""
+			(at 156.21 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea136a0a-5594-4682-9ef4-3779c24732c8")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -10593,7 +10494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc297029-92ac-4b0b-8b61-b7e35c1c7b11")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR011"
 			(at 63.5 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10654,7 +10555,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(reference "#PWR013")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -10731,7 +10632,7 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6"
-					(page "2")
+					(page "3")
 				)
 			)
 		)

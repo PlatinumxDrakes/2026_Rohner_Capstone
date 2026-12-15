@@ -1768,8 +1768,8 @@
 		)
 	)
 	(rectangle
-		(start 93.98 53.34)
-		(end 187.96 78.74)
+		(start 173.99 107.95)
+		(end 256.54 135.89)
 		(stroke
 			(width 0)
 			(type dash)
@@ -1781,7 +1781,7 @@
 	)
 	(text "Status Inputs - Repeated For all status inputs"
 		(exclude_from_sim no)
-		(at 93.98 53.34 0)
+		(at 173.99 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1791,32 +1791,32 @@
 		(uuid "ea526ce7-eeee-49eb-938a-8b35e86a200b")
 	)
 	(junction
-		(at 121.92 71.12)
+		(at 187.96 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0e195d45-0465-4d2a-82f1-f4ff0a3f50c4")
 	)
 	(junction
-		(at 139.7 63.5)
+		(at 200.66 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0f5beade-bb09-4a6c-8441-ffaf241e3dc1")
 	)
 	(junction
-		(at 139.7 71.12)
+		(at 200.66 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d23977f-6960-46c1-84ba-6793138d8e29")
 	)
 	(junction
-		(at 121.92 63.5)
+		(at 187.96 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7ea4309-94ff-4ff7-bbd3-9d9e6fcfdabd")
 	)
 	(wire
 		(pts
-			(xy 139.7 63.5) (xy 133.35 63.5)
+			(xy 198.12 119.38) (xy 210.82 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1826,7 +1826,17 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 71.12) (xy 106.68 71.12)
+			(xy 200.66 119.38) (xy 200.66 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a21c778-b5e7-44fc-a396-b729d6e0c463")
+	)
+	(wire
+		(pts
+			(xy 182.88 132.08) (xy 210.82 132.08)
 		)
 		(stroke
 			(width 0)
@@ -1836,7 +1846,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 63.5) (xy 160.02 63.5)
+			(xy 232.41 123.19) (xy 229.87 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1846,47 +1856,47 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 71.12) (xy 142.24 68.58)
+			(xy 214.63 128.27) (xy 210.82 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "55361db9-e193-496c-bf6d-c4c4081e5a81")
+		(uuid "5226e471-f986-4ce4-a5a8-770982e938d2")
 	)
 	(wire
 		(pts
-			(xy 125.73 63.5) (xy 121.92 63.5)
+			(xy 200.66 132.08) (xy 200.66 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6dfc373a-e49b-4a9d-adcf-91595863ac4a")
+		(uuid "6dbb6755-e432-4af0-afee-97a1a256dae0")
 	)
 	(wire
 		(pts
-			(xy 144.78 63.5) (xy 139.7 63.5)
+			(xy 185.42 119.38) (xy 190.5 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7d176a19-2a82-49cd-b8ca-281bb4f0a174")
+		(uuid "798a61a1-7e62-4b3b-8ba3-0bcb53ca7c07")
 	)
 	(wire
 		(pts
-			(xy 142.24 68.58) (xy 144.78 68.58)
+			(xy 187.96 132.08) (xy 187.96 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "84472679-8b6b-4fea-98ca-58d17431a306")
+		(uuid "8a20c620-5f76-4b37-ae6f-5da48ebb08d6")
 	)
 	(wire
 		(pts
-			(xy 163.83 68.58) (xy 160.02 68.58)
+			(xy 245.11 128.27) (xy 229.87 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1896,7 +1906,17 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 63.5) (xy 106.68 63.5)
+			(xy 214.63 123.19) (xy 210.82 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb6b5650-8aac-458e-be15-d8f25fe0c12e")
+	)
+	(wire
+		(pts
+			(xy 165.1 119.38) (xy 177.8 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1906,17 +1926,17 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 63.5) (xy 119.38 63.5)
+			(xy 187.96 119.38) (xy 187.96 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eee16e66-50f0-48b1-a096-55e895f78dd2")
+		(uuid "d4cb046b-0a0b-4f33-869d-56ff4ea0e95f")
 	)
 	(wire
 		(pts
-			(xy 175.26 68.58) (xy 171.45 68.58)
+			(xy 266.7 128.27) (xy 252.73 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1924,19 +1944,9 @@
 		)
 		(uuid "f895baaf-4fe7-4ceb-9f32-2fd46b173ab9")
 	)
-	(wire
-		(pts
-			(xy 142.24 71.12) (xy 139.7 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb52c240-3cd6-4ff0-b2e9-27ce21983963")
-	)
 	(hierarchical_label "INT Status"
 		(shape output)
-		(at 175.26 68.58 0)
+		(at 266.7 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1947,7 +1957,7 @@
 	)
 	(hierarchical_label "EXT Status"
 		(shape input)
-		(at 106.68 63.5 180)
+		(at 165.1 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1958,7 +1968,7 @@
 	)
 	(symbol
 		(lib_id "3.3k resistor:RC1206FR-073K3L")
-		(at 129.54 63.5 0)
+		(at 194.31 119.38 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1969,8 +1979,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a6c1730-ae10-4d55-bbc6-f9a250e01869")
-		(property "Reference" "R89"
-			(at 129.54 55.88 0)
+		(property "Reference" "R84"
+			(at 194.31 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1980,7 +1990,7 @@
 			)
 		)
 		(property "Value" "3.3kΩ"
-			(at 129.54 58.42 0)
+			(at 194.31 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1990,7 +2000,7 @@
 			)
 		)
 		(property "Footprint" "RC1206FR-073K3L:RESC3116X65N"
-			(at 129.54 63.5 0)
+			(at 194.31 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2002,7 +2012,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-073K3L_Yageo.pdf"
-			(at 129.54 63.5 0)
+			(at 194.31 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2014,7 +2024,7 @@
 			)
 		)
 		(property "Description" "3.3 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-			(at 129.54 63.5 0)
+			(at 194.31 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2026,7 +2036,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-073K3L_Yageo.pdf"
-			(at 129.54 63.5 0)
+			(at 194.31 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2038,7 +2048,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Yageo"
-			(at 129.54 63.5 0)
+			(at 194.31 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2050,7 +2060,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-073K3L"
-			(at 129.54 60.96 0)
+			(at 194.31 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2060,7 +2070,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-073K3L/Yageo/view-part/"
-			(at 129.54 63.5 0)
+			(at 194.31 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2080,31 +2090,31 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
-					(reference "R95")
+					(reference "R96")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/294df4fa-1f3e-4c4a-9379-182a5d53cba8"
-					(reference "R98")
+					(reference "R99")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/72f653aa-2749-4ac2-9c1c-904061223bcd"
-					(reference "R80")
+					(reference "R87")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/7ab83418-9634-4c4a-9083-26de95a82a22"
-					(reference "R92")
+					(reference "R93")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
-					(reference "R101")
+					(reference "R102")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/da8bbc93-3638-4a56-b28b-280e3f553f24"
-					(reference "R89")
+					(reference "R84")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/dedd81f2-ae05-4cd0-beec-3a99b33f279f"
-					(reference "R83")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -2112,7 +2122,7 @@
 	)
 	(symbol
 		(lib_id "Isolator:TLP291-4")
-		(at 152.4 66.04 0)
+		(at 222.25 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2122,8 +2132,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "273687a9-b612-4748-8034-aaf56359866a")
-		(property "Reference" "U17"
-			(at 152.4 57.15 0)
+		(property "Reference" "U18"
+			(at 222.25 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2132,8 +2142,8 @@
 				)
 			)
 		)
-		(property "Value" "TLP291-4(GB-TP,E)"
-			(at 152.4 59.69 0)
+		(property "Value" "TLP291-4"
+			(at 222.25 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2143,7 +2153,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-16_4.55x10.3mm_P1.27mm"
-			(at 147.32 71.12 0)
+			(at 217.17 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2156,7 +2166,7 @@
 			)
 		)
 		(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=12858&prodName=TLP291-4"
-			(at 152.4 66.04 0)
+			(at 222.25 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2168,7 +2178,7 @@
 			)
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
-			(at 152.4 66.04 0)
+			(at 222.25 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2229,31 +2239,31 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
-					(reference "U18")
-					(unit 2)
+					(reference "U16")
+					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/294df4fa-1f3e-4c4a-9379-182a5d53cba8"
-					(reference "U18")
-					(unit 3)
+					(reference "U16")
+					(unit 2)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/72f653aa-2749-4ac2-9c1c-904061223bcd"
-					(reference "U17")
+					(reference "U18")
 					(unit 2)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/7ab83418-9634-4c4a-9083-26de95a82a22"
 					(reference "U18")
-					(unit 1)
-				)
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
-					(reference "U18")
 					(unit 4)
 				)
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
+					(reference "U16")
+					(unit 3)
+				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/da8bbc93-3638-4a56-b28b-280e3f553f24"
-					(reference "U17")
+					(reference "U18")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/dedd81f2-ae05-4cd0-beec-3a99b33f279f"
-					(reference "U17")
+					(reference "U18")
 					(unit 3)
 				)
 			)
@@ -2261,7 +2271,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 106.68 71.12 270)
+		(at 182.88 132.08 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -2272,8 +2282,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d4a2e7c-a7d1-4020-81b4-e68b9b951175")
-		(property "Reference" "#PWR0144"
-			(at 100.33 71.12 0)
+		(property "Reference" "#PWR0139"
+			(at 176.53 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2284,18 +2294,17 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 102.87 71.1199 90)
+			(at 181.61 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 71.12 0)
+			(at 182.88 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2306,7 +2315,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 71.12 0)
+			(at 182.88 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2317,7 +2326,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 106.68 71.12 0)
+			(at 182.88 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2333,31 +2342,31 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
-					(reference "#PWR0148")
+					(reference "#PWR0147")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/294df4fa-1f3e-4c4a-9379-182a5d53cba8"
-					(reference "#PWR0150")
+					(reference "#PWR0149")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/72f653aa-2749-4ac2-9c1c-904061223bcd"
-					(reference "#PWR0138")
+					(reference "#PWR0141")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/7ab83418-9634-4c4a-9083-26de95a82a22"
-					(reference "#PWR0146")
+					(reference "#PWR0145")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
-					(reference "#PWR0152")
+					(reference "#PWR0151")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/da8bbc93-3638-4a56-b28b-280e3f553f24"
-					(reference "#PWR0144")
+					(reference "#PWR0139")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/dedd81f2-ae05-4cd0-beec-3a99b33f279f"
-					(reference "#PWR0140")
+					(reference "#PWR0143")
 					(unit 1)
 				)
 			)
@@ -2365,7 +2374,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 162.56 63.5 270)
+		(at 232.41 123.19 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2373,9 +2382,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "35e1a9a3-b216-4cdc-ab8a-fd21699ba991")
-		(property "Reference" "#PWR0145"
-			(at 158.75 63.5 0)
+		(property "Reference" "#PWR0138"
+			(at 228.6 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2386,7 +2396,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 166.37 63.4999 90)
+			(at 236.22 123.1899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2397,7 +2407,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 63.5 0)
+			(at 232.41 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2408,7 +2418,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 63.5 0)
+			(at 232.41 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2419,7 +2429,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 162.56 63.5 0)
+			(at 232.41 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2435,31 +2445,31 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
-					(reference "#PWR0149")
+					(reference "#PWR0146")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/294df4fa-1f3e-4c4a-9379-182a5d53cba8"
-					(reference "#PWR0151")
+					(reference "#PWR0148")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/72f653aa-2749-4ac2-9c1c-904061223bcd"
-					(reference "#PWR0139")
+					(reference "#PWR0140")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/7ab83418-9634-4c4a-9083-26de95a82a22"
-					(reference "#PWR0147")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
-					(reference "#PWR0153")
+					(reference "#PWR0150")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/da8bbc93-3638-4a56-b28b-280e3f553f24"
-					(reference "#PWR0145")
+					(reference "#PWR0138")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/dedd81f2-ae05-4cd0-beec-3a99b33f279f"
-					(reference "#PWR0141")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -2467,7 +2477,7 @@
 	)
 	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 114.3 63.5 180)
+		(at 181.61 119.38 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2475,9 +2485,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "6347f75e-3642-4ecc-a793-e4b99ec4af36")
-		(property "Reference" "D66"
-			(at 114.3 57.15 0)
+		(property "Reference" "D68"
+			(at 181.61 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2487,7 +2498,7 @@
 			)
 		)
 		(property "Value" "M7"
-			(at 114.3 59.69 0)
+			(at 181.61 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2497,7 +2508,7 @@
 			)
 		)
 		(property "Footprint" "M7:DIO_M7"
-			(at 114.3 63.5 0)
+			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2509,7 +2520,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 114.3 63.5 0)
+			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2521,7 +2532,7 @@
 			)
 		)
 		(property "Description" "Diode, SMA, 1000V, 1A, 150°C"
-			(at 114.3 63.5 0)
+			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2533,7 +2544,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 114.3 63.5 0)
+			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2545,7 +2556,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Diotec Semiconductor"
-			(at 114.3 63.5 0)
+			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2557,7 +2568,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "2.5mm"
-			(at 114.3 63.5 0)
+			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2569,7 +2580,7 @@
 			)
 		)
 		(property "MPN" "M7"
-			(at 114.3 63.5 0)
+			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2581,7 +2592,7 @@
 			)
 		)
 		(property "PARTREV" "2025-03-20"
-			(at 114.3 63.5 0)
+			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2593,7 +2604,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/M7/Diotec/view-part/"
-			(at 114.3 63.5 0)
+			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2605,7 +2616,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 114.3 63.5 0)
+			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2625,31 +2636,31 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
-					(reference "D70")
+					(reference "D76")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/294df4fa-1f3e-4c4a-9379-182a5d53cba8"
-					(reference "D72")
+					(reference "D78")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/72f653aa-2749-4ac2-9c1c-904061223bcd"
-					(reference "D60")
+					(reference "D70")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/7ab83418-9634-4c4a-9083-26de95a82a22"
-					(reference "D68")
-					(unit 1)
-				)
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
 					(reference "D74")
 					(unit 1)
 				)
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
+					(reference "D80")
+					(unit 1)
+				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/da8bbc93-3638-4a56-b28b-280e3f553f24"
-					(reference "D66")
+					(reference "D68")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/dedd81f2-ae05-4cd0-beec-3a99b33f279f"
-					(reference "D62")
+					(reference "D72")
 					(unit 1)
 				)
 			)
@@ -2657,7 +2668,7 @@
 	)
 	(symbol
 		(lib_id "1k ohm resistor:RC0402FR-071KL")
-		(at 167.64 68.58 180)
+		(at 248.92 128.27 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2665,9 +2676,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "95ca9339-7f29-450e-a65a-08625c14515e")
-		(property "Reference" "R91"
-			(at 167.64 76.2 0)
+		(property "Reference" "R86"
+			(at 248.92 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2677,7 +2689,7 @@
 			)
 		)
 		(property "Value" "1 KΩ"
-			(at 167.64 73.66 0)
+			(at 248.92 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2687,7 +2699,7 @@
 			)
 		)
 		(property "Footprint" "RC0402FR-071KL:RESC1005X40N"
-			(at 167.64 68.58 0)
+			(at 248.92 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2699,7 +2711,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-071KL_Yageo.pdf"
-			(at 167.64 68.58 0)
+			(at 248.92 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2711,7 +2723,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
-			(at 167.64 68.58 0)
+			(at 248.92 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2723,7 +2735,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-071KL_Yageo.pdf"
-			(at 167.64 68.58 0)
+			(at 248.92 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2735,7 +2747,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Yageo"
-			(at 167.64 68.58 0)
+			(at 248.92 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2747,7 +2759,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "0.4mm"
-			(at 167.64 68.58 0)
+			(at 248.92 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2759,7 +2771,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-071KL"
-			(at 167.64 71.12 0)
+			(at 248.92 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2769,7 +2781,7 @@
 			)
 		)
 		(property "PARTREV" "12"
-			(at 167.64 68.58 0)
+			(at 248.92 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2781,7 +2793,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0402FR-071KL/Yageo/view-part/"
-			(at 167.64 68.58 0)
+			(at 248.92 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2793,7 +2805,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 167.64 68.58 0)
+			(at 248.92 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2813,31 +2825,31 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
-					(reference "R97")
+					(reference "R98")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/294df4fa-1f3e-4c4a-9379-182a5d53cba8"
-					(reference "R100")
+					(reference "R101")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/72f653aa-2749-4ac2-9c1c-904061223bcd"
-					(reference "R82")
+					(reference "R89")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/7ab83418-9634-4c4a-9083-26de95a82a22"
-					(reference "R94")
+					(reference "R95")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
-					(reference "R103")
+					(reference "R104")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/da8bbc93-3638-4a56-b28b-280e3f553f24"
-					(reference "R91")
+					(reference "R86")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/dedd81f2-ae05-4cd0-beec-3a99b33f279f"
-					(reference "R85")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -2845,7 +2857,7 @@
 	)
 	(symbol
 		(lib_id "1k resistor 1/10 watt:ERJ2RKF1001X")
-		(at 139.7 67.31 270)
+		(at 200.66 125.73 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -2856,30 +2868,30 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db597f86-1452-4531-8c38-bdef6b9212eb")
-		(property "Reference" "R90"
-			(at 137.16 65.4049 90)
+		(property "Reference" "R85"
+			(at 203.2 123.8249 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "1 kΩ"
-			(at 137.16 67.9449 90)
+			(at 203.2 126.3649 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "ERJ2RKF1001X:RES_ERJ2RKF1001X"
-			(at 139.7 67.31 0)
+			(at 200.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2891,7 +2903,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/ERJ-2RKF1001X_Panasonic.pdf"
-			(at 139.7 67.31 0)
+			(at 200.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2904,7 +2916,7 @@
 			)
 		)
 		(property "Description" "1 kOhms 1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
-			(at 139.7 67.31 0)
+			(at 200.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2916,7 +2928,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/ERJ-2RKF1001X_Panasonic.pdf"
-			(at 139.7 67.31 0)
+			(at 200.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2928,7 +2940,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Panasonic"
-			(at 139.7 67.31 0)
+			(at 200.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2940,7 +2952,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "0.35 mm"
-			(at 139.7 67.31 0)
+			(at 200.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2952,18 +2964,18 @@
 			)
 		)
 		(property "MPN" "ERJ-2RKF1001X"
-			(at 137.16 69.85 90)
+			(at 203.2 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "PARTREV" "3/1/2020"
-			(at 139.7 67.31 0)
+			(at 200.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2975,7 +2987,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/ERJ-2RKF1001X/Panasonic+Electronic+Components/view-part/"
-			(at 139.7 67.31 0)
+			(at 200.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2987,7 +2999,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 139.7 67.31 0)
+			(at 200.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3007,31 +3019,31 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
-					(reference "R96")
+					(reference "R97")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/294df4fa-1f3e-4c4a-9379-182a5d53cba8"
-					(reference "R99")
+					(reference "R100")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/72f653aa-2749-4ac2-9c1c-904061223bcd"
-					(reference "R81")
+					(reference "R88")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/7ab83418-9634-4c4a-9083-26de95a82a22"
-					(reference "R93")
+					(reference "R94")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
-					(reference "R102")
+					(reference "R103")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/da8bbc93-3638-4a56-b28b-280e3f553f24"
-					(reference "R90")
+					(reference "R85")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/dedd81f2-ae05-4cd0-beec-3a99b33f279f"
-					(reference "R84")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -3039,7 +3051,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SMAJ28A")
-		(at 121.92 67.31 270)
+		(at 187.96 125.73 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3047,31 +3059,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "f950faf0-6058-44c5-ba8b-3002d3d496bd")
-		(property "Reference" "D67"
-			(at 119.38 66.0399 90)
+		(property "Reference" "D69"
+			(at 190.5 124.4599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "SMAJ28A"
-			(at 119.38 68.5799 90)
+			(at 190.5 126.9999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 116.84 67.31 0)
+			(at 182.88 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3082,7 +3095,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-			(at 121.92 66.04 0)
+			(at 187.96 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3093,7 +3106,7 @@
 			)
 		)
 		(property "Description" "400W unidirectional Transient Voltage Suppressor, 28.0Vr, SMA(DO-214AC)"
-			(at 121.92 67.31 0)
+			(at 187.96 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3112,31 +3125,31 @@
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
-					(reference "D71")
+					(reference "D77")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/294df4fa-1f3e-4c4a-9379-182a5d53cba8"
-					(reference "D73")
+					(reference "D79")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/72f653aa-2749-4ac2-9c1c-904061223bcd"
-					(reference "D61")
+					(reference "D71")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/7ab83418-9634-4c4a-9083-26de95a82a22"
-					(reference "D69")
-					(unit 1)
-				)
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
 					(reference "D75")
 					(unit 1)
 				)
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
+					(reference "D81")
+					(unit 1)
+				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/da8bbc93-3638-4a56-b28b-280e3f553f24"
-					(reference "D67")
+					(reference "D69")
 					(unit 1)
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/dedd81f2-ae05-4cd0-beec-3a99b33f279f"
-					(reference "D63")
+					(reference "D73")
 					(unit 1)
 				)
 			)
