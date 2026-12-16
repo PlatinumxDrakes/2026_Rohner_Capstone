@@ -57,7 +57,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "Resistor;Thick Film;10 Kilohms;0.063 W;1%;SMT;0402;TCR 37 ppm/DegC;Tape and Reel | Vishay Dale CRCW040210K0FKED"
+		(property "Description" "Resistor;Thick Film;10 Kilohms;0.1 W;1%;SMT;0402;TCR 37 ppm/DegC;Tape and Reel | Vishay Dale CRCW040210K0FKED"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -2073,7 +2073,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "1k resistor 1/10 watt:ERJ2RKF1001X"
+		(symbol "2.2k 1/2W:RMCF1210JT2K20"
 			(pin_names
 				(offset 1.016)
 			)
@@ -2083,7 +2083,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
-				(at 0 7.62 0)
+				(at -1.016 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2093,8 +2093,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "1 kΩ"
-				(at 0 5.334 0)
+			(property "Value" "2.2kΩ"
+				(at -1.778 7.112 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2104,7 +2104,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "ERJ2RKF1001X:RES_ERJ2RKF1001X"
+			(property "Footprint" "RMCF1210JT2K20:RESC3225X70N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2116,20 +2116,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/ERJ-2RKF1001X_Panasonic.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description" "1 kOhms 1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RMCF1210JT2K20_Stackpole_Electronics_Inc.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2141,7 +2128,7 @@
 					(justify bottom)
 				)
 			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/ERJ-2RKF1001X_Panasonic.pdf"
+			(property "Description" "2.2 kOhms ±5% 0.5W, 1/2W Chip Resistor 1210 (3225 Metric) Automotive AEC-Q200 Thick Film"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2153,7 +2140,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MANUFACTURER" "Panasonic"
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RMCF1210JT2K20_Stackpole_Electronics_Inc.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2165,7 +2152,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MAXIMUM_PACKAGE_HEIGHT" "0.35 mm"
+			(property "MANUFACTURER" "Stackpole Electronics Inc"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2177,8 +2164,8 @@
 					(justify bottom)
 				)
 			)
-			(property "MPN" "ERJ-2RKF1001X"
-				(at 0 2.794 0)
+			(property "MPN" "RMCF1210JT2K20"
+				(at 0 4.064 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2188,7 +2175,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "PARTREV" "3/1/2020"
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/RMCF1210JT2K20/Stackpole+Electronics/view-part/"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2200,31 +2187,7 @@
 					(justify bottom)
 				)
 			)
-			(property "SOURCE_URL" "https://www.snapeda.com/parts/ERJ-2RKF1001X/Panasonic+Electronic+Components/view-part/"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "Manufacturer Recommendations"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "ERJ2RKF1001X_0_1"
+			(symbol "RMCF1210JT2K20_0_1"
 				(rectangle
 					(start 2.54 1.016)
 					(end -2.54 -1.016)
@@ -2237,174 +2200,7 @@
 					)
 				)
 			)
-			(symbol "ERJ2RKF1001X_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "4.7k Ohm 0.25W resistor:RC1206FR-074K7L"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 5.842 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "4.7 KΩ"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "RC1206FR-074K7L:RESC3116X65N"
-				(at 0 -4.572 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-				(at 0 -4.572 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-				(at 0 -4.572 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-				(at 0 -4.572 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "Yageo"
-				(at 8.89 -4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MPN" "RC1206FR-074K7L"
-				(at 0 2.286 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 0.762 0.762)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/"
-				(at 0 -4.572 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "RC1206FR-074K7L_0_1"
-				(rectangle
-					(start 2.54 1.016)
-					(end -2.54 -1.016)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "RC1206FR-074K7L_1_1"
+			(symbol "RMCF1210JT2K20_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 1.27)
@@ -3696,7 +3492,7 @@
 		)
 		(uuid "7522ce29-4a76-4f35-aae6-ccb2e37d5f2c")
 	)
-	(text "Solenoid Enable Status: only one solenoid fires at a time so this will be used to verify that a solenoid fire signal is sent"
+	(text "Solenoid Enable Status: only one solenoid fires at a time so this will be used to verify that a solenoid fire signal is sent - Calculation 5"
 		(exclude_from_sim no)
 		(at 293.37 139.7 0)
 		(effects
@@ -3780,7 +3576,7 @@
 		(uuid "b661893b-a800-467c-9d98-b30d7d4511de")
 	)
 	(junction
-		(at 201.93 170.18)
+		(at 194.31 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bb0d84d5-43e7-4564-a73e-a299c120a902")
@@ -3792,19 +3588,19 @@
 		(uuid "bff7971e-1ce2-482d-a477-89ecb53bba1e")
 	)
 	(junction
-		(at 201.93 190.5)
+		(at 194.31 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c15980a5-3c7d-484c-83d4-73503d33cd68")
 	)
 	(junction
-		(at 201.93 210.82)
+		(at 194.31 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c424d70a-0c10-48f3-98c2-8438d439752b")
 	)
 	(junction
-		(at 201.93 180.34)
+		(at 194.31 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c4b77148-1eb5-4e46-8cef-d0a2de057c8b")
@@ -3816,7 +3612,7 @@
 		(uuid "cd1177b9-480d-4cbd-8880-7b877bd7b3be")
 	)
 	(junction
-		(at 201.93 160.02)
+		(at 194.31 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d18f6016-691f-4ecd-ab2b-4a804c84c985")
@@ -3828,7 +3624,7 @@
 		(uuid "d39e426a-5d20-402c-a7fd-08b515d60b68")
 	)
 	(junction
-		(at 201.93 200.66)
+		(at 194.31 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7993828-6e02-4cd1-a8ae-1479451449d7")
@@ -3941,7 +3737,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 210.82) (xy 201.93 210.82)
+			(xy 189.23 210.82) (xy 194.31 210.82)
 		)
 		(stroke
 			(width 0)
@@ -4061,7 +3857,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 149.86) (xy 201.93 160.02)
+			(xy 194.31 149.86) (xy 194.31 160.02)
 		)
 		(stroke
 			(width 0)
@@ -4101,7 +3897,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 210.82) (xy 179.07 210.82)
+			(xy 154.94 210.82) (xy 181.61 210.82)
 		)
 		(stroke
 			(width 0)
@@ -4141,16 +3937,6 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 180.34) (xy 189.23 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17892438-5654-464a-816e-3f63e9915651")
-	)
-	(wire
-		(pts
 			(xy 217.17 175.26) (xy 217.17 177.8)
 		)
 		(stroke
@@ -4161,7 +3947,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 210.82) (xy 201.93 220.98)
+			(xy 194.31 210.82) (xy 194.31 220.98)
 		)
 		(stroke
 			(width 0)
@@ -4171,7 +3957,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 190.5) (xy 179.07 190.5)
+			(xy 149.86 190.5) (xy 181.61 190.5)
 		)
 		(stroke
 			(width 0)
@@ -4271,7 +4057,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 190.5) (xy 201.93 190.5)
+			(xy 189.23 190.5) (xy 194.31 190.5)
 		)
 		(stroke
 			(width 0)
@@ -4301,7 +4087,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 190.5) (xy 219.71 190.5)
+			(xy 194.31 190.5) (xy 203.2 190.5)
 		)
 		(stroke
 			(width 0)
@@ -4311,7 +4097,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 160.02) (xy 201.93 170.18)
+			(xy 194.31 160.02) (xy 194.31 170.18)
 		)
 		(stroke
 			(width 0)
@@ -4338,16 +4124,6 @@
 			(type default)
 		)
 		(uuid "4231bac1-00e5-4f25-a735-5fe61abe91eb")
-	)
-	(wire
-		(pts
-			(xy 186.69 190.5) (xy 189.23 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49ca9866-9fdf-40a8-897f-306855bdb235")
 	)
 	(wire
 		(pts
@@ -4381,7 +4157,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 170.18) (xy 201.93 180.34)
+			(xy 194.31 170.18) (xy 194.31 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4421,7 +4197,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 170.18) (xy 179.07 170.18)
+			(xy 144.78 170.18) (xy 181.61 170.18)
 		)
 		(stroke
 			(width 0)
@@ -4451,7 +4227,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 160.02) (xy 201.93 160.02)
+			(xy 189.23 160.02) (xy 194.31 160.02)
 		)
 		(stroke
 			(width 0)
@@ -4541,7 +4317,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 149.86) (xy 201.93 149.86)
+			(xy 189.23 149.86) (xy 194.31 149.86)
 		)
 		(stroke
 			(width 0)
@@ -4641,23 +4417,13 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 200.66) (xy 179.07 200.66)
+			(xy 152.4 200.66) (xy 181.61 200.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7a93ee1d-8a7b-497a-8fc0-5dd9f4160607")
-	)
-	(wire
-		(pts
-			(xy 186.69 200.66) (xy 189.23 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d7b60b5-67fc-42f8-b745-a91cbeddaa34")
 	)
 	(wire
 		(pts
@@ -4681,7 +4447,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 180.34) (xy 201.93 190.5)
+			(xy 194.31 180.34) (xy 194.31 190.5)
 		)
 		(stroke
 			(width 0)
@@ -4711,7 +4477,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 170.18) (xy 201.93 170.18)
+			(xy 189.23 170.18) (xy 194.31 170.18)
 		)
 		(stroke
 			(width 0)
@@ -4738,16 +4504,6 @@
 			(type default)
 		)
 		(uuid "8a24fdf3-484b-486f-9a1c-3ffc0f2a06cf")
-	)
-	(wire
-		(pts
-			(xy 186.69 210.82) (xy 189.23 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8cca1eb1-e9c5-4baf-b0cc-f36432c9f639")
 	)
 	(wire
 		(pts
@@ -4929,16 +4685,6 @@
 		)
 		(uuid "adb7c82d-e7ea-4a9d-b944-e33ef8cc80a8")
 	)
-	(wire
-		(pts
-			(xy 186.69 220.98) (xy 189.23 220.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b17e6d53-7667-4c6a-9d36-f737903f61e7")
-	)
 	(polyline
 		(pts
 			(xy 86.36 120.65) (xy 96.52 120.65)
@@ -5041,16 +4787,6 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 160.02) (xy 189.23 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2c8d1cd-343c-4e50-aea5-b858520b9133")
-	)
-	(wire
-		(pts
 			(xy 248.92 186.69) (xy 251.46 186.69)
 		)
 		(stroke
@@ -5071,7 +4807,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 200.66) (xy 201.93 200.66)
+			(xy 189.23 200.66) (xy 194.31 200.66)
 		)
 		(stroke
 			(width 0)
@@ -5088,26 +4824,6 @@
 			(type default)
 		)
 		(uuid "c71848db-70d4-4a10-8278-cf336c66aa26")
-	)
-	(wire
-		(pts
-			(xy 186.69 170.18) (xy 189.23 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7428667-55c6-41dc-937d-057a1c5b4674")
-	)
-	(wire
-		(pts
-			(xy 186.69 149.86) (xy 189.23 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8a53490-8dd8-46bf-9047-7f5a622d2a49")
 	)
 	(wire
 		(pts
@@ -5161,7 +4877,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 180.34) (xy 201.93 180.34)
+			(xy 189.23 180.34) (xy 194.31 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5171,7 +4887,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 160.02) (xy 179.07 160.02)
+			(xy 142.24 160.02) (xy 181.61 160.02)
 		)
 		(stroke
 			(width 0)
@@ -5181,7 +4897,17 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 220.98) (xy 179.07 220.98)
+			(xy 210.82 190.5) (xy 219.71 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2f7715a-ee71-43b6-9013-6542e2b33f4a")
+	)
+	(wire
+		(pts
+			(xy 157.48 220.98) (xy 181.61 220.98)
 		)
 		(stroke
 			(width 0)
@@ -5221,7 +4947,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 180.34) (xy 179.07 180.34)
+			(xy 147.32 180.34) (xy 181.61 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5261,7 +4987,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 190.5) (xy 201.93 200.66)
+			(xy 194.31 190.5) (xy 194.31 200.66)
 		)
 		(stroke
 			(width 0)
@@ -5271,7 +4997,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 200.66) (xy 201.93 210.82)
+			(xy 194.31 200.66) (xy 194.31 210.82)
 		)
 		(stroke
 			(width 0)
@@ -5311,7 +5037,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 149.86) (xy 179.07 149.86)
+			(xy 139.7 149.86) (xy 181.61 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5341,7 +5067,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 220.98) (xy 196.85 220.98)
+			(xy 194.31 220.98) (xy 189.23 220.98)
 		)
 		(stroke
 			(width 0)
@@ -6664,7 +6390,7 @@
 	)
 	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 193.04 180.34 0)
+		(at 185.42 180.34 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6676,7 +6402,7 @@
 		(fields_autoplaced yes)
 		(uuid "00478ec5-48e1-4835-a406-3d0fbe18f4d3")
 		(property "Reference" "D30"
-			(at 193.04 173.99 0)
+			(at 185.42 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6686,7 +6412,7 @@
 			)
 		)
 		(property "Value" "M7"
-			(at 193.04 176.53 0)
+			(at 185.42 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6696,7 +6422,7 @@
 			)
 		)
 		(property "Footprint" "M7:DIO_M7"
-			(at 193.04 180.34 0)
+			(at 185.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6708,7 +6434,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 180.34 0)
+			(at 185.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6720,7 +6446,7 @@
 			)
 		)
 		(property "Description" "Diode, SMA, 1000V, 1A, 150°C"
-			(at 193.04 180.34 0)
+			(at 185.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6732,7 +6458,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 180.34 0)
+			(at 185.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6744,7 +6470,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Diotec Semiconductor"
-			(at 193.04 180.34 0)
+			(at 185.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6756,7 +6482,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "2.5mm"
-			(at 193.04 180.34 0)
+			(at 185.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6768,7 +6494,7 @@
 			)
 		)
 		(property "MPN" "M7"
-			(at 193.04 180.34 0)
+			(at 185.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6780,7 +6506,7 @@
 			)
 		)
 		(property "PARTREV" "2025-03-20"
-			(at 193.04 180.34 0)
+			(at 185.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6792,7 +6518,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/M7/Diotec/view-part/"
-			(at 193.04 180.34 0)
+			(at 185.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6804,7 +6530,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 193.04 180.34 0)
+			(at 185.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6956,137 +6682,8 @@
 		)
 	)
 	(symbol
-		(lib_id "4.7k Ohm 0.25W resistor:RC1206FR-074K7L")
-		(at 182.88 220.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "42490945-5221-452f-b39c-11e7a8575584")
-		(property "Reference" "R51"
-			(at 182.88 213.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7 KΩ"
-			(at 182.88 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RC1206FR-074K7L:RESC3116X65N"
-			(at 182.88 225.552 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 225.552 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-			(at 182.88 225.552 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 225.552 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 191.77 225.044 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "RC1206FR-074K7L"
-			(at 182.88 218.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/"
-			(at 182.88 225.552 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "e66cb830-0bc4-465a-91b2-35f780993a89")
-		)
-		(pin "1"
-			(uuid "ed650e19-20cd-4727-90ac-7fbff7b8a86f")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
-					(reference "R51")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 193.04 200.66 0)
+		(at 185.42 200.66 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7098,7 +6695,7 @@
 		(fields_autoplaced yes)
 		(uuid "53dfd774-1492-4edd-8996-ddb91e2282cd")
 		(property "Reference" "D33"
-			(at 193.04 194.31 0)
+			(at 185.42 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7108,7 +6705,7 @@
 			)
 		)
 		(property "Value" "M7"
-			(at 193.04 196.85 0)
+			(at 185.42 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7118,7 +6715,7 @@
 			)
 		)
 		(property "Footprint" "M7:DIO_M7"
-			(at 193.04 200.66 0)
+			(at 185.42 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7130,7 +6727,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 200.66 0)
+			(at 185.42 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7142,7 +6739,7 @@
 			)
 		)
 		(property "Description" "Diode, SMA, 1000V, 1A, 150°C"
-			(at 193.04 200.66 0)
+			(at 185.42 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7154,7 +6751,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 200.66 0)
+			(at 185.42 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7166,7 +6763,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Diotec Semiconductor"
-			(at 193.04 200.66 0)
+			(at 185.42 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7178,7 +6775,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "2.5mm"
-			(at 193.04 200.66 0)
+			(at 185.42 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7190,7 +6787,7 @@
 			)
 		)
 		(property "MPN" "M7"
-			(at 193.04 200.66 0)
+			(at 185.42 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7202,7 +6799,7 @@
 			)
 		)
 		(property "PARTREV" "2025-03-20"
-			(at 193.04 200.66 0)
+			(at 185.42 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7214,7 +6811,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/M7/Diotec/view-part/"
-			(at 193.04 200.66 0)
+			(at 185.42 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7226,7 +6823,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 193.04 200.66 0)
+			(at 185.42 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7254,7 +6851,7 @@
 	)
 	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 193.04 170.18 0)
+		(at 185.42 170.18 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7266,7 +6863,7 @@
 		(fields_autoplaced yes)
 		(uuid "575b5e7b-823a-44b4-aaba-da4dc4311e62")
 		(property "Reference" "D29"
-			(at 193.04 163.83 0)
+			(at 185.42 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7276,7 +6873,7 @@
 			)
 		)
 		(property "Value" "M7"
-			(at 193.04 166.37 0)
+			(at 185.42 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7286,7 +6883,7 @@
 			)
 		)
 		(property "Footprint" "M7:DIO_M7"
-			(at 193.04 170.18 0)
+			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7298,7 +6895,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 170.18 0)
+			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7310,7 +6907,7 @@
 			)
 		)
 		(property "Description" "Diode, SMA, 1000V, 1A, 150°C"
-			(at 193.04 170.18 0)
+			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7322,7 +6919,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 170.18 0)
+			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7334,7 +6931,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Diotec Semiconductor"
-			(at 193.04 170.18 0)
+			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7346,7 +6943,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "2.5mm"
-			(at 193.04 170.18 0)
+			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7358,7 +6955,7 @@
 			)
 		)
 		(property "MPN" "M7"
-			(at 193.04 170.18 0)
+			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7370,7 +6967,7 @@
 			)
 		)
 		(property "PARTREV" "2025-03-20"
-			(at 193.04 170.18 0)
+			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7382,7 +6979,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/M7/Diotec/view-part/"
-			(at 193.04 170.18 0)
+			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7394,7 +6991,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 193.04 170.18 0)
+			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7502,7 +7099,7 @@
 	)
 	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 193.04 220.98 0)
+		(at 185.42 220.98 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7514,7 +7111,7 @@
 		(fields_autoplaced yes)
 		(uuid "6a52624f-46a1-4835-a47f-0f2b5263919d")
 		(property "Reference" "D35"
-			(at 193.04 214.63 0)
+			(at 185.42 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7524,7 +7121,7 @@
 			)
 		)
 		(property "Value" "M7"
-			(at 193.04 217.17 0)
+			(at 185.42 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7534,7 +7131,7 @@
 			)
 		)
 		(property "Footprint" "M7:DIO_M7"
-			(at 193.04 220.98 0)
+			(at 185.42 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7546,7 +7143,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 220.98 0)
+			(at 185.42 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7558,7 +7155,7 @@
 			)
 		)
 		(property "Description" "Diode, SMA, 1000V, 1A, 150°C"
-			(at 193.04 220.98 0)
+			(at 185.42 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7570,7 +7167,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 220.98 0)
+			(at 185.42 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7582,7 +7179,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Diotec Semiconductor"
-			(at 193.04 220.98 0)
+			(at 185.42 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7594,7 +7191,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "2.5mm"
-			(at 193.04 220.98 0)
+			(at 185.42 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7606,7 +7203,7 @@
 			)
 		)
 		(property "MPN" "M7"
-			(at 193.04 220.98 0)
+			(at 185.42 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7618,7 +7215,7 @@
 			)
 		)
 		(property "PARTREV" "2025-03-20"
-			(at 193.04 220.98 0)
+			(at 185.42 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7630,7 +7227,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/M7/Diotec/view-part/"
-			(at 193.04 220.98 0)
+			(at 185.42 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7642,7 +7239,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 193.04 220.98 0)
+			(at 185.42 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7670,7 +7267,7 @@
 	)
 	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 193.04 190.5 0)
+		(at 185.42 190.5 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7682,7 +7279,7 @@
 		(fields_autoplaced yes)
 		(uuid "72b93dea-a1fa-4803-8999-f1084cfb8625")
 		(property "Reference" "D32"
-			(at 193.04 184.15 0)
+			(at 185.42 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7692,7 +7289,7 @@
 			)
 		)
 		(property "Value" "M7"
-			(at 193.04 186.69 0)
+			(at 185.42 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7702,7 +7299,7 @@
 			)
 		)
 		(property "Footprint" "M7:DIO_M7"
-			(at 193.04 190.5 0)
+			(at 185.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7714,7 +7311,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 190.5 0)
+			(at 185.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7726,7 +7323,7 @@
 			)
 		)
 		(property "Description" "Diode, SMA, 1000V, 1A, 150°C"
-			(at 193.04 190.5 0)
+			(at 185.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7738,7 +7335,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 190.5 0)
+			(at 185.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7750,7 +7347,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Diotec Semiconductor"
-			(at 193.04 190.5 0)
+			(at 185.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7762,7 +7359,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "2.5mm"
-			(at 193.04 190.5 0)
+			(at 185.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7774,7 +7371,7 @@
 			)
 		)
 		(property "MPN" "M7"
-			(at 193.04 190.5 0)
+			(at 185.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7786,7 +7383,7 @@
 			)
 		)
 		(property "PARTREV" "2025-03-20"
-			(at 193.04 190.5 0)
+			(at 185.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7798,7 +7395,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/M7/Diotec/view-part/"
-			(at 193.04 190.5 0)
+			(at 185.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7810,7 +7407,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 193.04 190.5 0)
+			(at 185.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7838,7 +7435,7 @@
 	)
 	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 193.04 160.02 0)
+		(at 185.42 160.02 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7850,7 +7447,7 @@
 		(fields_autoplaced yes)
 		(uuid "7ae03462-6a61-4aa6-9e4c-90a5e4840bdc")
 		(property "Reference" "D28"
-			(at 193.04 153.67 0)
+			(at 185.42 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7860,7 +7457,7 @@
 			)
 		)
 		(property "Value" "M7"
-			(at 193.04 156.21 0)
+			(at 185.42 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7870,7 +7467,7 @@
 			)
 		)
 		(property "Footprint" "M7:DIO_M7"
-			(at 193.04 160.02 0)
+			(at 185.42 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7882,7 +7479,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 160.02 0)
+			(at 185.42 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7894,7 +7491,7 @@
 			)
 		)
 		(property "Description" "Diode, SMA, 1000V, 1A, 150°C"
-			(at 193.04 160.02 0)
+			(at 185.42 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7906,7 +7503,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 160.02 0)
+			(at 185.42 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7918,7 +7515,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Diotec Semiconductor"
-			(at 193.04 160.02 0)
+			(at 185.42 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7930,7 +7527,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "2.5mm"
-			(at 193.04 160.02 0)
+			(at 185.42 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7942,7 +7539,7 @@
 			)
 		)
 		(property "MPN" "M7"
-			(at 193.04 160.02 0)
+			(at 185.42 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7954,7 +7551,7 @@
 			)
 		)
 		(property "PARTREV" "2025-03-20"
-			(at 193.04 160.02 0)
+			(at 185.42 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7966,7 +7563,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/M7/Diotec/view-part/"
-			(at 193.04 160.02 0)
+			(at 185.42 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7978,7 +7575,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 193.04 160.02 0)
+			(at 185.42 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8088,433 +7685,6 @@
 		)
 	)
 	(symbol
-		(lib_id "1k resistor 1/10 watt:ERJ2RKF1001X")
-		(at 233.68 184.15 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "83b08982-d6bc-43b2-a961-187d79789399")
-		(property "Reference" "R46"
-			(at 236.22 182.2449 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1 kΩ"
-			(at 236.22 184.7849 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "ERJ2RKF1001X:RES_ERJ2RKF1001X"
-			(at 233.68 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/ERJ-2RKF1001X_Panasonic.pdf"
-			(at 233.68 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "1 kOhms 1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
-			(at 233.68 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/ERJ-2RKF1001X_Panasonic.pdf"
-			(at 233.68 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Panasonic"
-			(at 233.68 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "0.35 mm"
-			(at 233.68 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "ERJ-2RKF1001X"
-			(at 236.22 186.69 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "PARTREV" "3/1/2020"
-			(at 233.68 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/ERJ-2RKF1001X/Panasonic+Electronic+Components/view-part/"
-			(at 233.68 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 233.68 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "1"
-			(uuid "be0ea0bc-44ce-4c2d-8cf8-d9f7f3e6d842")
-		)
-		(pin "2"
-			(uuid "37e47a23-07eb-425c-b239-edc7b5ab6f21")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
-					(reference "R46")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "4.7k Ohm 0.25W resistor:RC1206FR-074K7L")
-		(at 182.88 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "846809fd-ee67-4ba1-a90d-c5aa64774779")
-		(property "Reference" "R42"
-			(at 182.88 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7 KΩ"
-			(at 182.88 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RC1206FR-074K7L:RESC3116X65N"
-			(at 182.88 154.432 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 154.432 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-			(at 182.88 154.432 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 154.432 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 191.77 153.924 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "RC1206FR-074K7L"
-			(at 182.88 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/"
-			(at 182.88 154.432 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "22748dfb-b60e-4731-8315-32488e8e2092")
-		)
-		(pin "1"
-			(uuid "03f0fcc0-a4dd-464f-8df0-cf1d02bc24a0")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
-					(reference "R42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "4.7k Ohm 0.25W resistor:RC1206FR-074K7L")
-		(at 182.88 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "89f8770d-bdc4-4271-8c6e-8e61b0abebb2")
-		(property "Reference" "R45"
-			(at 182.88 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7 KΩ"
-			(at 182.88 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RC1206FR-074K7L:RESC3116X65N"
-			(at 182.88 184.912 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 184.912 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-			(at 182.88 184.912 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 184.912 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 191.77 184.404 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "RC1206FR-074K7L"
-			(at 182.88 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/"
-			(at 182.88 184.912 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "b70269b6-e27d-40ac-aef8-1dff45d4adc0")
-		)
-		(pin "1"
-			(uuid "0e9dfe55-4c1e-4041-bc0a-45a161520fba")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
-					(reference "R45")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 269.24 181.61 270)
 		(unit 1)
@@ -8588,264 +7758,6 @@
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
 					(reference "#PWR0104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "4.7k Ohm 0.25W resistor:RC1206FR-074K7L")
-		(at 182.88 200.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b7731d65-63a7-4fd7-acbe-666f63039e25")
-		(property "Reference" "R49"
-			(at 182.88 193.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7 KΩ"
-			(at 182.88 195.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RC1206FR-074K7L:RESC3116X65N"
-			(at 182.88 205.232 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 205.232 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-			(at 182.88 205.232 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 205.232 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 191.77 204.724 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "RC1206FR-074K7L"
-			(at 182.88 198.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/"
-			(at 182.88 205.232 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "a8b6c6ce-3140-4ff3-91d4-43e50bc16839")
-		)
-		(pin "1"
-			(uuid "0f8ec7bb-b436-43c9-b054-4b01de8dcb94")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
-					(reference "R49")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "4.7k Ohm 0.25W resistor:RC1206FR-074K7L")
-		(at 182.88 210.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bff71ec8-cb3f-4afe-aec6-94e0aa1ccf73")
-		(property "Reference" "R50"
-			(at 182.88 203.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7 KΩ"
-			(at 182.88 205.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RC1206FR-074K7L:RESC3116X65N"
-			(at 182.88 215.392 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 215.392 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-			(at 182.88 215.392 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 215.392 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 191.77 214.884 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "RC1206FR-074K7L"
-			(at 182.88 208.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/"
-			(at 182.88 215.392 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "43e5c744-3e46-423c-bf19-49a973eeba33")
-		)
-		(pin "1"
-			(uuid "b944391e-a69f-47a0-9ed4-0439df217580")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
-					(reference "R50")
 					(unit 1)
 				)
 			)
@@ -8976,8 +7888,8 @@
 		)
 	)
 	(symbol
-		(lib_id "4.7k Ohm 0.25W resistor:RC1206FR-074K7L")
-		(at 182.88 160.02 0)
+		(lib_id "1k ohm resistor:RC0402FR-071KL")
+		(at 233.68 184.15 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8986,29 +7898,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c86478af-7314-4372-94ea-7c440e5d882c")
-		(property "Reference" "R43"
-			(at 182.88 152.4 0)
+		(uuid "c62bea69-70a2-42c2-bf78-a43d68fb7057")
+		(property "Reference" "R20"
+			(at 236.22 182.2449 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "4.7 KΩ"
-			(at 182.88 154.94 0)
+		(property "Value" "1 KΩ"
+			(at 236.22 184.7849 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "RC1206FR-074K7L:RESC3116X65N"
-			(at 182.88 164.592 0)
+		(property "Footprint" "RC0402FR-071KL:RESC1005X40N"
+			(at 233.68 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9019,8 +7933,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 164.592 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-071KL_Yageo.pdf"
+			(at 233.68 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9031,8 +7945,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-			(at 182.88 164.592 0)
+		(property "Description" "1 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
+			(at 233.68 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9043,8 +7957,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 164.592 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-071KL_Yageo.pdf"
+			(at 233.68 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9056,7 +7970,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Yageo"
-			(at 191.77 164.084 0)
+			(at 233.68 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9067,18 +7981,31 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "RC1206FR-074K7L"
-			(at 182.88 157.48 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "0.4mm"
+			(at 233.68 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 236.22 186.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.762 0.762)
 				)
+				(justify left)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/"
-			(at 182.88 164.592 0)
+		(property "PARTREV" "12"
+			(at 233.68 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9089,16 +8016,40 @@
 				(justify bottom)
 			)
 		)
-		(pin "2"
-			(uuid "dc7c1226-b5fc-4d11-b28f-803f212bfe3c")
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0402FR-071KL/Yageo/view-part/"
+			(at 233.68 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "IPC-7351B"
+			(at 233.68 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
 		(pin "1"
-			(uuid "5d9fd7e3-e6cf-46e5-8dd1-b6d193e54619")
+			(uuid "33b53233-dd70-429c-aa62-5b79c1824aa3")
+		)
+		(pin "2"
+			(uuid "4ac48125-ac41-4df9-8e7b-4165c7d77047")
 		)
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
-					(reference "R43")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -9270,8 +8221,137 @@
 		)
 	)
 	(symbol
+		(lib_id "2.2k 1/2W:RMCF1210JT2K20")
+		(at 207.01 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d842feda-85ee-40a0-a7af-6a74a2d708b8")
+		(property "Reference" "R51"
+			(at 207.01 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2kΩ"
+			(at 207.01 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RMCF1210JT2K20:RESC3225X70N"
+			(at 207.01 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RMCF1210JT2K20_Stackpole_Electronics_Inc.pdf"
+			(at 207.01 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "2.2 kOhms ±5% 0.5W, 1/2W Chip Resistor 1210 (3225 Metric) Automotive AEC-Q200 Thick Film"
+			(at 207.01 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RMCF1210JT2K20_Stackpole_Electronics_Inc.pdf"
+			(at 207.01 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Stackpole Electronics Inc"
+			(at 207.01 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "RMCF1210JT2K20"
+			(at 207.01 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/RMCF1210JT2K20/Stackpole+Electronics/view-part/"
+			(at 207.01 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "070687cc-6bfe-4bce-9b40-0d8b75542fc6")
+		)
+		(pin "2"
+			(uuid "c5646032-6098-4f20-b99c-cb4a2cbbf247")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 193.04 149.86 0)
+		(at 185.42 149.86 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9283,7 +8363,7 @@
 		(fields_autoplaced yes)
 		(uuid "dc0a0aa6-af1c-458e-aa02-ab3274d73047")
 		(property "Reference" "D27"
-			(at 193.04 143.51 0)
+			(at 185.42 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9293,7 +8373,7 @@
 			)
 		)
 		(property "Value" "M7"
-			(at 193.04 146.05 0)
+			(at 185.42 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9303,7 +8383,7 @@
 			)
 		)
 		(property "Footprint" "M7:DIO_M7"
-			(at 193.04 149.86 0)
+			(at 185.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9315,7 +8395,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 149.86 0)
+			(at 185.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9327,7 +8407,7 @@
 			)
 		)
 		(property "Description" "Diode, SMA, 1000V, 1A, 150°C"
-			(at 193.04 149.86 0)
+			(at 185.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9339,7 +8419,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 149.86 0)
+			(at 185.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9351,7 +8431,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Diotec Semiconductor"
-			(at 193.04 149.86 0)
+			(at 185.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9363,7 +8443,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "2.5mm"
-			(at 193.04 149.86 0)
+			(at 185.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9375,7 +8455,7 @@
 			)
 		)
 		(property "MPN" "M7"
-			(at 193.04 149.86 0)
+			(at 185.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9387,7 +8467,7 @@
 			)
 		)
 		(property "PARTREV" "2025-03-20"
-			(at 193.04 149.86 0)
+			(at 185.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9399,7 +8479,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/M7/Diotec/view-part/"
-			(at 193.04 149.86 0)
+			(at 185.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9411,7 +8491,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 193.04 149.86 0)
+			(at 185.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9439,7 +8519,7 @@
 	)
 	(symbol
 		(lib_id "M7 Diode:M7")
-		(at 193.04 210.82 0)
+		(at 185.42 210.82 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9451,7 +8531,7 @@
 		(fields_autoplaced yes)
 		(uuid "e2b8eae8-1f84-4e72-95cc-a99baf15c4f6")
 		(property "Reference" "D34"
-			(at 193.04 204.47 0)
+			(at 185.42 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9461,7 +8541,7 @@
 			)
 		)
 		(property "Value" "M7"
-			(at 193.04 207.01 0)
+			(at 185.42 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9471,7 +8551,7 @@
 			)
 		)
 		(property "Footprint" "M7:DIO_M7"
-			(at 193.04 210.82 0)
+			(at 185.42 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9483,7 +8563,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 210.82 0)
+			(at 185.42 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9495,7 +8575,7 @@
 			)
 		)
 		(property "Description" "Diode, SMA, 1000V, 1A, 150°C"
-			(at 193.04 210.82 0)
+			(at 185.42 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9507,7 +8587,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/M7_Diotec_Semiconductor.pdf"
-			(at 193.04 210.82 0)
+			(at 185.42 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9519,7 +8599,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Diotec Semiconductor"
-			(at 193.04 210.82 0)
+			(at 185.42 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9531,7 +8611,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "2.5mm"
-			(at 193.04 210.82 0)
+			(at 185.42 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9543,7 +8623,7 @@
 			)
 		)
 		(property "MPN" "M7"
-			(at 193.04 210.82 0)
+			(at 185.42 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9555,7 +8635,7 @@
 			)
 		)
 		(property "PARTREV" "2025-03-20"
-			(at 193.04 210.82 0)
+			(at 185.42 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9567,7 +8647,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/M7/Diotec/view-part/"
-			(at 193.04 210.82 0)
+			(at 185.42 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9579,7 +8659,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 193.04 210.82 0)
+			(at 185.42 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9600,264 +8680,6 @@
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
 					(reference "D34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "4.7k Ohm 0.25W resistor:RC1206FR-074K7L")
-		(at 182.88 170.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e30165a1-1637-4499-b921-9e4c3b60ccfa")
-		(property "Reference" "R44"
-			(at 182.88 162.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7 KΩ"
-			(at 182.88 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RC1206FR-074K7L:RESC3116X65N"
-			(at 182.88 174.752 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 174.752 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-			(at 182.88 174.752 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 174.752 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 191.77 174.244 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "RC1206FR-074K7L"
-			(at 182.88 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/"
-			(at 182.88 174.752 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "30328490-e17f-4610-bfb7-8f61be72d790")
-		)
-		(pin "1"
-			(uuid "41c1f421-2c83-49e9-83bc-ba02d8ebcf6a")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
-					(reference "R44")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "4.7k Ohm 0.25W resistor:RC1206FR-074K7L")
-		(at 182.88 190.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e41036dc-38b3-461b-84c0-7e9ec3753a0b")
-		(property "Reference" "R48"
-			(at 182.88 182.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7 KΩ"
-			(at 182.88 185.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RC1206FR-074K7L:RESC3116X65N"
-			(at 182.88 195.072 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 195.072 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-			(at 182.88 195.072 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 182.88 195.072 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 191.77 194.564 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "RC1206FR-074K7L"
-			(at 182.88 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/"
-			(at 182.88 195.072 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "32a8391a-281b-41c3-ac30-2e32919e1452")
-		)
-		(pin "1"
-			(uuid "81035bcd-e3c8-4822-9e76-94ecfbae2ab2")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/49e02259-d650-42d5-86b9-c278f62db824"
-					(reference "R48")
 					(unit 1)
 				)
 			)

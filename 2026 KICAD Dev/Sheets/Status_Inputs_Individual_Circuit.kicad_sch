@@ -420,7 +420,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "3.3k resistor:RC1206FR-073K3L"
+		(symbol "2.2k 1/2W:RMCF1210JT2K20"
 			(pin_names
 				(offset 1.016)
 			)
@@ -430,7 +430,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
-				(at 0 8.382 0)
+				(at -1.016 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -440,8 +440,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "3.3kΩ"
-				(at 0 6.35 0)
+			(property "Value" "2.2kΩ"
+				(at -1.778 7.112 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -451,7 +451,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "RC1206FR-073K3L:RESC3116X65N"
+			(property "Footprint" "RMCF1210JT2K20:RESC3225X70N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -463,7 +463,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-073K3L_Yageo.pdf"
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RMCF1210JT2K20_Stackpole_Electronics_Inc.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -475,7 +475,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Description" "3.3 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
+			(property "Description" "2.2 kOhms ±5% 0.5W, 1/2W Chip Resistor 1210 (3225 Metric) Automotive AEC-Q200 Thick Film"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -487,7 +487,7 @@
 					(justify bottom)
 				)
 			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-073K3L_Yageo.pdf"
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RMCF1210JT2K20_Stackpole_Electronics_Inc.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -499,7 +499,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MANUFACTURER" "Yageo"
+			(property "MANUFACTURER" "Stackpole Electronics Inc"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -511,8 +511,8 @@
 					(justify bottom)
 				)
 			)
-			(property "MPN" "RC1206FR-073K3L"
-				(at 0 4.318 0)
+			(property "MPN" "RMCF1210JT2K20"
+				(at 0 4.064 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -522,7 +522,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-073K3L/Yageo/view-part/"
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/RMCF1210JT2K20/Stackpole+Electronics/view-part/"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -534,7 +534,7 @@
 					(justify bottom)
 				)
 			)
-			(symbol "RC1206FR-073K3L_0_1"
+			(symbol "RMCF1210JT2K20_0_1"
 				(rectangle
 					(start 2.54 1.016)
 					(end -2.54 -1.016)
@@ -547,7 +547,7 @@
 					)
 				)
 			)
-			(symbol "RC1206FR-073K3L_1_1"
+			(symbol "RMCF1210JT2K20_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 1.27)
@@ -1779,7 +1779,7 @@
 		)
 		(uuid "c4b86c49-240d-4e57-a3f9-13989d093d68")
 	)
-	(text "Status Inputs - Repeated For all status inputs"
+	(text "Status Inputs - Repeated For all status inputs - Calculation 7"
 		(exclude_from_sim no)
 		(at 173.99 107.95 0)
 		(effects
@@ -1965,160 +1965,6 @@
 			(justify right)
 		)
 		(uuid "9f743d54-8b6b-4b26-b7a7-c0336e3c70b1")
-	)
-	(symbol
-		(lib_id "3.3k resistor:RC1206FR-073K3L")
-		(at 194.31 119.38 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0a6c1730-ae10-4d55-bbc6-f9a250e01869")
-		(property "Reference" "R84"
-			(at 194.31 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3kΩ"
-			(at 194.31 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RC1206FR-073K3L:RESC3116X65N"
-			(at 194.31 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-073K3L_Yageo.pdf"
-			(at 194.31 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "3.3 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-			(at 194.31 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-073K3L_Yageo.pdf"
-			(at 194.31 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 194.31 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "RC1206FR-073K3L"
-			(at 194.31 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-073K3L/Yageo/view-part/"
-			(at 194.31 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "1"
-			(uuid "445b13bf-6fa9-4107-bb73-84d33a309af5")
-		)
-		(pin "2"
-			(uuid "d29ae5a2-b40b-49cd-b339-076099becf56")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
-					(reference "R96")
-					(unit 1)
-				)
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/294df4fa-1f3e-4c4a-9379-182a5d53cba8"
-					(reference "R99")
-					(unit 1)
-				)
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/72f653aa-2749-4ac2-9c1c-904061223bcd"
-					(reference "R87")
-					(unit 1)
-				)
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/7ab83418-9634-4c4a-9083-26de95a82a22"
-					(reference "R93")
-					(unit 1)
-				)
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
-					(reference "R102")
-					(unit 1)
-				)
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/da8bbc93-3638-4a56-b28b-280e3f553f24"
-					(reference "R84")
-					(unit 1)
-				)
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/dedd81f2-ae05-4cd0-beec-3a99b33f279f"
-					(reference "R90")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Isolator:TLP291-4")
@@ -2850,6 +2696,159 @@
 				)
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/dedd81f2-ae05-4cd0-beec-3a99b33f279f"
 					(reference "R92")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "2.2k 1/2W:RMCF1210JT2K20")
+		(at 194.31 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a82fd65b-1f95-430f-ac03-ad08c71dab9a")
+		(property "Reference" "R52"
+			(at 194.31 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2kΩ"
+			(at 194.31 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RMCF1210JT2K20:RESC3225X70N"
+			(at 194.31 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RMCF1210JT2K20_Stackpole_Electronics_Inc.pdf"
+			(at 194.31 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "2.2 kOhms ±5% 0.5W, 1/2W Chip Resistor 1210 (3225 Metric) Automotive AEC-Q200 Thick Film"
+			(at 194.31 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RMCF1210JT2K20_Stackpole_Electronics_Inc.pdf"
+			(at 194.31 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Stackpole Electronics Inc"
+			(at 194.31 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "RMCF1210JT2K20"
+			(at 194.31 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/RMCF1210JT2K20/Stackpole+Electronics/view-part/"
+			(at 194.31 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "4548abf1-3229-4f1b-81fc-7e2d7300a2b1")
+		)
+		(pin "2"
+			(uuid "8b3839cc-1400-4e38-8fa4-abdf353c6b8a")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/1d43d742-b069-419a-bf03-50342513f52f"
+					(reference "R60")
+					(unit 1)
+				)
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/294df4fa-1f3e-4c4a-9379-182a5d53cba8"
+					(reference "R63")
+					(unit 1)
+				)
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/72f653aa-2749-4ac2-9c1c-904061223bcd"
+					(reference "R55")
+					(unit 1)
+				)
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/7ab83418-9634-4c4a-9083-26de95a82a22"
+					(reference "R59")
+					(unit 1)
+				)
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/d24730d8-5710-4d5a-9c97-8f9c51f0e3a5"
+					(reference "R64")
+					(unit 1)
+				)
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/da8bbc93-3638-4a56-b28b-280e3f553f24"
+					(reference "R52")
+					(unit 1)
+				)
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/12c98ffc-2645-4c0a-a643-a9d30ccdf710/dedd81f2-ae05-4cd0-beec-3a99b33f279f"
+					(reference "R56")
 					(unit 1)
 				)
 			)

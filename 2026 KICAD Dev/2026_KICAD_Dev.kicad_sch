@@ -3750,6 +3750,26 @@
 		)
 		(uuid "1d6ce70f-1929-40a5-9e09-93f237bf03ea")
 	)
+	(text_box "Design Rules/Decisions:\n* Resistor Wattage 2x calculated necessity (Safety Factor 2).\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/955430eb-a8a6-4781-9a8a-78ebdfb251a4:VALUE} chosen to account for trimming voltage on a 24V power supply potentially rasing it to 26.4 V to 28.8 V DC. Thus a 28 Amp TVS will accomodate.\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/731c1017-c9ed-4b61-8922-dc4e76863b89:VALUE} Chosen for \"power\" circuits that could have a short. This diode Hopefully can withstand higher power long enough for the CB to trip\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/e25cc921-aeae-4873-8806-4558ea0fb8c4:VALUE} Chosen for \"lower risk\" circuits that draw less power and have less risk of shorting. no field connections feed off these diodes."
+		(exclude_from_sim no)
+		(at 330.2 135.89 0)
+		(size 88.9 36.6624)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c358c4ae-546f-49c9-af1e-3f14212ed23d")
+	)
 	(text_box "Label Convention:\n\nINT			-	Isolated Internal signal or Enable that is \n				manipulated/read only on the PCB. Would generally \n				be on the 3.3V side of the circuit.\n\nEXT			-	Non-Isolated External signal or Enable that is \n				manipulated/read on the field side. Would generally \n				be on the 24V side of the circuit.\n\nStatus Signal -	Binary (High/Low) signal entering into the \n				microprocessor/PCB/ext.\n\n					example - light lens has 24v going through all light \n					lens and if they are all good then a 24 v signal goes \n					back to microprocessor as an input. Hence the name \n					\"Light_Lens_Status\"\n\nSignal		-	Continuous (analog/pwm/ext.) signal entering into the \n				microprocessor/PCB/ext.\n\n					example - Pressure transmitter is being read by the \n					microprocessor and can read pressure from 0 to 1\" \n					watercolumn. Hence the name \n					\"Pressure_Transmitter_Signal\"\n\nGNDA		-	Analog Ground. attached to the negative end of the 24vdc \n				power supply feeding out timer board.\n\nGNDD		-	Digital Ground. attached to the negative end of the 3.3vdc \n				power supply feeding our 3.3v side of the timer board.\n\nGNDS		-	Signal Ground. attached to the Ground end of the MODBUS\n				Voltage Reference.\n\nGND			-	Chassie Ground. (If Used) Attached to the Control \n				Panel / earth ground for MODBUS signal integrity. \n				Attached to MODBUS cable shielding.\n\nEnable - 		Signal exiting the microprocessor/PCB/ext.\n\n					example - VFD Run signal is sent out of the microprocessor\n					which goes to the mosfet which send signal to vfd to \n					Run. Hence the name \n					\"VFD_Run_Enable\""
 		(exclude_from_sim no)
 		(at 330.2 13.8219 0)

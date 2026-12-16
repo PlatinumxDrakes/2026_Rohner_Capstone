@@ -2730,8 +2730,8 @@
 		)
 	)
 	(rectangle
-		(start 154.94 88.9)
-		(end 262.89 139.7)
+		(start 154.94 93.98)
+		(end 262.89 147.32)
 		(stroke
 			(width 0)
 			(type dash)
@@ -2754,18 +2754,6 @@
 		(uuid "14f7cf56-f043-4df8-95d4-729208b8c728")
 	)
 	(rectangle
-		(start 154.94 88.9)
-		(end 262.89 139.7)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "8916d833-4123-46fb-920c-75d9c78e7356")
-	)
-	(rectangle
 		(start 154.94 35.56)
 		(end 262.89 86.36)
 		(stroke
@@ -2779,7 +2767,7 @@
 	)
 	(text "the symbol library for the TMR is missing. the symbol file is currently embeded in the schematic. if you add the symbol library make sure the pin power assignments are correct i fixed them. "
 		(exclude_from_sim no)
-		(at 206.248 213.106 0)
+		(at 206.248 218.186 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2789,7 +2777,7 @@
 	)
 	(text "WARNING\n\nDo NOT have a single ground plane or \"stacked\" ground planes\n\nALL 24V connections MUST be on their own ground plane COMPLETELY\nand fully isolated from the 3.3V side. Do NOT route any\ntraces over the other.\n\nSee datasheet for more info"
 		(exclude_from_sim no)
-		(at 203.2 196.85 0)
+		(at 203.2 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2799,7 +2787,7 @@
 		)
 		(uuid "3b552574-e5b1-4f01-987b-439dda907bf3")
 	)
-	(text "SYS. SHUTDOWN/FIRE SYS. INT. LED INDICATOR"
+	(text "SYS. SHUTDOWN/FIRE SYS. INT. LED INDICATOR - Calculation 2"
 		(exclude_from_sim no)
 		(at 154.94 35.56 0)
 		(effects
@@ -2810,9 +2798,19 @@
 		)
 		(uuid "4251850e-7510-43b7-ad6d-e8c326c320ec")
 	)
-	(text "BLOWN FUSE LED INDICATOR"
+	(text "Calculation 3"
 		(exclude_from_sim no)
-		(at 154.94 88.9 0)
+		(at 290.83 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "76ad85e8-5b64-487b-9d2d-0ec5a6adedbb")
+	)
+	(text "BLOWN FUSE LED INDICATOR - Calculation 2"
+		(exclude_from_sim no)
+		(at 154.94 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2821,20 +2819,9 @@
 		)
 		(uuid "9427cfd0-f3ce-4d23-8c9f-0df6f8eef3d2")
 	)
-	(text "BLOWN FUSE LED INDICATOR"
-		(exclude_from_sim no)
-		(at 154.94 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9427cfd0-f3ce-4d23-8c9f-0df6f8eef3d3")
-	)
 	(text "Pin 8 & 5, May be left floating\n\nPin 3, Optional Remote: Option to Turn this off or on\n<0.5VDC or open circuit is ON\n3V to 12VDC is OFF\nThis is in reference to Vin\n\nsee page 3 of datasheet"
 		(exclude_from_sim no)
-		(at 204.47 179.07 0)
+		(at 204.47 184.15 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -2843,43 +2830,43 @@
 		(uuid "fceddedb-3bd1-4d71-a1d2-4b3e235b93f9")
 	)
 	(junction
-		(at 162.56 156.21)
+		(at 162.56 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a7bc1b2-443a-4b96-bccc-700b6b3daa2d")
 	)
 	(junction
-		(at 237.49 158.75)
+		(at 237.49 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0abf15c4-f3d8-4bd0-84b0-bbc459bdd1e1")
 	)
 	(junction
-		(at 215.9 135.89)
+		(at 215.9 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "17a9bb9a-3344-472c-aace-db8607be745e")
 	)
 	(junction
-		(at 266.7 173.99)
+		(at 266.7 179.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1abb4b2d-cc4f-46e3-bdac-811a0a922cc0")
 	)
 	(junction
-		(at 193.04 135.89)
+		(at 193.04 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "327fb0f2-696b-49a0-98f7-dfb540a725fc")
 	)
 	(junction
-		(at 237.49 166.37)
+		(at 237.49 171.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3c9475e0-1c0c-4963-b89f-6b7611853e7b")
 	)
 	(junction
-		(at 237.49 123.19)
+		(at 237.49 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3ca5c59d-e38d-4aa5-ac5f-c7edb803ef37")
@@ -2891,7 +2878,7 @@
 		(uuid "3f930ddc-5a11-4b19-96da-b4e84a85ad6b")
 	)
 	(junction
-		(at 162.56 163.83)
+		(at 162.56 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "489f4a35-df75-443c-b355-7d806649edba")
@@ -2903,34 +2890,40 @@
 		(uuid "51f6f369-1bff-433c-b464-3877406873a0")
 	)
 	(junction
-		(at 142.24 163.83)
+		(at 142.24 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "578394e4-a67f-4913-af50-969432a8d018")
 	)
 	(junction
-		(at 142.24 156.21)
+		(at 142.24 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "689b5585-ad95-49e4-a17e-e1236f1cd5b5")
 	)
 	(junction
-		(at 212.09 100.33)
+		(at 212.09 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b67a9f5-9f41-4e68-9aa8-c6210e2fbd33")
 	)
 	(junction
-		(at 266.7 151.13)
+		(at 266.7 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7e48dea9-0df7-475b-a6d6-3d2076c139d2")
 	)
 	(junction
-		(at 215.9 115.57)
+		(at 215.9 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85d1ae52-5af3-4e9a-b5bf-64412f57f7b2")
+	)
+	(junction
+		(at 237.49 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8831e994-c4a7-4447-9196-e517695e34b4")
 	)
 	(junction
 		(at 193.04 69.85)
@@ -2945,25 +2938,25 @@
 		(uuid "904c2003-e9c5-4cd3-9797-b6807212922f")
 	)
 	(junction
-		(at 180.34 135.89)
+		(at 180.34 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6e43317-9536-445d-a62b-c188d958ff82")
 	)
 	(junction
-		(at 250.19 166.37)
+		(at 250.19 171.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba689203-ea4a-44bd-bc40-0041cbd68326")
 	)
 	(junction
-		(at 215.9 100.33)
+		(at 215.9 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c3215954-97a8-4fb7-964e-0eb405e23226")
 	)
 	(junction
-		(at 193.04 123.19)
+		(at 193.04 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce84fe95-1058-4ace-b747-61375c6f22e3")
@@ -2981,7 +2974,7 @@
 		(uuid "d5128c9a-93b8-4844-b170-65097d6c8355")
 	)
 	(junction
-		(at 250.19 158.75)
+		(at 250.19 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e77b8065-4259-4c23-ae21-fd1ada57ebc2")
@@ -2993,20 +2986,20 @@
 		(uuid "f44d1223-4759-4b02-b616-5cce80a47756")
 	)
 	(no_connect
-		(at 179.07 163.83)
+		(at 179.07 168.91)
 		(uuid "685efef4-7421-49af-8166-75e2e0c50c3a")
 	)
 	(no_connect
-		(at 229.87 158.75)
+		(at 229.87 163.83)
 		(uuid "7da3c227-dae6-4aab-95d2-c089de3a5f78")
 	)
 	(no_connect
-		(at 229.87 166.37)
+		(at 229.87 171.45)
 		(uuid "a2bdf597-410e-46d1-91aa-b957e49caf24")
 	)
 	(wire
 		(pts
-			(xy 237.49 158.75) (xy 250.19 158.75)
+			(xy 237.49 163.83) (xy 250.19 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3016,7 +3009,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 69.85) (xy 205.74 63.5)
+			(xy 193.04 69.85) (xy 193.04 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3026,7 +3019,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 109.22) (xy 212.09 109.22)
+			(xy 209.55 116.84) (xy 212.09 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3036,7 +3029,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 163.83) (xy 162.56 163.83)
+			(xy 142.24 168.91) (xy 162.56 168.91)
 		)
 		(stroke
 			(width 0)
@@ -3066,7 +3059,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 166.37) (xy 237.49 166.37)
+			(xy 234.95 171.45) (xy 237.49 171.45)
 		)
 		(stroke
 			(width 0)
@@ -3076,7 +3069,17 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 173.99) (xy 279.4 173.99)
+			(xy 186.69 105.41) (xy 212.09 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20921a24-5dc4-47da-9023-c36de5911f62")
+	)
+	(wire
+		(pts
+			(xy 266.7 179.07) (xy 279.4 179.07)
 		)
 		(stroke
 			(width 0)
@@ -3086,7 +3089,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 109.22) (xy 180.34 118.11)
+			(xy 180.34 116.84) (xy 180.34 125.73)
 		)
 		(stroke
 			(width 0)
@@ -3096,7 +3099,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 158.75) (xy 264.16 151.13)
+			(xy 256.54 163.83) (xy 264.16 156.21)
 		)
 		(stroke
 			(width 0)
@@ -3176,7 +3179,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 135.89) (xy 193.04 133.35)
+			(xy 193.04 143.51) (xy 193.04 140.97)
 		)
 		(stroke
 			(width 0)
@@ -3186,7 +3189,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 123.19) (xy 193.04 115.57)
+			(xy 193.04 130.81) (xy 193.04 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3196,7 +3199,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 115.57) (xy 215.9 115.57)
+			(xy 193.04 123.19) (xy 215.9 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3216,17 +3219,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 97.79) (xy 212.09 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42dbfa98-d3be-4bc7-a289-24e822082a10")
-	)
-	(wire
-		(pts
-			(xy 234.95 100.33) (xy 237.49 100.33)
+			(xy 234.95 105.41) (xy 237.49 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3236,7 +3229,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 100.33) (xy 215.9 100.33)
+			(xy 212.09 105.41) (xy 215.9 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3256,7 +3249,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 113.03) (xy 215.9 118.11)
+			(xy 215.9 120.65) (xy 215.9 125.73)
 		)
 		(stroke
 			(width 0)
@@ -3266,7 +3259,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 123.19) (xy 193.04 123.19)
+			(xy 187.96 130.81) (xy 193.04 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3276,7 +3269,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 163.83) (xy 142.24 163.83)
+			(xy 139.7 168.91) (xy 142.24 168.91)
 		)
 		(stroke
 			(width 0)
@@ -3296,7 +3289,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 163.83) (xy 173.99 163.83)
+			(xy 162.56 168.91) (xy 173.99 168.91)
 		)
 		(stroke
 			(width 0)
@@ -3306,7 +3299,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 100.33) (xy 215.9 105.41)
+			(xy 215.9 105.41) (xy 215.9 113.03)
 		)
 		(stroke
 			(width 0)
@@ -3316,7 +3309,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 123.19) (xy 193.04 125.73)
+			(xy 193.04 130.81) (xy 193.04 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3326,7 +3319,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 109.22) (xy 180.34 109.22)
+			(xy 189.23 116.84) (xy 180.34 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3336,7 +3329,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 171.45) (xy 266.7 173.99)
+			(xy 266.7 176.53) (xy 266.7 179.07)
 		)
 		(stroke
 			(width 0)
@@ -3346,7 +3339,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 100.33) (xy 212.09 109.22)
+			(xy 212.09 105.41) (xy 212.09 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3356,7 +3349,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 63.5) (xy 214.63 63.5)
+			(xy 193.04 63.5) (xy 214.63 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3376,7 +3369,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 163.83) (xy 232.41 163.83)
+			(xy 229.87 168.91) (xy 232.41 168.91)
 		)
 		(stroke
 			(width 0)
@@ -3386,7 +3379,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 133.35) (xy 237.49 135.89)
+			(xy 237.49 140.97) (xy 237.49 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3396,7 +3389,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 156.21) (xy 142.24 156.21)
+			(xy 139.7 161.29) (xy 142.24 161.29)
 		)
 		(stroke
 			(width 0)
@@ -3416,7 +3409,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 176.53) (xy 266.7 173.99)
+			(xy 266.7 181.61) (xy 266.7 179.07)
 		)
 		(stroke
 			(width 0)
@@ -3426,7 +3419,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 161.29) (xy 234.95 158.75)
+			(xy 232.41 166.37) (xy 234.95 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3446,7 +3439,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 123.19) (xy 237.49 123.19)
+			(xy 223.52 130.81) (xy 237.49 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3456,7 +3449,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 166.37) (xy 237.49 166.37)
+			(xy 255.27 171.45) (xy 237.49 171.45)
 		)
 		(stroke
 			(width 0)
@@ -3476,7 +3469,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 135.89) (xy 193.04 135.89)
+			(xy 180.34 143.51) (xy 193.04 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3486,7 +3479,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 109.22) (xy 201.93 109.22)
+			(xy 196.85 116.84) (xy 201.93 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3496,7 +3489,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 135.89) (xy 180.34 135.89)
+			(xy 177.8 143.51) (xy 180.34 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3506,7 +3499,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 123.19) (xy 237.49 125.73)
+			(xy 237.49 130.81) (xy 237.49 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3516,7 +3509,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 163.83) (xy 234.95 166.37)
+			(xy 232.41 168.91) (xy 234.95 171.45)
 		)
 		(stroke
 			(width 0)
@@ -3526,7 +3519,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 161.29) (xy 176.53 161.29)
+			(xy 179.07 166.37) (xy 176.53 166.37)
 		)
 		(stroke
 			(width 0)
@@ -3536,7 +3529,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 163.83) (xy 266.7 161.29)
+			(xy 266.7 168.91) (xy 266.7 166.37)
 		)
 		(stroke
 			(width 0)
@@ -3546,17 +3539,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 69.85) (xy 205.74 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c16c41b6-fb1c-45c9-aaf2-ed6eeb3b379f")
-	)
-	(wire
-		(pts
-			(xy 176.53 158.75) (xy 173.99 156.21)
+			(xy 176.53 163.83) (xy 173.99 161.29)
 		)
 		(stroke
 			(width 0)
@@ -3566,7 +3549,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 158.75) (xy 250.19 158.75)
+			(xy 256.54 163.83) (xy 250.19 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3586,7 +3569,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 100.33) (xy 240.03 100.33)
+			(xy 237.49 105.41) (xy 240.03 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3596,7 +3579,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 156.21) (xy 162.56 156.21)
+			(xy 142.24 161.29) (xy 162.56 161.29)
 		)
 		(stroke
 			(width 0)
@@ -3606,7 +3589,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 173.99) (xy 266.7 173.99)
+			(xy 262.89 179.07) (xy 266.7 179.07)
 		)
 		(stroke
 			(width 0)
@@ -3616,7 +3599,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 151.13) (xy 279.4 151.13)
+			(xy 266.7 156.21) (xy 279.4 156.21)
 		)
 		(stroke
 			(width 0)
@@ -3636,7 +3619,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 100.33) (xy 227.33 100.33)
+			(xy 215.9 105.41) (xy 227.33 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3646,7 +3629,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 166.37) (xy 262.89 173.99)
+			(xy 255.27 171.45) (xy 262.89 179.07)
 		)
 		(stroke
 			(width 0)
@@ -3656,7 +3639,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 113.03) (xy 237.49 123.19)
+			(xy 237.49 120.65) (xy 237.49 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3666,7 +3649,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 156.21) (xy 173.99 156.21)
+			(xy 162.56 161.29) (xy 173.99 161.29)
 		)
 		(stroke
 			(width 0)
@@ -3696,7 +3679,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 161.29) (xy 232.41 161.29)
+			(xy 229.87 166.37) (xy 232.41 166.37)
 		)
 		(stroke
 			(width 0)
@@ -3706,7 +3689,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 151.13) (xy 264.16 151.13)
+			(xy 266.7 156.21) (xy 264.16 156.21)
 		)
 		(stroke
 			(width 0)
@@ -3716,7 +3699,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 128.27) (xy 215.9 135.89)
+			(xy 215.9 135.89) (xy 215.9 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3736,7 +3719,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 158.75) (xy 234.95 158.75)
+			(xy 237.49 163.83) (xy 234.95 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3746,7 +3729,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 100.33) (xy 237.49 105.41)
+			(xy 237.49 105.41) (xy 237.49 113.03)
 		)
 		(stroke
 			(width 0)
@@ -3756,7 +3739,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 151.13) (xy 266.7 153.67)
+			(xy 266.7 156.21) (xy 266.7 158.75)
 		)
 		(stroke
 			(width 0)
@@ -3776,23 +3759,13 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 161.29) (xy 173.99 163.83)
+			(xy 176.53 166.37) (xy 173.99 168.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e9d13746-dedc-45e2-a98c-88e526d85eee")
-	)
-	(wire
-		(pts
-			(xy 212.09 97.79) (xy 212.09 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9d368a7-e506-4717-9c4a-d79ccc26a7cb")
 	)
 	(wire
 		(pts
@@ -3816,7 +3789,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 135.89) (xy 237.49 135.89)
+			(xy 193.04 143.51) (xy 237.49 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3826,7 +3799,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 128.27) (xy 180.34 135.89)
+			(xy 180.34 135.89) (xy 180.34 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3836,7 +3809,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 158.75) (xy 179.07 158.75)
+			(xy 176.53 163.83) (xy 179.07 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3846,7 +3819,7 @@
 	)
 	(hierarchical_label "+23.3VDC_Fire_Interlock"
 		(shape input)
-		(at 186.69 97.79 180)
+		(at 186.69 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3879,7 +3852,7 @@
 	)
 	(hierarchical_label "+3.3V"
 		(shape output)
-		(at 279.4 173.99 0)
+		(at 279.4 179.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3890,7 +3863,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 279.4 151.13 90)
+		(at 279.4 156.21 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -3902,7 +3875,7 @@
 		(fields_autoplaced yes)
 		(uuid "074c5d8b-7bd8-4e6d-b367-0b79e6fa904f")
 		(property "Reference" "#PWR026"
-			(at 285.75 151.13 0)
+			(at 285.75 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3913,7 +3886,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 283.21 151.1299 90)
+			(at 283.21 156.2099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3924,7 +3897,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 279.4 151.13 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3935,7 +3908,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 279.4 151.13 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3946,7 +3919,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 279.4 151.13 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3970,7 +3943,7 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 231.14 100.33 270)
+		(at 231.14 105.41 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3981,7 +3954,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a2bbac8-f32c-4c25-b3be-845ac7871eff")
 		(property "Reference" "F7"
-			(at 231.14 91.44 90)
+			(at 231.14 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3991,7 +3964,7 @@
 			)
 		)
 		(property "Value" "0.25 amp"
-			(at 231.14 93.98 90)
+			(at 231.14 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4001,7 +3974,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 98.552 90)
+			(at 231.14 103.632 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4012,7 +3985,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 100.33 0)
+			(at 231.14 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4023,7 +3996,7 @@
 			)
 		)
 		(property "Description" "Fuse"
-			(at 231.14 96.52 90)
+			(at 231.14 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4049,7 +4022,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:2N7002")
-		(at 182.88 123.19 0)
+		(at 182.88 130.81 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4061,7 +4034,7 @@
 		(fields_autoplaced yes)
 		(uuid "17eb7ab8-49ae-4b86-9ae0-6fde95a0544f")
 		(property "Reference" "Q4"
-			(at 176.53 121.9199 0)
+			(at 176.53 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4072,7 +4045,7 @@
 			)
 		)
 		(property "Value" "2N7002"
-			(at 176.53 124.4599 0)
+			(at 176.53 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4083,7 +4056,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 177.8 125.095 0)
+			(at 177.8 132.715 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4096,7 +4069,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
-			(at 177.8 127 0)
+			(at 177.8 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4108,7 +4081,7 @@
 			)
 		)
 		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
-			(at 182.88 123.19 0)
+			(at 182.88 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4138,7 +4111,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 177.8 135.89 270)
+		(at 177.8 143.51 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4149,7 +4122,7 @@
 		(fields_autoplaced yes)
 		(uuid "1a0aacfa-184c-4578-8b65-8316932325e1")
 		(property "Reference" "#PWR025"
-			(at 171.45 135.89 0)
+			(at 171.45 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4160,7 +4133,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 176.53 132.08 90)
+			(at 176.53 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4170,7 +4143,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.8 135.89 0)
+			(at 177.8 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4181,7 +4154,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 135.89 0)
+			(at 177.8 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4192,7 +4165,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 177.8 135.89 0)
+			(at 177.8 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4216,7 +4189,7 @@
 	)
 	(symbol
 		(lib_id "47 kOhm:ERJ2RKF4702X")
-		(at 237.49 129.54 270)
+		(at 237.49 137.16 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4227,7 +4200,7 @@
 		(fields_autoplaced yes)
 		(uuid "205b4e56-be0f-48dc-a36b-52c89b46c090")
 		(property "Reference" "R15"
-			(at 240.03 127.6349 90)
+			(at 240.03 135.2549 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4238,7 +4211,7 @@
 			)
 		)
 		(property "Value" "47 kΩ"
-			(at 240.03 130.1749 90)
+			(at 240.03 137.7949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4249,7 +4222,7 @@
 			)
 		)
 		(property "Footprint" "ERJ2RKF4702X:RES_ERJ2RKF4702X"
-			(at 226.568 129.54 0)
+			(at 226.568 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4261,7 +4234,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/ERJ-2RKF4702X_Panasonic_Electronic.pdf"
-			(at 226.568 129.54 0)
+			(at 226.568 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4273,7 +4246,7 @@
 			)
 		)
 		(property "Description" "47 kOhms 1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
-			(at 226.568 129.54 0)
+			(at 226.568 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4285,7 +4258,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/ERJ-2RKF4702X_Panasonic_Electronic.pdf"
-			(at 226.568 129.54 0)
+			(at 226.568 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4297,7 +4270,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Panasonic Electronic"
-			(at 226.568 129.54 0)
+			(at 226.568 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4309,7 +4282,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "0.35 mm"
-			(at 226.568 129.54 0)
+			(at 226.568 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4321,7 +4294,7 @@
 			)
 		)
 		(property "MPN" "ERJ-2RKF4702X"
-			(at 240.03 132.08 90)
+			(at 240.03 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4332,7 +4305,7 @@
 			)
 		)
 		(property "PARTREV" "3/1/2020"
-			(at 226.568 129.54 0)
+			(at 226.568 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4344,7 +4317,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/ERJ-2RKF4702X/Panasonic/view-part/"
-			(at 226.568 129.54 0)
+			(at 226.568 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4356,7 +4329,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 226.568 129.54 0)
+			(at 226.568 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4384,7 +4357,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 266.7 176.53 180)
+		(at 266.7 181.61 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4395,7 +4368,7 @@
 		(fields_autoplaced yes)
 		(uuid "22094e87-8c58-44fb-97b1-9233a66bdf4c")
 		(property "Reference" "#FLG04"
-			(at 266.7 178.435 0)
+			(at 266.7 183.515 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4406,7 +4379,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 269.24 177.7999 0)
+			(at 269.24 182.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4417,7 +4390,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 266.7 176.53 0)
+			(at 266.7 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4428,7 +4401,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 266.7 176.53 0)
+			(at 266.7 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4439,7 +4412,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 266.7 176.53 0)
+			(at 266.7 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4463,7 +4436,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 162.56 160.02 0)
+		(at 162.56 165.1 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4475,7 +4448,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a7e373c-223d-409c-a495-fdcd51366645")
 		(property "Reference" "C2"
-			(at 166.37 158.7499 0)
+			(at 166.37 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4486,7 +4459,7 @@
 			)
 		)
 		(property "Value" "220μF"
-			(at 166.37 161.2899 0)
+			(at 166.37 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4497,7 +4470,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.5948 163.83 0)
+			(at 161.5948 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4508,7 +4481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 160.02 0)
+			(at 162.56 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4519,7 +4492,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 162.56 160.02 0)
+			(at 162.56 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4546,7 +4519,7 @@
 	)
 	(symbol
 		(lib_id "5V Green LED:LTST-C191KGKT")
-		(at 266.7 157.48 90)
+		(at 266.7 162.56 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4558,7 +4531,7 @@
 		(fields_autoplaced yes)
 		(uuid "2ac5f2f3-470a-4eab-924b-1177908641ed")
 		(property "Reference" "D13"
-			(at 270.51 153.9874 90)
+			(at 270.51 159.0674 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4569,7 +4542,7 @@
 			)
 		)
 		(property "Value" "GREEN LED"
-			(at 270.51 156.5274 90)
+			(at 270.51 161.6074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4580,7 +4553,7 @@
 			)
 		)
 		(property "Footprint" "LTST-C191KGKT:0603"
-			(at 266.7 157.48 0)
+			(at 266.7 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4592,7 +4565,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/LTST-C191KGKT_Lite-On_Inc..pdf"
-			(at 266.7 157.48 0)
+			(at 266.7 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4604,7 +4577,7 @@
 			)
 		)
 		(property "Description" "Green 571nm LED Indication - Discrete 2V 0603 (1608 Metric)"
-			(at 266.7 157.48 0)
+			(at 266.7 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4616,7 +4589,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/LTST-C191KGKT_Lite-On_Inc..pdf"
-			(at 266.7 157.48 0)
+			(at 266.7 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4628,7 +4601,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Lite-On Inc."
-			(at 266.7 157.48 0)
+			(at 266.7 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4640,7 +4613,7 @@
 			)
 		)
 		(property "MPN" "LTST-C191KGKT"
-			(at 270.51 158.4325 90)
+			(at 270.51 163.5125 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4651,7 +4624,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/LTST-C191KGKT/Lite-On/view-part/"
-			(at 266.7 157.48 0)
+			(at 266.7 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4679,7 +4652,7 @@
 	)
 	(symbol
 		(lib_id "TMR:TMR_2410")
-		(at 179.07 158.75 0)
+		(at 179.07 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4690,7 +4663,7 @@
 		(fields_autoplaced yes)
 		(uuid "2e214719-60cf-4c1a-a83d-a5076a564fb8")
 		(property "Reference" "U3"
-			(at 204.47 148.59 0)
+			(at 204.47 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4700,7 +4673,7 @@
 			)
 		)
 		(property "Value" "TMR 2410"
-			(at 204.47 151.13 0)
+			(at 204.47 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4710,7 +4683,7 @@
 			)
 		)
 		(property "Footprint" "TMR05-SINGLE_TRP"
-			(at 179.07 158.75 0)
+			(at 179.07 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4722,7 +4695,7 @@
 			)
 		)
 		(property "Datasheet" "https://tracopower.com/tmr2-datasheet/"
-			(at 179.07 158.75 0)
+			(at 179.07 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4734,7 +4707,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 179.07 158.75 0)
+			(at 179.07 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4908,7 +4881,7 @@
 	)
 	(symbol
 		(lib_id "Custom Power symbols:+23.3VDC_Fused")
-		(at 240.03 100.33 270)
+		(at 240.03 105.41 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4919,7 +4892,7 @@
 		(fields_autoplaced yes)
 		(uuid "37724ab3-3f18-47d7-8ebc-898e109ce2e6")
 		(property "Reference" "#PWR024"
-			(at 236.22 100.33 0)
+			(at 236.22 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4930,7 +4903,7 @@
 			)
 		)
 		(property "Value" "+23.3VDC_Fused"
-			(at 243.84 100.3299 90)
+			(at 243.84 105.4099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4941,7 +4914,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 100.33 0)
+			(at 240.03 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4952,7 +4925,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 100.33 0)
+			(at 240.03 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4963,7 +4936,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_Fused\""
-			(at 240.03 100.33 0)
+			(at 240.03 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5116,7 +5089,7 @@
 	)
 	(symbol
 		(lib_id "100k ohm smd resistor:RC0402FR-07100KL")
-		(at 215.9 109.22 270)
+		(at 215.9 116.84 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5127,7 +5100,7 @@
 		(fields_autoplaced yes)
 		(uuid "430073c1-0e7b-444a-8fea-c1cd18c53450")
 		(property "Reference" "R12"
-			(at 218.44 107.3149 90)
+			(at 218.44 114.9349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5138,7 +5111,7 @@
 			)
 		)
 		(property "Value" "100 KΩ"
-			(at 218.44 109.8549 90)
+			(at 218.44 117.4749 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5149,7 +5122,7 @@
 			)
 		)
 		(property "Footprint" "RC0402FR-07100KL:RESC1005X40"
-			(at 215.9 109.22 0)
+			(at 215.9 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5161,7 +5134,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-07100KL_Yageo.pdf"
-			(at 215.9 109.22 0)
+			(at 215.9 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5173,7 +5146,7 @@
 			)
 		)
 		(property "Description" "100 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
-			(at 215.9 109.22 0)
+			(at 215.9 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5185,7 +5158,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-07100KL_Yageo.pdf"
-			(at 215.9 109.22 0)
+			(at 215.9 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5197,7 +5170,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Yageo"
-			(at 215.9 109.22 0)
+			(at 215.9 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5209,7 +5182,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-07100KL"
-			(at 218.44 111.76 90)
+			(at 218.44 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5220,7 +5193,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0402FR-07100KL/Yageo/view-part/"
-			(at 215.9 109.22 0)
+			(at 215.9 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5248,7 +5221,7 @@
 	)
 	(symbol
 		(lib_id "Custom Power symbols:+23.3VDC_Fused")
-		(at 139.7 163.83 90)
+		(at 139.7 168.91 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5259,7 +5232,7 @@
 		(fields_autoplaced yes)
 		(uuid "435c4059-64f0-40ea-8ade-38dc9ce36598")
 		(property "Reference" "#PWR028"
-			(at 143.51 163.83 0)
+			(at 143.51 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5270,7 +5243,7 @@
 			)
 		)
 		(property "Value" "+23.3VDC_Fused"
-			(at 135.89 163.8299 90)
+			(at 135.89 168.9099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5281,7 +5254,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 163.83 0)
+			(at 139.7 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5292,7 +5265,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 163.83 0)
+			(at 139.7 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5303,7 +5276,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+23.3VDC_Fused\""
-			(at 139.7 163.83 0)
+			(at 139.7 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5327,7 +5300,7 @@
 	)
 	(symbol
 		(lib_id "1µF 50V:GRT188R61H105KE13D")
-		(at 142.24 160.02 0)
+		(at 142.24 165.1 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5339,7 +5312,7 @@
 		(fields_autoplaced yes)
 		(uuid "472f5590-b632-41ec-9638-d25cc7f4a236")
 		(property "Reference" "C1"
-			(at 146.05 158.1149 0)
+			(at 146.05 163.1949 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5350,7 +5323,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 146.05 160.6549 0)
+			(at 146.05 165.7349 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5361,7 +5334,7 @@
 			)
 		)
 		(property "Footprint" "GRT188R61H105KE13D:CAPC1608X90N"
-			(at 142.494 148.59 0)
+			(at 142.494 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5373,7 +5346,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRT188R61H105KE13D_Murata.pdf"
-			(at 142.494 148.59 0)
+			(at 142.494 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5385,7 +5358,7 @@
 			)
 		)
 		(property "Description" "1 µF ±10% 50V Ceramic Capacitor X5R 0603 (1608 Metric)"
-			(at 142.494 148.59 0)
+			(at 142.494 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5397,7 +5370,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRT188R61H105KE13D_Murata.pdf"
-			(at 142.494 148.59 0)
+			(at 142.494 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5409,7 +5382,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 142.494 148.59 0)
+			(at 142.494 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5421,7 +5394,7 @@
 			)
 		)
 		(property "MPN" "GRT188R61H105KE13D"
-			(at 146.05 162.56 0)
+			(at 146.05 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5432,7 +5405,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/GRT188R61H105KE13D/Murata/view-part/"
-			(at 142.494 148.59 0)
+			(at 142.494 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5460,7 +5433,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 237.49 162.56 0)
+		(at 237.49 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5471,7 +5444,7 @@
 		(fields_autoplaced yes)
 		(uuid "5c516f5b-6cf2-41ff-9bb0-5c9429523178")
 		(property "Reference" "C3"
-			(at 241.3 161.2899 0)
+			(at 241.3 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5482,7 +5455,7 @@
 			)
 		)
 		(property "Value" "47μF"
-			(at 241.3 163.8299 0)
+			(at 241.3 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5493,7 +5466,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.4552 166.37 0)
+			(at 238.4552 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5504,7 +5477,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 162.56 0)
+			(at 237.49 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5515,7 +5488,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 237.49 162.56 0)
+			(at 237.49 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5542,7 +5515,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 139.7 156.21 270)
+		(at 139.7 161.29 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5553,7 +5526,7 @@
 		(fields_autoplaced yes)
 		(uuid "5d33c736-6ede-4824-847f-814a8c40470f")
 		(property "Reference" "#PWR027"
-			(at 133.35 156.21 0)
+			(at 133.35 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5564,7 +5537,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 138.43 152.4 90)
+			(at 138.43 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5574,7 +5547,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 156.21 0)
+			(at 139.7 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5585,7 +5558,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 156.21 0)
+			(at 139.7 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5596,7 +5569,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 139.7 156.21 0)
+			(at 139.7 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5620,7 +5593,7 @@
 	)
 	(symbol
 		(lib_id "4.7k Ohm 0.25W resistor:RC1206FR-074K7L")
-		(at 205.74 109.22 0)
+		(at 205.74 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5631,7 +5604,7 @@
 		(fields_autoplaced yes)
 		(uuid "6b1aed2c-cb71-4db9-8cd9-c953bc19305b")
 		(property "Reference" "R11"
-			(at 205.74 101.6 0)
+			(at 205.74 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5641,7 +5614,7 @@
 			)
 		)
 		(property "Value" "4.7 KΩ"
-			(at 205.74 104.14 0)
+			(at 205.74 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5651,7 +5624,7 @@
 			)
 		)
 		(property "Footprint" "RC1206FR-074K7L:RESC3116X65N"
-			(at 205.74 113.792 0)
+			(at 205.74 121.412 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5663,7 +5636,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 205.74 113.792 0)
+			(at 205.74 121.412 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5675,7 +5648,7 @@
 			)
 		)
 		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film"
-			(at 205.74 113.792 0)
+			(at 205.74 121.412 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5687,7 +5660,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC1206FR-074K7L_Yageo.pdf"
-			(at 205.74 113.792 0)
+			(at 205.74 121.412 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5699,7 +5672,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Yageo"
-			(at 214.63 113.284 0)
+			(at 214.63 120.904 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5711,7 +5684,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-074K7L"
-			(at 205.74 106.68 0)
+			(at 205.74 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5721,7 +5694,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/"
-			(at 205.74 113.792 0)
+			(at 205.74 121.412 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6138,7 +6111,7 @@
 	)
 	(symbol
 		(lib_id "470 Ohm:RC0603FR-07470RL")
-		(at 266.7 167.64 90)
+		(at 266.7 172.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6149,7 +6122,7 @@
 		(fields_autoplaced yes)
 		(uuid "72cee2fa-d8ea-4285-b059-bc28b2c7afaf")
 		(property "Reference" "R16"
-			(at 269.24 165.7349 90)
+			(at 269.24 170.8149 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6160,7 +6133,7 @@
 			)
 		)
 		(property "Value" "470 Ω"
-			(at 269.24 168.2749 90)
+			(at 269.24 173.3549 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6171,7 +6144,7 @@
 			)
 		)
 		(property "Footprint" "RC0603FR-07470RL:RESC1608X55"
-			(at 278.384 167.132 0)
+			(at 278.384 172.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6183,7 +6156,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
-			(at 278.384 167.132 0)
+			(at 278.384 172.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6195,7 +6168,7 @@
 			)
 		)
 		(property "Description" "470 Ohms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film"
-			(at 278.384 167.132 0)
+			(at 278.384 172.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6207,7 +6180,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0603FR-07470RL_Yageo.pdf"
-			(at 278.384 167.132 0)
+			(at 278.384 172.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6219,7 +6192,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Yageo"
-			(at 278.384 167.132 0)
+			(at 278.384 172.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6231,7 +6204,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-07470RL"
-			(at 269.24 170.18 90)
+			(at 269.24 175.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6242,7 +6215,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0603FR-07470RL/Yageo/view-part/"
-			(at 278.384 167.132 0)
+			(at 278.384 172.212 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6568,7 +6541,7 @@
 	)
 	(symbol
 		(lib_id "5V Red LED:LTST-C190KRKT")
-		(at 193.04 109.22 0)
+		(at 193.04 116.84 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6580,7 +6553,7 @@
 		(fields_autoplaced yes)
 		(uuid "b018fa22-713a-496a-ae6a-0190767c884e")
 		(property "Reference" "D12"
-			(at 191.4525 100.33 0)
+			(at 191.4525 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6590,7 +6563,7 @@
 			)
 		)
 		(property "Value" "RED LED"
-			(at 191.4525 102.87 0)
+			(at 191.4525 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6600,7 +6573,7 @@
 			)
 		)
 		(property "Footprint" "LTST-C190KRKT:LEDC1608X35N"
-			(at 193.04 109.22 0)
+			(at 193.04 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6612,7 +6585,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/LTST-C190KRKT_Lite-On_Inc..pdf"
-			(at 193.04 109.22 0)
+			(at 193.04 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6624,7 +6597,7 @@
 			)
 		)
 		(property "Description" "Red 631nm LED Indication - Discrete 2V 0603 (1608 Metric)"
-			(at 193.04 109.22 0)
+			(at 193.04 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6636,7 +6609,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/LTST-C190KRKT_Lite-On_Inc..pdf"
-			(at 193.04 109.22 0)
+			(at 193.04 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6648,7 +6621,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Lite-On Inc."
-			(at 193.04 109.22 0)
+			(at 193.04 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6660,7 +6633,7 @@
 			)
 		)
 		(property "MPN" "LTST-C190KRKT"
-			(at 191.4525 105.41 0)
+			(at 191.4525 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6670,7 +6643,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/LTST-C190KRKT/Lite-On/view-part/"
-			(at 193.04 109.22 0)
+			(at 193.04 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6698,7 +6671,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:2N7002")
-		(at 218.44 123.19 0)
+		(at 218.44 130.81 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6710,7 +6683,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc5eae2d-bc28-4df7-9136-d577d46f7559")
 		(property "Reference" "Q5"
-			(at 212.09 121.9199 0)
+			(at 212.09 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6721,7 +6694,7 @@
 			)
 		)
 		(property "Value" "2N7002"
-			(at 212.09 124.4599 0)
+			(at 212.09 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6732,7 +6705,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 213.36 125.095 0)
+			(at 213.36 132.715 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6745,7 +6718,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
-			(at 213.36 127 0)
+			(at 213.36 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6757,7 +6730,7 @@
 			)
 		)
 		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
-			(at 218.44 123.19 0)
+			(at 218.44 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6865,7 +6838,7 @@
 	)
 	(symbol
 		(lib_id "47 kOhm:ERJ2RKF4702X")
-		(at 193.04 129.54 270)
+		(at 193.04 137.16 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6876,7 +6849,7 @@
 		(fields_autoplaced yes)
 		(uuid "d9add088-3b45-4871-a23e-6f315bf42fe8")
 		(property "Reference" "R14"
-			(at 195.58 127.6349 90)
+			(at 195.58 135.2549 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6887,7 +6860,7 @@
 			)
 		)
 		(property "Value" "47 kΩ"
-			(at 195.58 130.1749 90)
+			(at 195.58 137.7949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6898,7 +6871,7 @@
 			)
 		)
 		(property "Footprint" "ERJ2RKF4702X:RES_ERJ2RKF4702X"
-			(at 182.118 129.54 0)
+			(at 182.118 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6910,7 +6883,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/ERJ-2RKF4702X_Panasonic_Electronic.pdf"
-			(at 182.118 129.54 0)
+			(at 182.118 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6922,7 +6895,7 @@
 			)
 		)
 		(property "Description" "47 kOhms 1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
-			(at 182.118 129.54 0)
+			(at 182.118 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6934,7 +6907,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/ERJ-2RKF4702X_Panasonic_Electronic.pdf"
-			(at 182.118 129.54 0)
+			(at 182.118 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6946,7 +6919,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Panasonic Electronic"
-			(at 182.118 129.54 0)
+			(at 182.118 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6958,7 +6931,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "0.35 mm"
-			(at 182.118 129.54 0)
+			(at 182.118 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6970,7 +6943,7 @@
 			)
 		)
 		(property "MPN" "ERJ-2RKF4702X"
-			(at 195.58 132.08 90)
+			(at 195.58 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6981,7 +6954,7 @@
 			)
 		)
 		(property "PARTREV" "3/1/2020"
-			(at 182.118 129.54 0)
+			(at 182.118 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6993,7 +6966,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/ERJ-2RKF4702X/Panasonic/view-part/"
-			(at 182.118 129.54 0)
+			(at 182.118 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7005,7 +6978,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 182.118 129.54 0)
+			(at 182.118 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7033,7 +7006,7 @@
 	)
 	(symbol
 		(lib_id "100k ohm smd resistor:RC0402FR-07100KL")
-		(at 237.49 109.22 270)
+		(at 237.49 116.84 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7044,7 +7017,7 @@
 		(fields_autoplaced yes)
 		(uuid "ec8617e4-087f-4769-8746-c747f07bb333")
 		(property "Reference" "R13"
-			(at 240.03 107.3149 90)
+			(at 240.03 114.9349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7055,7 +7028,7 @@
 			)
 		)
 		(property "Value" "100 KΩ"
-			(at 240.03 109.8549 90)
+			(at 240.03 117.4749 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7066,7 +7039,7 @@
 			)
 		)
 		(property "Footprint" "RC0402FR-07100KL:RESC1005X40"
-			(at 237.49 109.22 0)
+			(at 237.49 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7078,7 +7051,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-07100KL_Yageo.pdf"
-			(at 237.49 109.22 0)
+			(at 237.49 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7090,7 +7063,7 @@
 			)
 		)
 		(property "Description" "100 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
-			(at 237.49 109.22 0)
+			(at 237.49 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7102,7 +7075,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-07100KL_Yageo.pdf"
-			(at 237.49 109.22 0)
+			(at 237.49 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7114,7 +7087,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Yageo"
-			(at 237.49 109.22 0)
+			(at 237.49 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7126,7 +7099,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-07100KL"
-			(at 240.03 111.76 90)
+			(at 240.03 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7137,7 +7110,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0402FR-07100KL/Yageo/view-part/"
-			(at 237.49 109.22 0)
+			(at 237.49 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7165,7 +7138,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 250.19 162.56 0)
+		(at 250.19 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7176,7 +7149,7 @@
 		(fields_autoplaced yes)
 		(uuid "f13b5b79-51a9-4072-8cd8-23191f9aad41")
 		(property "Reference" "C4"
-			(at 254 161.2899 0)
+			(at 254 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7187,7 +7160,7 @@
 			)
 		)
 		(property "Value" "1μF"
-			(at 254 163.8299 0)
+			(at 254 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7198,7 +7171,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.1552 166.37 0)
+			(at 251.1552 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7209,7 +7182,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 162.56 0)
+			(at 250.19 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7220,7 +7193,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 250.19 162.56 0)
+			(at 250.19 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

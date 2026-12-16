@@ -741,8 +741,8 @@
       ],
       "VFD_SAS_INT_BUS": [
         "SAS_INT_Enable",
-        "VFD_RUN_INT_Enable",
-        "VFD_RUNNING_INT_Status",
+        "VFD_Run_INT_Enable",
+        "VFD_Running_INT_Status",
         "SAS_INT_Status"
       ]
     },
