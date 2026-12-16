@@ -4,6 +4,14 @@
 	(generator_version "10.0")
 	(uuid "d0de0221-6809-4b3a-ad8c-70d581bd03b5")
 	(paper "B")
+	(title_block
+		(date "2026-11-05")
+		(rev "26.0")
+		(company "Rohner")
+		(comment 2 "Rohner_Capstone_2026?d=wf302779617cd4ebabb4f947de6409339&csf=1&web=1&e=9IXxwD")
+		(comment 3 "https://emailwsu-my.sharepoint.com/:o:/r/personal/brian_starks_wsu_edu/Documents/")
+		(comment 4 "DOCUMENTATION ONE NOTE LINK:")
+	)
 	(lib_symbols
 		(symbol "0.1µF:CL21B104KBCNNNC"
 			(pin_names
@@ -5493,6 +5501,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "J10 goes to Display on i2c: dfr0555\nCable for Display: 455-3147-ND (DigiKey Part Number)\nPCB Header: JST B4B-PH-SM4-TBT (DigiKey Part Number)"
 		(exclude_from_sim no)
@@ -5523,16 +5646,6 @@
 			)
 		)
 		(uuid "4070e218-61c3-4c26-81f0-bb5f2ac21867")
-	)
-	(text "should both these be ground??????"
-		(exclude_from_sim no)
-		(at 318.77 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "7ff77903-92d1-4b3c-8179-d23243663dc5")
 	)
 	(text "can skip on dev board"
 		(exclude_from_sim no)
@@ -5892,6 +6005,12 @@
 		(uuid "ee57c2fd-122d-4e78-a4a0-fe83504fef65")
 	)
 	(junction
+		(at 378.46 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f152dd56-7db3-426f-9291-c9335cf469e0")
+	)
+	(junction
 		(at 351.79 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6044,6 +6163,10 @@
 		(uuid "ae7c286e-9c72-46f8-ae14-09252be524f6")
 	)
 	(no_connect
+		(at 279.4 185.42)
+		(uuid "b0b6f180-2485-4368-9649-35d6e7046fa0")
+	)
+	(no_connect
 		(at 261.62 140.97)
 		(uuid "b581e826-c269-421c-9df8-3b3aa8c22f0c")
 	)
@@ -6082,6 +6205,10 @@
 	(no_connect
 		(at 274.32 81.28)
 		(uuid "d26f4ea8-39b1-4a33-8bd9-449798842da0")
+	)
+	(no_connect
+		(at 269.24 185.42)
+		(uuid "de2b97e9-7a79-4cb9-8295-99e18f3c9c9a")
 	)
 	(no_connect
 		(at 261.62 107.95)
@@ -6836,7 +6963,7 @@
 	)
 	(wire
 		(pts
-			(xy 381 30.48) (xy 373.38 30.48)
+			(xy 373.38 30.48) (xy 378.46 30.48)
 		)
 		(stroke
 			(width 0)
@@ -7056,6 +7183,16 @@
 	)
 	(wire
 		(pts
+			(xy 381 27.94) (xy 378.46 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46fd0b96-62d2-4256-b5a5-323eee266503")
+	)
+	(wire
+		(pts
 			(xy 377.19 33.02) (xy 377.19 35.56)
 		)
 		(stroke
@@ -7113,6 +7250,16 @@
 			(type default)
 		)
 		(uuid "4c410856-62ea-43f6-8b74-b128ede3b761")
+	)
+	(wire
+		(pts
+			(xy 378.46 27.94) (xy 378.46 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c6a447f-2672-452e-9a25-91c3c101d05e")
 	)
 	(wire
 		(pts
@@ -7576,6 +7723,16 @@
 	)
 	(wire
 		(pts
+			(xy 378.46 30.48) (xy 381 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f9c2ebb-1574-4851-82d3-73e5422791c3")
+	)
+	(wire
+		(pts
 			(xy 274.32 120.65) (xy 261.62 120.65)
 		)
 		(stroke
@@ -7783,6 +7940,16 @@
 			(type default)
 		)
 		(uuid "b09536d1-4d6b-4a5f-916b-8ffaa158df46")
+	)
+	(wire
+		(pts
+			(xy 373.38 20.32) (xy 373.38 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0f0e2df-25a4-4423-9e98-40c14b4df0e1")
 	)
 	(wire
 		(pts
@@ -15328,7 +15495,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 373.38 21.59 0)
+		(at 373.38 20.32 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -15340,7 +15507,7 @@
 		(fields_autoplaced yes)
 		(uuid "8e5e56b4-d9a7-49c6-9042-64e90df2b2f7")
 		(property "Reference" "#PWR083"
-			(at 373.38 15.24 0)
+			(at 373.38 13.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15351,7 +15518,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 373.38 16.51 0)
+			(at 373.38 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15361,7 +15528,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 373.38 21.59 0)
+			(at 373.38 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15372,7 +15539,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 373.38 21.59 0)
+			(at 373.38 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15383,7 +15550,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 373.38 21.59 0)
+			(at 373.38 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16638,6 +16805,84 @@
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/bfefde17-47fb-49a7-9ccf-7b9199053bf4"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 381 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc523c2e-019c-41b2-97c3-69c1f94dad9e")
+		(property "Reference" "#FLG01"
+			(at 381 26.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 381 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 381 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 381 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 381 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c332ab37-b7de-4b51-a23e-e32425d69d28")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/bfefde17-47fb-49a7-9ccf-7b9199053bf4"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)

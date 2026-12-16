@@ -400,8 +400,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "INT_Enable",
@@ -794,7 +794,7 @@
         "uuid": "46b3abaf-addb-4cb1-944c-2dd36cb95e54"
       }
     ],
-    "used_designators": "#FLG1-12,#FLG16-22,#PWR1-308,A1-2,BT1-2,C1-42,CB1-5,D1-104,F1-8,F21-32,J1-23,K1-4,LA1,M1-2,M6-9,PS1-4,Q1-16,Q28-34,R1-147,RL1,RN1-3,RV1,RV4-6,S1-2,SW1-6,SW10-11,SW13-17,T1-11,TH1-17,U1-27",
+    "used_designators": "R1-147,#FLG1-12,#FLG16-22,T1-11,#PWR1-308,BT1-2,D1-104,A1-2,C1-42,CB1-5,F1-8,F21-32,RV1,RV4-6,J1-23,K1-4,LA1,M1-2,M6-9,PS1-4,Q1-16,Q28-34,RL1,RN1-3,S1-2,SW1-6,SW10-11,SW13-17,TH1-17,U1-27",
     "variants": []
   },
   "sheets": [

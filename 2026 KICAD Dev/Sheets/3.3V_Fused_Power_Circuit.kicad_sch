@@ -10,7 +10,7 @@
 		(company "Rohner")
 		(comment 2 "Rohner_Capstone_2026?d=wf302779617cd4ebabb4f947de6409339&csf=1&web=1&e=9IXxwD")
 		(comment 3 "https://emailwsu-my.sharepoint.com/:o:/r/personal/brian_starks_wsu_edu/Documents/")
-		(comment 4 "DUCUMENTATION ONE NOTE LINK:")
+		(comment 4 "DOCUMENTATION ONE NOTE LINK:")
 	)
 	(lib_symbols
 		(symbol "100k ohm smd resistor:RC0402FR-07100KL"
@@ -2767,7 +2767,7 @@
 	)
 	(text "the symbol library for the TMR is missing. the symbol file is currently embeded in the schematic. if you add the symbol library make sure the pin power assignments are correct i fixed them. "
 		(exclude_from_sim no)
-		(at 206.248 218.186 0)
+		(at 205.994 217.424 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2777,12 +2777,11 @@
 	)
 	(text "WARNING\n\nDo NOT have a single ground plane or \"stacked\" ground planes\n\nALL 24V connections MUST be on their own ground plane COMPLETELY\nand fully isolated from the 3.3V side. Do NOT route any\ntraces over the other.\n\nSee datasheet for more info"
 		(exclude_from_sim no)
-		(at 203.2 201.93 0)
+		(at 202.692 203.454 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 		)
 		(uuid "3b552574-e5b1-4f01-987b-439dda907bf3")
@@ -3279,6 +3278,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 101.6) (xy 237.49 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "527e3c2a-801f-4db3-ac96-9d53ba05cbed")
+	)
+	(wire
+		(pts
 			(xy 232.41 69.85) (xy 232.41 72.39)
 		)
 		(stroke
@@ -3286,6 +3295,16 @@
 			(type default)
 		)
 		(uuid "5a2d056d-cb77-4f89-9ee1-83ef746924b0")
+	)
+	(wire
+		(pts
+			(xy 237.49 101.6) (xy 237.49 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c4f4675-3f7f-429c-ac70-7f7897a8f3ff")
 	)
 	(wire
 		(pts
@@ -3406,16 +3425,6 @@
 			(type default)
 		)
 		(uuid "934d9452-d979-4515-94e0-22389beeb347")
-	)
-	(wire
-		(pts
-			(xy 266.7 181.61) (xy 266.7 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9356862e-28af-49ad-ab30-c52bb75a9c06")
 	)
 	(wire
 		(pts
@@ -3963,7 +3972,7 @@
 				)
 			)
 		)
-		(property "Value" "0.25 amp"
+		(property "Value" "0.5 amp"
 			(at 231.14 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4350,85 +4359,6 @@
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/b44783a6-0e90-44a4-a083-c096c524fb32"
 					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 266.7 181.61 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "22094e87-8c58-44fb-97b1-9233a66bdf4c")
-		(property "Reference" "#FLG04"
-			(at 266.7 183.515 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 269.24 182.8799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 266.7 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 266.7 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "01a6ee03-4617-47cd-b9fe-d691440d3532")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/b44783a6-0e90-44a4-a083-c096c524fb32"
-					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -7131,6 +7061,85 @@
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/b44783a6-0e90-44a4-a083-c096c524fb32"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 241.3 101.6 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "edb19776-6382-43e9-a052-c16010e157e7")
+		(property "Reference" "#FLG05"
+			(at 243.205 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 245.11 101.5999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 241.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72690b9d-908c-44a2-823e-82dd1fde18c6")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/b44783a6-0e90-44a4-a083-c096c524fb32"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)

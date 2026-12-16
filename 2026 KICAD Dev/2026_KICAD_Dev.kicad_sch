@@ -11,7 +11,7 @@
 		(company "Rohner")
 		(comment 2 "Rohner_Capstone_2026?d=wf302779617cd4ebabb4f947de6409339&csf=1&web=1&e=9IXxwD")
 		(comment 3 "https://emailwsu-my.sharepoint.com/:o:/r/personal/brian_starks_wsu_edu/Documents/")
-		(comment 4 "DUCUMENTATION ONE NOTE LINK:")
+		(comment 4 "DOCUMENTATION ONE NOTE LINK:")
 	)
 	(lib_symbols
 		(symbol "Converter_ACDC:HS-40024"
@@ -3479,7 +3479,7 @@
 		)
 		(uuid "227a3bd0-4b42-4de6-a245-66a4cb9fc4b6")
 	)
-	(text "VFD 1"
+	(text "VFD 2"
 		(exclude_from_sim no)
 		(at 45.72 93.98 0)
 		(effects
@@ -3588,7 +3588,7 @@
 		)
 		(uuid "a9cc1b9d-c329-4cea-948f-642c26b7239c")
 	)
-	(text "FIELD DEVICES ATTACHED TO TIMER BOARD:\n\nNOT PART OF TIMER BOARD,\nEXCLUDED FROM BOM, SIMULATION, EXT."
+	(text "FIELD DEVICES ATTACHED TO TIMER BOARD:\n\nNOT PART OF TIMER BOARD,\nEXCLUDED FROM BOM, SIMULATION, etc."
 		(exclude_from_sim no)
 		(at 58.42 30.48 0)
 		(effects
@@ -3710,7 +3710,7 @@
 		)
 		(uuid "fa932a86-fddf-441c-acc6-76518760cc29")
 	)
-	(text_box "TODO:\n* MAKE ERC WORK\n* possibly swap some 1N4148WS for some of the m7's in the indication lights and smaller current circuits"
+	(text_box "TODO:\n* remove ERC wawrnings\n* clean up calculations pdf, make it more readable, do schokleys equation of optoisolator LED's instead of guessed Vf, dont reference any devices specifically (like D3) in case they change. keep it modular"
 		(exclude_from_sim no)
 		(at -81.28 96.52 0)
 		(size 80.01 20.3053)
@@ -3750,7 +3750,7 @@
 		)
 		(uuid "1d6ce70f-1929-40a5-9e09-93f237bf03ea")
 	)
-	(text_box "Design Rules/Decisions:\n* Resistor Wattage 2x calculated necessity (Safety Factor 2).\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/955430eb-a8a6-4781-9a8a-78ebdfb251a4:VALUE} chosen to account for trimming voltage on a 24V power supply potentially rasing it to 26.4 V to 28.8 V DC. Thus a 28 Amp TVS will accomodate.\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/731c1017-c9ed-4b61-8922-dc4e76863b89:VALUE} Chosen for \"power\" circuits that could have a short. This diode Hopefully can withstand higher power long enough for the CB to trip\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/e25cc921-aeae-4873-8806-4558ea0fb8c4:VALUE} Chosen for \"lower risk\" circuits that draw less power and have less risk of shorting. no field connections feed off these diodes."
+	(text_box "Design Rules/Decisions:\n* Resistor Wattage 2x calculated necessity (Safety Factor 2).\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/955430eb-a8a6-4781-9a8a-78ebdfb251a4:VALUE} chosen to account for trimming voltage on a 24V power supply potentially rasing it to 26.4 V to 28.8 V DC. Thus a 28 Amp TVS will accomodate.\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/731c1017-c9ed-4b61-8922-dc4e76863b89:VALUE} Chosen for \"power\" circuits that could have a short. This diode Hopefully can withstand higher power long enough for the CB to trip\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/b4f83546-ebb7-4269-8320-bb475c77c4e8:VALUE} Chosen for \"lower risk\" circuits that draw less power and have less risk of shorting. no field connections feed off these diodes."
 		(exclude_from_sim no)
 		(at 330.2 135.89 0)
 		(size 88.9 36.6624)

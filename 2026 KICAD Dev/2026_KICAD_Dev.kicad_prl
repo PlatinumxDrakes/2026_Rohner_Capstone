@@ -88,9 +88,7 @@
     "files": []
   },
   "schematic": {
-    "hierarchy_collapsed": [
-      "/49e02259-d650-42d5-86b9-c278f62db824/"
-    ],
+    "hierarchy_collapsed": [],
     "selection_filter": {
       "graphics": true,
       "images": true,

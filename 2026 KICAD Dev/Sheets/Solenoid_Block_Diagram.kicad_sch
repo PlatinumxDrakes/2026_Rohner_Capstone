@@ -4,6 +4,14 @@
 	(generator_version "10.0")
 	(uuid "5d7bcc05-bcd3-4882-a083-6b6d60058b2f")
 	(paper "B")
+	(title_block
+		(date "2026-11-05")
+		(rev "26.0")
+		(company "Rohner")
+		(comment 2 "Rohner_Capstone_2026?d=wf302779617cd4ebabb4f947de6409339&csf=1&web=1&e=9IXxwD")
+		(comment 3 "https://emailwsu-my.sharepoint.com/:o:/r/personal/brian_starks_wsu_edu/Documents/")
+		(comment 4 "DOCUMENTATION ONE NOTE LINK:")
+	)
 	(lib_symbols
 		(symbol "16 terminal 395943016:395943016"
 			(body_styles demorgan)
@@ -3497,7 +3505,7 @@
 		(at 293.37 139.7 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.143 1.143)
 			)
 			(justify right bottom)
 		)

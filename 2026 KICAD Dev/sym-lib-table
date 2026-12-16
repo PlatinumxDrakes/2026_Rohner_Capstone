@@ -43,4 +43,6 @@
 	(lib (name "150 ohm") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ERJ_2RKF1500X") (options "") (descr ""))
 	(lib (name "2.2k 1/2W") (type "KiCad") (uri "${KIPRJMOD}/Libraries/RMCF1210JT2K20") (options "") (descr ""))
 	(lib (name "1.8k 3/4W") (type "KiCad") (uri "${KIPRJMOD}/Libraries/RCS08051K80FKEA") (options "") (descr ""))
+	(lib (name "optoisolator Singular 80V max") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ul_TLP291-GB-TP-SE-T") (options "") (descr ""))
+	(lib (name "120 ohm 0.66 W") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ERJ_P08F1200V") (options "") (descr ""))
 )

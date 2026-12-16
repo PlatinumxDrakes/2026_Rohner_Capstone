@@ -43,7 +43,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "LTV-817S-TA1"
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-70-96-0016/LTV-8X7%20series%20%20Rev.S.PDF"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
