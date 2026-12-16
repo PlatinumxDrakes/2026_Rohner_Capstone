@@ -9,8 +9,7 @@
 		(date "2026-11-05")
 		(rev "26.0")
 		(company "Rohner")
-		(comment 2 "Rohner_Capstone_2026?d=wf302779617cd4ebabb4f947de6409339&csf=1&web=1&e=9IXxwD")
-		(comment 3 "https://emailwsu-my.sharepoint.com/:o:/r/personal/brian_starks_wsu_edu/Documents/")
+		(comment 3 "https://smallurl.co/bZdsI")
 		(comment 4 "DOCUMENTATION ONE NOTE LINK:")
 	)
 	(lib_symbols
@@ -3730,29 +3729,9 @@
 		)
 		(uuid "12073b5b-e25f-4955-b5a4-31555ddeadd5")
 	)
-	(text_box "Design Rules:\n* Resistor Wattage 2x calculated necessity (Safety Factor 2)."
-		(exclude_from_sim no)
-		(at 330.2 113.03 0)
-		(size 88.9 12.7)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "1d6ce70f-1929-40a5-9e09-93f237bf03ea")
-	)
 	(text_box "Design Rules/Decisions:\n* Resistor Wattage 2x calculated necessity (Safety Factor 2).\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/955430eb-a8a6-4781-9a8a-78ebdfb251a4:VALUE} chosen to account for trimming voltage on a 24V power supply potentially rasing it to 26.4 V to 28.8 V DC. Thus a 28 Amp TVS will accomodate.\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/731c1017-c9ed-4b61-8922-dc4e76863b89:VALUE} Chosen for \"power\" circuits that could have a short. This diode Hopefully can withstand higher power long enough for the CB to trip\n\n* ${/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/b4f83546-ebb7-4269-8320-bb475c77c4e8:VALUE} Chosen for \"lower risk\" circuits that draw less power and have less risk of shorting. no field connections feed off these diodes."
 		(exclude_from_sim no)
-		(at 330.2 135.89 0)
+		(at 330.2 114.3 0)
 		(size 88.9 36.6624)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke

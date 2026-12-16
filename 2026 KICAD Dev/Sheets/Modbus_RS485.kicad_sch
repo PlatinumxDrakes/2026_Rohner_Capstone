@@ -5,11 +5,11 @@
 	(uuid "fb21d495-e799-418a-9637-a8d1d33c1d19")
 	(paper "B")
 	(title_block
+		(title "CM Timer Board")
 		(date "2026-11-05")
 		(rev "26.0")
 		(company "Rohner")
-		(comment 2 "Rohner_Capstone_2026?d=wf302779617cd4ebabb4f947de6409339&csf=1&web=1&e=9IXxwD")
-		(comment 3 "https://emailwsu-my.sharepoint.com/:o:/r/personal/brian_starks_wsu_edu/Documents/")
+		(comment 3 "https://smallurl.co/bZdsI")
 		(comment 4 "DOCUMENTATION ONE NOTE LINK:")
 	)
 	(lib_symbols
