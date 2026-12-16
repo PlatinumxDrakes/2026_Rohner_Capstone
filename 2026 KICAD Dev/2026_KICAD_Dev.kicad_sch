@@ -3710,7 +3710,7 @@
 		)
 		(uuid "fa932a86-fddf-441c-acc6-76518760cc29")
 	)
-	(text_box "TODO:\n* MAKE ERC WORK\n* RENUMBER PAGE NUMBERS\n* LTV-816S-TA1-D has model for pc817, swap to a LTV-816S-TA1 model\n* possibly swap some 1N4148WS for some of the m7's in the indication lights and smaller current circuits"
+	(text_box "TODO:\n* MAKE ERC WORK\n* possibly swap some 1N4148WS for some of the m7's in the indication lights and smaller current circuits"
 		(exclude_from_sim no)
 		(at -81.28 96.52 0)
 		(size 80.01 20.3053)

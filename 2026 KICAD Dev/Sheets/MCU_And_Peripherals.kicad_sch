@@ -5524,6 +5524,16 @@
 		)
 		(uuid "4070e218-61c3-4c26-81f0-bb5f2ac21867")
 	)
+	(text "should both these be ground??????"
+		(exclude_from_sim no)
+		(at 318.77 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7ff77903-92d1-4b3c-8179-d23243663dc5")
+	)
 	(text "can skip on dev board"
 		(exclude_from_sim no)
 		(at 257.81 190.5 0)
@@ -5978,6 +5988,10 @@
 		(uuid "71839ef7-ca7d-45d4-822e-1c5fe505e1b2")
 	)
 	(no_connect
+		(at 284.48 81.28)
+		(uuid "7964e7b6-3a0a-4be4-a702-ff19a5b7e8d3")
+	)
+	(no_connect
 		(at 190.5 156.21)
 		(uuid "7a829e1c-80bc-4d00-882e-ce87eeb50fa9")
 	)
@@ -6064,6 +6078,10 @@
 	(no_connect
 		(at 190.5 163.83)
 		(uuid "cf1646a2-6dcd-47b0-9fde-e364c9d6682b")
+	)
+	(no_connect
+		(at 274.32 81.28)
+		(uuid "d26f4ea8-39b1-4a33-8bd9-449798842da0")
 	)
 	(no_connect
 		(at 261.62 107.95)
@@ -14781,6 +14799,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDD")
+		(at 297.18 78.74 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66589b08-50e3-46c6-8675-cb6a0551ccd4")
+		(property "Reference" "#PWR0152"
+			(at 297.18 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 297.18 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 297.18 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 297.18 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 297.18 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f6bd5da-9848-427f-8661-9a3d9d86f94f")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/bfefde17-47fb-49a7-9ccf-7b9199053bf4"
+					(reference "#PWR0152")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 285.75 86.36 90)
 		(mirror x)
@@ -15835,86 +15932,6 @@
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/bfefde17-47fb-49a7-9ccf-7b9199053bf4"
 					(reference "#PWR0100")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 297.18 78.74 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a6315876-bcce-430d-b85d-8320407ff61e")
-		(property "Reference" "#PWR089"
-			(at 297.18 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDD"
-			(at 299.72 79.8194 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 297.18 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 297.18 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 297.18 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f4617989-8668-4f6e-b224-348a1a479a05")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/bfefde17-47fb-49a7-9ccf-7b9199053bf4"
-					(reference "#PWR089")
 					(unit 1)
 				)
 			)

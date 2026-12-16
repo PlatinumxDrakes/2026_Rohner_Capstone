@@ -5090,6 +5090,16 @@
 		)
 		(uuid "af4a84b8-eafd-499c-b715-c715fb8322d3")
 	)
+	(text "Calculation 1"
+		(exclude_from_sim no)
+		(at 93.98 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "eeb12386-a4fa-4373-8026-dbf993537334")
+	)
 	(text "Spray Air Interlock"
 		(exclude_from_sim no)
 		(at 46.99 69.85 0)
