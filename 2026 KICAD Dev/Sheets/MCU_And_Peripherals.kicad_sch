@@ -9,8 +9,10 @@
 		(date "2026-11-05")
 		(rev "26.0")
 		(company "Rohner")
+		(comment 1 "https://github.com/PlatinumxDrakes/2026_Rohner_Capstone")
+		(comment 2 "GitHub Link:")
 		(comment 3 "https://smallurl.co/bZdsI")
-		(comment 4 "DOCUMENTATION ONE NOTE LINK:")
+		(comment 4 "Documentation One Note Link:")
 	)
 	(lib_symbols
 		(symbol "0.1µF:CL21B104KBCNNNC"
@@ -5687,10 +5689,10 @@
 		)
 		(uuid "548d8b36-e8fd-4cc7-ace0-b36551e2b74c")
 	)
-	(text_box "decoupling capacitors"
+	(text_box "decoupling capacitors each placed at each VDD Pin"
 		(exclude_from_sim no)
-		(at 359.41 25.4 0)
-		(size -24.13 3.81)
+		(at 313.69 23.7124 0)
+		(size 43.18 8.0376)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)

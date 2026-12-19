@@ -9,8 +9,10 @@
 		(date "2026-11-05")
 		(rev "26.0")
 		(company "Rohner")
+		(comment 1 "https://github.com/PlatinumxDrakes/2026_Rohner_Capstone")
+		(comment 2 "GitHub Link:")
 		(comment 3 "https://smallurl.co/bZdsI")
-		(comment 4 "DOCUMENTATION ONE NOTE LINK:")
+		(comment 4 "Documentation One Note Link:")
 	)
 	(lib_symbols
 		(symbol "10k Ohm 0.1W Resistor:CRCW040210K0FKED"
@@ -4626,6 +4628,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 111.76) (xy 255.27 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02043f6b-02f3-4241-86ec-6432bbb686d2")
+	)
+	(wire
+		(pts
 			(xy 205.74 86.36) (xy 205.74 96.52)
 		)
 		(stroke
@@ -4656,7 +4668,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 176.53) (xy 214.63 176.53)
+			(xy 214.63 176.53) (xy 295.91 176.53)
 		)
 		(stroke
 			(width 0)
@@ -4673,16 +4685,6 @@
 			(type default)
 		)
 		(uuid "13201289-f662-43ef-a32d-08e2d23ae55f")
-	)
-	(wire
-		(pts
-			(xy 237.49 176.53) (xy 295.91 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1332335c-cc44-4e22-9f51-602c6204f2b9")
 	)
 	(wire
 		(pts
@@ -4776,16 +4778,6 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 106.68) (xy 295.91 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d79b4bd-22f5-4490-9ec7-28d90b45bcae")
-	)
-	(wire
-		(pts
 			(xy 165.1 68.58) (xy 181.61 68.58)
 		)
 		(stroke
@@ -4813,16 +4805,6 @@
 			(type default)
 		)
 		(uuid "26f3938c-b724-46c5-a612-dfafd0949018")
-	)
-	(wire
-		(pts
-			(xy 217.17 171.45) (xy 214.63 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "278c5e2f-1f28-42df-8452-07c67450688b")
 	)
 	(wire
 		(pts
@@ -4863,16 +4845,6 @@
 			(type default)
 		)
 		(uuid "325255c8-82d0-409f-a1f5-82ed503915fd")
-	)
-	(wire
-		(pts
-			(xy 248.92 111.76) (xy 246.38 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33d31fda-4e39-4f98-b570-20eae50aeb23")
 	)
 	(wire
 		(pts
@@ -4996,6 +4968,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 171.45) (xy 217.17 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63dbe024-1a92-4b17-8894-6f3df43e5a47")
+	)
+	(wire
+		(pts
 			(xy 105.41 109.22) (xy 114.3 109.22)
 		)
 		(stroke
@@ -5036,7 +5018,7 @@
 	)
 	(polyline
 		(pts
-			(xy 96.012 104.14) (xy 106.172 104.14)
+			(xy 96.012 104.14) (xy 109.22 104.14)
 		)
 		(stroke
 			(width 0)
@@ -5076,7 +5058,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 106.68) (xy 246.38 106.68)
+			(xy 246.38 106.68) (xy 251.46 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5116,7 +5098,7 @@
 	)
 	(polyline
 		(pts
-			(xy 106.172 104.14) (xy 103.632 104.14)
+			(xy 109.22 104.14) (xy 103.632 104.14)
 		)
 		(stroke
 			(width 0)
@@ -5486,6 +5468,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 171.45) (xy 227.33 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea49362b-7ae4-4e16-8905-a9e7c685af9c")
+	)
+	(wire
+		(pts
 			(xy 105.41 106.68) (xy 114.3 106.68)
 		)
 		(stroke
@@ -5503,6 +5495,16 @@
 			(type default)
 		)
 		(uuid "f0c7ad19-64e4-4605-a5a8-fde121b5640b")
+	)
+	(wire
+		(pts
+			(xy 259.08 106.68) (xy 295.91 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0c8d14d-9461-4643-aebf-9ce2f7d36890")
 	)
 	(wire
 		(pts
@@ -5526,7 +5528,7 @@
 	)
 	(polyline
 		(pts
-			(xy 103.632 101.6) (xy 106.172 101.6)
+			(xy 103.632 101.6) (xy 109.22 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5690,7 +5692,7 @@
 		)
 	)
 	(label "VFD_Running_INT_Status"
-		(at 295.91 176.53 180)
+		(at 294.64 176.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5823,7 +5825,7 @@
 		(uuid "0da2f441-4178-4e87-944e-c74e95f6e271")
 	)
 	(hierarchical_label "{VFD_SAS_INT_BUS}"
-		(shape input)
+		(shape output)
 		(at 311.15 66.04 0)
 		(effects
 			(font
@@ -6596,6 +6598,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 255.27 111.76 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "111ca016-6548-4d57-beb2-ac6000cd9b94")
+		(property "Reference" "#PWR062"
+			(at 251.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 259.08 111.7599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 255.27 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 255.27 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe21eb7d-cda9-4f9d-9a68-bb3e3160545c")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Custom Power symbols:+23.3VDC_All_Interlocks")
 		(at 116.84 104.14 270)
 		(unit 1)
@@ -7130,172 +7211,6 @@
 		)
 	)
 	(symbol
-		(lib_id "1k ohm resistor:RC0402FR-071KL")
-		(at 254 106.68 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "41dc7b99-7523-4220-bb34-c7f17a2bace1")
-		(property "Reference" "R21"
-			(at 254 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1 KΩ"
-			(at 254 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RC0402FR-071KL:RESC1005X40N"
-			(at 254 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-071KL_Yageo.pdf"
-			(at 254 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "1 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
-			(at 254 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-071KL_Yageo.pdf"
-			(at 254 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Yageo"
-			(at 254 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "0.4mm"
-			(at 254 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "RC0402FR-071KL"
-			(at 254 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "PARTREV" "12"
-			(at 254 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0402FR-071KL/Yageo/view-part/"
-			(at 254 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "IPC-7351B"
-			(at 254 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "9a5f04f0-42c2-4d47-817a-9d225655a1ed")
-		)
-		(pin "1"
-			(uuid "053f6932-1f86-46fc-ac06-f970bb0ba067")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
-					(reference "R21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "3.3k 1/3 watt:ERJPA3F3301V")
 		(at 181.61 87.63 270)
 		(unit 1)
@@ -7554,7 +7469,7 @@
 	)
 	(symbol
 		(lib_id "1k ohm resistor:RC0402FR-071KL")
-		(at 233.68 176.53 180)
+		(at 255.27 106.68 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7563,9 +7478,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "451cc473-9b4b-4c70-80f5-fee6cbe77ff1")
-		(property "Reference" "R27"
-			(at 233.68 168.91 0)
+		(uuid "5183dd4b-b4f5-44da-9cb0-1ff0c8ea509b")
+		(property "Reference" "R86"
+			(at 255.27 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7575,7 +7490,7 @@
 			)
 		)
 		(property "Value" "1 KΩ"
-			(at 233.68 171.45 0)
+			(at 255.27 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7585,7 +7500,7 @@
 			)
 		)
 		(property "Footprint" "RC0402FR-071KL:RESC1005X40N"
-			(at 233.68 176.53 0)
+			(at 255.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7597,7 +7512,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-071KL_Yageo.pdf"
-			(at 233.68 176.53 0)
+			(at 255.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7609,7 +7524,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
-			(at 233.68 176.53 0)
+			(at 255.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7621,7 +7536,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-071KL_Yageo.pdf"
-			(at 233.68 176.53 0)
+			(at 255.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7633,7 +7548,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Yageo"
-			(at 233.68 176.53 0)
+			(at 255.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7645,7 +7560,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "0.4mm"
-			(at 233.68 176.53 0)
+			(at 255.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7657,7 +7572,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-071KL"
-			(at 233.68 173.99 0)
+			(at 255.27 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7667,7 +7582,7 @@
 			)
 		)
 		(property "PARTREV" "12"
-			(at 233.68 176.53 0)
+			(at 255.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7679,7 +7594,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0402FR-071KL/Yageo/view-part/"
-			(at 233.68 176.53 0)
+			(at 255.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7691,7 +7606,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 233.68 176.53 0)
+			(at 255.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7703,15 +7618,94 @@
 			)
 		)
 		(pin "2"
-			(uuid "4fe9b831-edbe-46df-a5c4-5ab074e9e1fd")
+			(uuid "c5fa5754-9b69-4d44-8cfa-365012037541")
 		)
 		(pin "1"
-			(uuid "73ddc471-9bda-425c-8186-4c3bc56abf5c")
+			(uuid "622de9f9-fbd3-4137-a390-9714749ac973")
 		)
 		(instances
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
-					(reference "R27")
+					(reference "R86")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 227.33 171.45 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5276762f-dd37-41fd-a48f-e69307e5f8d7")
+		(property "Reference" "#PWR061"
+			(at 223.52 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 231.14 171.4499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 227.33 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6c5ae64-c888-441d-a80f-132aecbd77f5")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -8281,6 +8275,171 @@
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "1k ohm resistor:RC0402FR-071KL")
+		(at 220.98 171.45 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "86bc145a-e5ce-4057-8438-f7f8841a0648")
+		(property "Reference" "R84"
+			(at 220.98 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1 KΩ"
+			(at 220.98 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RC0402FR-071KL:RESC1005X40N"
+			(at 220.98 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-071KL_Yageo.pdf"
+			(at 220.98 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "1 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
+			(at 220.98 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/RC0402FR-071KL_Yageo.pdf"
+			(at 220.98 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Yageo"
+			(at 220.98 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "0.4mm"
+			(at 220.98 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 220.98 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "PARTREV" "12"
+			(at 220.98 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/RC0402FR-071KL/Yageo/view-part/"
+			(at 220.98 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "IPC-7351B"
+			(at 220.98 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "f74ab8bc-7fa3-4881-81b3-3a650150e663")
+		)
+		(pin "1"
+			(uuid "67dd7c79-9dcd-46b5-b40d-a0d074c533ab")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
+					(reference "R84")
 					(unit 1)
 				)
 			)
@@ -9015,86 +9174,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 248.92 111.76 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c428b3b9-16e9-484b-9edd-058ee6d41e26")
-		(property "Reference" "#PWR034"
-			(at 245.11 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 252.73 111.7599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 248.92 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 248.92 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f40b03a1-cbca-4827-855a-a723e81c59f9")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
-					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "M7 Diode:M7")
 		(at 158.75 167.64 180)
 		(unit 1)
@@ -9606,85 +9685,6 @@
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
 					(reference "D15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 217.17 171.45 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f22f8b6d-99cf-44d9-ab6e-b2c36fa4a968")
-		(property "Reference" "#PWR037"
-			(at 213.36 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 220.98 171.4499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 217.17 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 217.17 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5cadc98f-9834-49c6-b20e-1457f7ae38c4")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/db6c8171-51e1-4dca-bd65-9acbb20e06a5"
-					(reference "#PWR037")
 					(unit 1)
 				)
 			)

@@ -9,8 +9,10 @@
 		(date "2026-11-05")
 		(rev "26.0")
 		(company "Rohner")
+		(comment 1 "https://github.com/PlatinumxDrakes/2026_Rohner_Capstone")
+		(comment 2 "GitHub Link:")
 		(comment 3 "https://smallurl.co/bZdsI")
-		(comment 4 "DOCUMENTATION ONE NOTE LINK:")
+		(comment 4 "Documentation One Note Link:")
 	)
 	(lib_symbols
 		(symbol "0.1µF:CL21B104KBCNNNC"
@@ -6171,7 +6173,7 @@
 		(uuid "f8f4ebea-8277-4bff-9f0e-c9b13f0afe88")
 	)
 	(hierarchical_label "{MODBUS_INT_BUS}"
-		(shape input)
+		(shape output)
 		(at 335.28 121.92 0)
 		(effects
 			(font

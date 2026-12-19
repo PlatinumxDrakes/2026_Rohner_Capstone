@@ -9,8 +9,10 @@
 		(date "2026-11-05")
 		(rev "26.0")
 		(company "Rohner")
+		(comment 1 "https://github.com/PlatinumxDrakes/2026_Rohner_Capstone")
+		(comment 2 "GitHub Link:")
 		(comment 3 "https://smallurl.co/bZdsI")
-		(comment 4 "DOCUMENTATION ONE NOTE LINK:")
+		(comment 4 "Documentation One Note Link:")
 	)
 	(lib_symbols
 		(symbol "100k ohm smd resistor:RC0402FR-07100KL"
@@ -2765,6 +2767,26 @@
 		)
 		(uuid "c3375ccf-3fe2-48cd-bdc7-e7e9f1dd4fe7")
 	)
+	(text "10 or 16V caps"
+		(exclude_from_sim no)
+		(at 242.57 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0b8046e1-63ba-4ff8-b142-ced482830929")
+	)
+	(text "220 uF, 100V\nDigiKey Part Number\n565-EKY-101ELL221ML20S-ND"
+		(exclude_from_sim no)
+		(at 142.24 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "28b3248a-3a63-4113-be82-8cdc46a0bacd")
+	)
 	(text "the symbol library for the TMR is missing. the symbol file is currently embeded in the schematic. if you add the symbol library make sure the pin power assignments are correct i fixed them. "
 		(exclude_from_sim no)
 		(at 205.994 217.424 0)
@@ -2807,6 +2829,16 @@
 		)
 		(uuid "76ad85e8-5b64-487b-9d2d-0ec5a6adedbb")
 	)
+	(text "1 uF, 100V"
+		(exclude_from_sim no)
+		(at 157.48 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "770adcba-1e8b-48eb-85cf-4096ce931d69")
+	)
 	(text "BLOWN FUSE LED INDICATOR - Calculation 2"
 		(exclude_from_sim no)
 		(at 154.94 93.98 0)
@@ -2829,16 +2861,10 @@
 		(uuid "fceddedb-3bd1-4d71-a1d2-4b3e235b93f9")
 	)
 	(junction
-		(at 162.56 161.29)
+		(at 142.24 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a7bc1b2-443a-4b96-bccc-700b6b3daa2d")
-	)
-	(junction
-		(at 237.49 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0abf15c4-f3d8-4bd0-84b0-bbc459bdd1e1")
 	)
 	(junction
 		(at 215.9 143.51)
@@ -2859,12 +2885,6 @@
 		(uuid "327fb0f2-696b-49a0-98f7-dfb540a725fc")
 	)
 	(junction
-		(at 237.49 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3c9475e0-1c0c-4963-b89f-6b7611853e7b")
-	)
-	(junction
 		(at 237.49 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2877,7 +2897,7 @@
 		(uuid "3f930ddc-5a11-4b19-96da-b4e84a85ad6b")
 	)
 	(junction
-		(at 162.56 168.91)
+		(at 142.24 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "489f4a35-df75-443c-b355-7d806649edba")
@@ -2887,18 +2907,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51f6f369-1bff-433c-b464-3877406873a0")
-	)
-	(junction
-		(at 142.24 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "578394e4-a67f-4913-af50-969432a8d018")
-	)
-	(junction
-		(at 142.24 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "689b5585-ad95-49e4-a17e-e1236f1cd5b5")
 	)
 	(junction
 		(at 212.09 105.41)
@@ -2925,6 +2933,18 @@
 		(uuid "8831e994-c4a7-4447-9196-e517695e34b4")
 	)
 	(junction
+		(at 248.92 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "89b9c0da-ddc0-4c0c-8f0d-ad81beaa2f70")
+	)
+	(junction
+		(at 248.92 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c6a38f6-9538-4c77-88a4-3e89949a8c50")
+	)
+	(junction
 		(at 193.04 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2937,13 +2957,25 @@
 		(uuid "904c2003-e9c5-4cd3-9797-b6807212922f")
 	)
 	(junction
+		(at 156.21 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae211c25-d95b-4d20-a6c4-b51cc44d1632")
+	)
+	(junction
+		(at 156.21 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3e0b688-0f42-4d5d-964d-124a2bc247de")
+	)
+	(junction
 		(at 180.34 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6e43317-9536-445d-a62b-c188d958ff82")
 	)
 	(junction
-		(at 250.19 171.45)
+		(at 236.22 171.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba689203-ea4a-44bd-bc40-0041cbd68326")
@@ -2973,7 +3005,7 @@
 		(uuid "d5128c9a-93b8-4844-b170-65097d6c8355")
 	)
 	(junction
-		(at 250.19 163.83)
+		(at 236.22 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e77b8065-4259-4c23-ae21-fd1ada57ebc2")
@@ -2998,7 +3030,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 163.83) (xy 250.19 163.83)
+			(xy 234.95 163.83) (xy 248.92 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3028,16 +3060,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 168.91) (xy 162.56 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d67c81f-049f-40f2-877b-3a40155e6a75")
-	)
-	(wire
-		(pts
 			(xy 232.41 80.01) (xy 232.41 82.55)
 		)
 		(stroke
@@ -3055,16 +3077,6 @@
 			(type default)
 		)
 		(uuid "19af2caa-0942-49ec-8f61-5b7f6ee56df5")
-	)
-	(wire
-		(pts
-			(xy 234.95 171.45) (xy 237.49 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fa6b8f3-34f5-48c0-858b-491ed2100abb")
 	)
 	(wire
 		(pts
@@ -3218,6 +3230,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 163.83) (xy 256.54 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42646c95-d723-40d5-ab7e-7610c80934de")
+	)
+	(wire
+		(pts
 			(xy 234.95 105.41) (xy 237.49 105.41)
 		)
 		(stroke
@@ -3268,7 +3290,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 168.91) (xy 142.24 168.91)
+			(xy 139.7 168.91) (xy 156.21 168.91)
 		)
 		(stroke
 			(width 0)
@@ -3305,16 +3327,6 @@
 			(type default)
 		)
 		(uuid "5c4f4675-3f7f-429c-ac70-7f7897a8f3ff")
-	)
-	(wire
-		(pts
-			(xy 162.56 168.91) (xy 173.99 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e455552-cfbc-4e1d-9b05-dfeabf3e9231")
 	)
 	(wire
 		(pts
@@ -3408,16 +3420,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 161.29) (xy 142.24 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92f773c4-c4bb-4af9-b55f-d7be7a4fdda7")
-	)
-	(wire
-		(pts
 			(xy 185.42 44.45) (xy 214.63 44.45)
 		)
 		(stroke
@@ -3458,7 +3460,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 171.45) (xy 237.49 171.45)
+			(xy 234.95 171.45) (xy 248.92 171.45)
 		)
 		(stroke
 			(width 0)
@@ -3558,16 +3560,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 163.83) (xy 250.19 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c22955a9-0f6b-4d33-8b2b-adb29446a50c")
-	)
-	(wire
-		(pts
 			(xy 187.96 69.85) (xy 193.04 69.85)
 		)
 		(stroke
@@ -3588,7 +3580,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 161.29) (xy 162.56 161.29)
+			(xy 139.7 161.29) (xy 156.21 161.29)
 		)
 		(stroke
 			(width 0)
@@ -3658,16 +3650,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 161.29) (xy 173.99 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4c0f7ad-07f4-4313-87b5-c933b9170f7f")
-	)
-	(wire
-		(pts
 			(xy 232.41 82.55) (xy 214.63 82.55)
 		)
 		(stroke
@@ -3695,6 +3677,16 @@
 			(type default)
 		)
 		(uuid "d8ba0c91-f497-4ed9-ac94-0caa18ec6e1c")
+	)
+	(wire
+		(pts
+			(xy 156.21 168.91) (xy 173.99 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbfb57cc-6973-4db3-92bc-adc910fb6a81")
 	)
 	(wire
 		(pts
@@ -3728,16 +3720,6 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 163.83) (xy 234.95 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e241bda3-af00-44a3-ab46-57eb41d1a88a")
-	)
-	(wire
-		(pts
 			(xy 237.49 105.41) (xy 237.49 113.03)
 		)
 		(stroke
@@ -3768,6 +3750,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 161.29) (xy 173.99 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9a5f649-6d68-4079-91ca-803da62e382b")
+	)
+	(wire
+		(pts
 			(xy 176.53 166.37) (xy 173.99 168.91)
 		)
 		(stroke
@@ -3795,6 +3787,16 @@
 			(type default)
 		)
 		(uuid "f15956be-db26-41d3-9c76-1b1b366bcd91")
+	)
+	(wire
+		(pts
+			(xy 248.92 171.45) (xy 255.27 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f26a464e-7d8a-4a7e-aa2a-bcd2a4f120d7")
 	)
 	(wire
 		(pts
@@ -3972,7 +3974,7 @@
 				)
 			)
 		)
-		(property "Value" "0.5 amp"
+		(property "Value" "1 amp SB"
 			(at 231.14 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4366,7 +4368,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 162.56 165.1 0)
+		(at 142.24 165.1 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4378,7 +4380,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a7e373c-223d-409c-a495-fdcd51366645")
 		(property "Reference" "C2"
-			(at 166.37 163.8299 0)
+			(at 146.05 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4389,7 +4391,7 @@
 			)
 		)
 		(property "Value" "220μF"
-			(at 166.37 166.3699 0)
+			(at 146.05 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4400,7 +4402,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.5948 168.91 0)
+			(at 141.2748 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4411,7 +4413,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 165.1 0)
+			(at 142.24 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4422,7 +4424,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 162.56 165.1 0)
+			(at 142.24 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5223,221 +5225,6 @@
 			(project "2026_KICAD_Dev"
 				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/b44783a6-0e90-44a4-a083-c096c524fb32"
 					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "1µF 50V:GRT188R61H105KE13D")
-		(at 142.24 165.1 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "472f5590-b632-41ec-9638-d25cc7f4a236")
-		(property "Reference" "C1"
-			(at 146.05 163.1949 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1µF"
-			(at 146.05 165.7349 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GRT188R61H105KE13D:CAPC1608X90N"
-			(at 142.494 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRT188R61H105KE13D_Murata.pdf"
-			(at 142.494 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "1 µF ±10% 50V Ceramic Capacitor X5R 0603 (1608 Metric)"
-			(at 142.494 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRT188R61H105KE13D_Murata.pdf"
-			(at 142.494 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Murata"
-			(at 142.494 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "GRT188R61H105KE13D"
-			(at 146.05 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/GRT188R61H105KE13D/Murata/view-part/"
-			(at 142.494 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "1"
-			(uuid "52b30dd9-8683-46aa-89dd-3cbfc1a368b5")
-		)
-		(pin "2"
-			(uuid "21f4b344-7cb4-4d80-a7e1-75721ddf509d")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/b44783a6-0e90-44a4-a083-c096c524fb32"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 237.49 167.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5c516f5b-6cf2-41ff-9bb0-5c9429523178")
-		(property "Reference" "C3"
-			(at 241.3 166.3699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47μF"
-			(at 241.3 168.9099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 238.4552 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 237.49 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 237.49 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0c5e0b35-ff45-4e0d-9361-8a7513628eef")
-		)
-		(pin "1"
-			(uuid "51720aa7-9f15-4744-ab33-a1e166650432")
-		)
-		(instances
-			(project "2026_KICAD_Dev"
-				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/b44783a6-0e90-44a4-a083-c096c524fb32"
-					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -6470,6 +6257,139 @@
 		)
 	)
 	(symbol
+		(lib_id "1µF 50V:GRT188R61H105KE13D")
+		(at 156.21 165.1 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7dc3a6a-7d93-4885-8145-540c3d7726e6")
+		(property "Reference" "C1"
+			(at 160.02 163.1949 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1µF"
+			(at 160.02 165.7349 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GRT188R61H105KE13D:CAPC1608X90N"
+			(at 156.464 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRT188R61H105KE13D_Murata.pdf"
+			(at 156.464 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "1 µF ±10% 50V Ceramic Capacitor X5R 0603 (1608 Metric)"
+			(at 156.464 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRT188R61H105KE13D_Murata.pdf"
+			(at 156.464 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 156.464 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "GRT188R61H105KE13D"
+			(at 160.02 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/GRT188R61H105KE13D/Murata/view-part/"
+			(at 156.464 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "b180cb25-5607-4745-8f37-3c3fbe7e8cf3")
+		)
+		(pin "2"
+			(uuid "a727f42f-62ba-4c49-8b23-884e710979db")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/b44783a6-0e90-44a4-a083-c096c524fb32"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "5V Red LED:LTST-C190KRKT")
 		(at 193.04 116.84 0)
 		(mirror x)
@@ -6935,6 +6855,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 248.92 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dac13e94-fc9a-45da-98ff-1e95086cc800")
+		(property "Reference" "C3"
+			(at 252.73 166.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47μF"
+			(at 252.73 168.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 249.8852 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 248.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "81d365b1-c299-4668-9639-c1d626c9d4de")
+		)
+		(pin "1"
+			(uuid "10f3e008-5f33-4015-bd9d-169926be0c6a")
+		)
+		(instances
+			(project "2026_KICAD_Dev"
+				(path "/46b3abaf-addb-4cb1-944c-2dd36cb95e54/1cd0203c-3b6e-49bb-898b-67d7e9c276a6/b44783a6-0e90-44a4-a083-c096c524fb32"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "100k ohm smd resistor:RC0402FR-07100KL")
 		(at 237.49 116.84 270)
 		(unit 1)
@@ -7147,7 +7149,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 250.19 167.64 0)
+		(at 236.22 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7158,7 +7160,7 @@
 		(fields_autoplaced yes)
 		(uuid "f13b5b79-51a9-4072-8cd8-23191f9aad41")
 		(property "Reference" "C4"
-			(at 254 166.3699 0)
+			(at 240.03 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7169,7 +7171,7 @@
 			)
 		)
 		(property "Value" "1μF"
-			(at 254 168.9099 0)
+			(at 240.03 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7180,7 +7182,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.1552 171.45 0)
+			(at 237.1852 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7191,7 +7193,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 167.64 0)
+			(at 236.22 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7202,7 +7204,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 250.19 167.64 0)
+			(at 236.22 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

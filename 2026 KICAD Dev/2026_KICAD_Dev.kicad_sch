@@ -9,8 +9,10 @@
 		(date "2026-11-05")
 		(rev "26.0")
 		(company "Rohner")
+		(comment 1 "https://github.com/PlatinumxDrakes/2026_Rohner_Capstone")
+		(comment 2 "GitHub Link:")
 		(comment 3 "https://smallurl.co/bZdsI")
-		(comment 4 "DOCUMENTATION ONE NOTE LINK:")
+		(comment 4 "Documentation One Note Link:")
 	)
 	(lib_symbols
 		(symbol "Converter_ACDC:HS-40024"
@@ -3910,7 +3912,7 @@
 		(uuid "81fc7deb-2fbd-4450-991c-8255f005576a")
 	)
 	(no_connect
-		(at 78.105 149.86)
+		(at 77.47 149.86)
 		(uuid "83b2fb02-619d-4e1b-a7be-a448eadfb894")
 	)
 	(no_connect
@@ -3926,7 +3928,7 @@
 		(uuid "952f5897-61bd-4ed1-88d3-d3f10f3e3629")
 	)
 	(no_connect
-		(at 67.945 149.86)
+		(at 67.31 149.86)
 		(uuid "966fc676-e49e-423b-a8a3-9cabf7060bcf")
 	)
 	(no_connect
@@ -4285,7 +4287,7 @@
 	)
 	(bus
 		(pts
-			(xy 261.62 97.79) (xy 278.13 97.79)
+			(xy 260.35 97.79) (xy 278.13 97.79)
 		)
 		(stroke
 			(width 0)
@@ -4305,7 +4307,7 @@
 	)
 	(bus
 		(pts
-			(xy 241.3 175.26) (xy 273.05 175.26)
+			(xy 241.3 175.26) (xy 271.78 175.26)
 		)
 		(stroke
 			(width 0)
@@ -4595,6 +4597,16 @@
 	)
 	(polyline
 		(pts
+			(xy 17.78 22.86) (xy 17.78 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6095fd44-a864-487a-ad08-25be234bed67")
+	)
+	(polyline
+		(pts
 			(xy 71.12 48.26) (xy 71.12 49.53)
 		)
 		(stroke
@@ -4735,7 +4747,7 @@
 	)
 	(bus
 		(pts
-			(xy 261.62 110.49) (xy 261.62 97.79)
+			(xy 260.35 110.49) (xy 260.35 97.79)
 		)
 		(stroke
 			(width 0)
@@ -4825,7 +4837,7 @@
 	)
 	(bus
 		(pts
-			(xy 278.13 116.84) (xy 273.05 116.84)
+			(xy 278.13 116.84) (xy 271.78 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4925,7 +4937,7 @@
 	)
 	(polyline
 		(pts
-			(xy 63.5 149.86) (xy 68.072 149.86)
+			(xy 63.5 149.86) (xy 67.31 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5085,7 +5097,7 @@
 	)
 	(polyline
 		(pts
-			(xy 78.232 149.86) (xy 81.28 149.86)
+			(xy 77.47 149.86) (xy 81.28 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5152,16 +5164,6 @@
 			(type default)
 		)
 		(uuid "bf175fe6-a08d-46b5-8f4d-8f580216784f")
-	)
-	(polyline
-		(pts
-			(xy 17.78 22.86) (xy 17.78 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0392607-b920-46f5-bc05-4cc7607ed70c")
 	)
 	(polyline
 		(pts
@@ -5375,7 +5377,7 @@
 	)
 	(bus
 		(pts
-			(xy 236.22 110.49) (xy 261.62 110.49)
+			(xy 236.22 110.49) (xy 260.35 110.49)
 		)
 		(stroke
 			(width 0)
@@ -5395,7 +5397,7 @@
 	)
 	(bus
 		(pts
-			(xy 273.05 116.84) (xy 273.05 175.26)
+			(xy 271.78 116.84) (xy 271.78 175.26)
 		)
 		(stroke
 			(width 0)
@@ -7036,7 +7038,7 @@
 	)
 	(symbol
 		(lib_id "Device:Lamp")
-		(at 73.025 149.86 90)
+		(at 72.39 149.86 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -7047,7 +7049,7 @@
 		(fields_autoplaced yes)
 		(uuid "8ce82d7d-ad59-488a-9f29-b5c81661f866")
 		(property "Reference" "LA1"
-			(at 73.025 142.24 90)
+			(at 72.39 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7057,7 +7059,7 @@
 			)
 		)
 		(property "Value" "Lamp"
-			(at 73.025 144.78 90)
+			(at 72.39 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7067,7 +7069,7 @@
 			)
 		)
 		(property "Footprint" "Display:NHD-C0220BiZ"
-			(at 70.485 149.86 90)
+			(at 69.85 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7078,7 +7080,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 70.485 149.86 90)
+			(at 69.85 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7089,7 +7091,7 @@
 			)
 		)
 		(property "Description" "Lamp"
-			(at 73.025 149.86 0)
+			(at 72.39 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7859,7 +7861,7 @@
 				(justify left top)
 			)
 		)
-		(pin "{UI_Interlocks_INT_BUS}" input
+		(pin "{UI_Interlocks_INT_BUS}" output
 			(at 236.22 110.49 0)
 			(uuid "88ed775d-7427-46b2-9098-f822c03b9d04")
 			(effects
@@ -7888,8 +7890,8 @@
 		)
 	)
 	(sheet
-		(at 120.65 119.38)
-		(size 45.72 27.94)
+		(at 120.65 124.46)
+		(size 45.72 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -7904,7 +7906,7 @@
 		)
 		(uuid "1cd0203c-3b6e-49bb-898b-67d7e9c276a6")
 		(property "Sheetname" "Power_And_Interlocks"
-			(at 120.65 118.6684 0)
+			(at 120.65 123.7484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7925,7 +7927,7 @@
 				(justify left top)
 			)
 		)
-		(pin "{Interlocks_EXT_BUS}" input
+		(pin "{Interlocks_EXT_BUS}" output
 			(at 166.37 127 0)
 			(uuid "540cb934-6a94-4da1-b7b1-81c6b9f9d03e")
 			(effects
@@ -7935,7 +7937,7 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_Verification_INT_Enable" input
+		(pin "MCU_Verification_INT_Enable" output
 			(at 166.37 132.08 0)
 			(uuid "4a150cc5-cfd2-4046-b0a6-514fb5c20af4")
 			(effects
@@ -7945,7 +7947,7 @@
 				(justify right)
 			)
 		)
-		(pin "VFD_Run_Switched_EXT_+24VDC" input
+		(pin "VFD_Run_Switched_EXT_+24VDC" output
 			(at 166.37 144.78 0)
 			(uuid "b0d0cc8c-cd53-46f3-bc48-871c84c98b8a")
 			(effects
@@ -7955,7 +7957,7 @@
 				(justify right)
 			)
 		)
-		(pin "VFD_Run_EXT_+24VDC" input
+		(pin "VFD_Run_EXT_+24VDC" output
 			(at 166.37 142.24 0)
 			(uuid "2e872e42-e980-4df5-8be2-78774cf3acd8")
 			(effects
@@ -8011,7 +8013,7 @@
 				(justify left top)
 			)
 		)
-		(pin "{MODBUS_INT_BUS}" input
+		(pin "{MODBUS_INT_BUS}" output
 			(at 241.3 175.26 0)
 			(uuid "2c303cb2-1adb-4b8c-82b2-4cb82079d816")
 			(effects
@@ -8238,7 +8240,7 @@
 				(justify left top)
 			)
 		)
-		(pin "{VFD_SAS_INT_BUS}" input
+		(pin "{VFD_SAS_INT_BUS}" output
 			(at 237.49 144.78 0)
 			(uuid "87aa3560-32fe-4e51-bf00-a808ad1769be")
 			(effects
