@@ -5669,10 +5669,10 @@
 		)
 		(uuid "e697eef1-b9ef-469e-9bea-4935c84444bc")
 	)
-	(text_box "NUCLEO board notes\n\nPC13, PC14, PC15 3mA max, dont tie any solenoid outputs to them on dev board, dont use ph0 and 1\n\nWarning PC13 is tied to User button on dev board. dont click it on testing.\n\nSPI reserved for potential future purpose"
+	(text_box "NUCLEO board notes\n\nPC13, PC14, PC15 3mA max, dont tie any solenoid outputs to them on dev board, dont use ph0 and 1\n\nWarning PC13 is tied to User button on dev board. dont click it on testing.\n\nSPI reserved for potential future purpose\n\nNUCLEO testing Board is a stm32f446 ret6"
 		(exclude_from_sim no)
 		(at 198.12 182.88 0)
-		(size 25.4 34.6177)
+		(size 25.4 40.7516)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -6234,6 +6234,15 @@
 		(uuid "03b5e250-0bc4-4279-8e7b-f31bfc685647")
 	)
 	(bus_entry
+		(at 158.75 110.49)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c976d84-b991-44ea-b07f-b5a321cb6057")
+	)
+	(bus_entry
 		(at 158.75 151.13)
 		(size -2.54 2.54)
 		(stroke
@@ -6279,15 +6288,6 @@
 		(uuid "3ee12fd9-c63f-4abe-a774-4a20f7efaca7")
 	)
 	(bus_entry
-		(at 158.75 90.17)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45bcc378-f193-4471-af29-234a4a03e3d8")
-	)
-	(bus_entry
 		(at 120.65 148.59)
 		(size 2.54 2.54)
 		(stroke
@@ -6297,13 +6297,13 @@
 		(uuid "48b8fd7e-6d38-4ca0-9e0e-1047950d74f8")
 	)
 	(bus_entry
-		(at 158.75 110.49)
+		(at 158.75 107.95)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4db5eebe-1356-4c4d-af19-8e27d94865d3")
+		(uuid "4d25d7c4-892c-42ab-b9cc-438a93ddeed1")
 	)
 	(bus_entry
 		(at 120.65 116.84)
@@ -6351,15 +6351,6 @@
 		(uuid "695175ba-72ed-45dd-8096-07085e7556cd")
 	)
 	(bus_entry
-		(at 158.75 107.95)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e25ddaa-f4be-4ece-bedc-0c655fed4ce3")
-	)
-	(bus_entry
 		(at 120.65 114.3)
 		(size 2.54 2.54)
 		(stroke
@@ -6405,6 +6396,15 @@
 		(uuid "8ddd1294-4a0a-4f2b-afc6-f4ccfdb82c3f")
 	)
 	(bus_entry
+		(at 158.75 115.57)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e600bbc-fab0-43b3-b79f-d6b4df4fe58b")
+	)
+	(bus_entry
 		(at 120.65 72.39)
 		(size 2.54 -2.54)
 		(stroke
@@ -6441,6 +6441,24 @@
 		(uuid "961bfe95-0788-417c-9173-45eb179db0dc")
 	)
 	(bus_entry
+		(at 158.75 113.03)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "976f6b47-750f-402c-88a0-e68dad2bff82")
+	)
+	(bus_entry
+		(at 158.75 90.17)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "986fbd65-6408-447a-9441-dd9ebef30755")
+	)
+	(bus_entry
 		(at 158.75 123.19)
 		(size -2.54 2.54)
 		(stroke
@@ -6475,6 +6493,15 @@
 			(type default)
 		)
 		(uuid "a966a487-2bb7-48d0-b95b-c871de31b1eb")
+	)
+	(bus_entry
+		(at 158.75 92.71)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abdbc97b-aebe-409f-acff-0e1b4c740199")
 	)
 	(bus_entry
 		(at 120.65 87.63)
@@ -6531,15 +6558,6 @@
 		(uuid "d2a6864e-6caf-4f12-a34c-8c78f0fd8917")
 	)
 	(bus_entry
-		(at 158.75 92.71)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5225f7c-60b0-4794-8b9e-e6e7e891db76")
-	)
-	(bus_entry
 		(at 274.32 115.57)
 		(size 2.54 -2.54)
 		(stroke
@@ -6567,15 +6585,6 @@
 		(uuid "e9a27456-1657-4adc-b865-f416717bb5f3")
 	)
 	(bus_entry
-		(at 158.75 113.03)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f628552d-95e7-4483-9117-1bd64e4142b8")
-	)
-	(bus_entry
 		(at 120.65 77.47)
 		(size 2.54 -2.54)
 		(stroke
@@ -6584,14 +6593,15 @@
 		)
 		(uuid "f98d2f97-4f4d-4e2b-b047-fc993a4dc73b")
 	)
-	(bus_entry
-		(at 158.75 115.57)
-		(size -2.54 -2.54)
+	(wire
+		(pts
+			(xy 190.5 115.57) (xy 158.75 115.57)
+		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f9de2e07-4d3d-403a-9166-0512b09b02bd")
+		(uuid "013fb376-d4c3-4395-a892-7252ea78ff99")
 	)
 	(wire
 		(pts
@@ -6832,6 +6842,16 @@
 			(type default)
 		)
 		(uuid "186a95c3-f1c1-4a66-bf5f-220e25a92113")
+	)
+	(wire
+		(pts
+			(xy 190.5 92.71) (xy 158.75 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b77bfe8-1060-4c75-9548-01fcf0314bcd")
 	)
 	(wire
 		(pts
@@ -7103,16 +7123,6 @@
 		)
 		(uuid "3c61c96d-4ff9-4317-bf81-023c218b51a8")
 	)
-	(wire
-		(pts
-			(xy 190.5 113.03) (xy 158.75 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c631940-31e2-4fa8-82ef-766e8f767d18")
-	)
 	(bus
 		(pts
 			(xy 123.19 133.35) (xy 156.21 133.35)
@@ -7265,6 +7275,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 113.03) (xy 158.75 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d694298-b357-40a5-9a60-02ad6e922fdc")
+	)
+	(wire
+		(pts
 			(xy 76.2 104.14) (xy 72.39 104.14)
 		)
 		(stroke
@@ -7291,7 +7311,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4f2dc186-9ef6-497a-8bdd-4cfafadcff78")
+		(uuid "53562cc8-7377-42d1-b016-4108aeec3a70")
 	)
 	(wire
 		(pts
@@ -7332,16 +7352,6 @@
 			(type default)
 		)
 		(uuid "5be17e89-c81d-4676-a886-2161df96c719")
-	)
-	(wire
-		(pts
-			(xy 190.5 92.71) (xy 158.75 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c745373-d46a-498d-b58e-4358b76e01e1")
 	)
 	(wire
 		(pts
@@ -7422,16 +7432,6 @@
 			(type default)
 		)
 		(uuid "630f664e-d08c-4aa7-9088-d97228740a83")
-	)
-	(wire
-		(pts
-			(xy 190.5 110.49) (xy 158.75 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b699a41-8227-4ec3-8c03-b991337d34fd")
 	)
 	(wire
 		(pts
@@ -7632,16 +7632,6 @@
 			(type default)
 		)
 		(uuid "9556c264-450f-4adc-af19-7af1d5195fcc")
-	)
-	(wire
-		(pts
-			(xy 190.5 115.57) (xy 158.75 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95b10805-9c7d-4188-bf53-ff8499070786")
 	)
 	(wire
 		(pts
@@ -8255,6 +8245,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 107.95) (xy 158.75 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da92edac-3829-41b0-a464-a4a061cd9f82")
+	)
+	(wire
+		(pts
 			(xy 279.4 180.34) (xy 281.94 180.34)
 		)
 		(stroke
@@ -8342,16 +8342,6 @@
 			(type default)
 		)
 		(uuid "e69e75a8-19ae-4a72-bcae-e7030be3df86")
-	)
-	(wire
-		(pts
-			(xy 190.5 107.95) (xy 158.75 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e840edc9-4d32-403f-8e80-f19717d91234")
 	)
 	(bus
 		(pts
@@ -8492,6 +8482,16 @@
 			(type default)
 		)
 		(uuid "fbaeb1df-818c-4a4c-a106-69454ffbf041")
+	)
+	(wire
+		(pts
+			(xy 190.5 110.49) (xy 158.75 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe550160-68b2-42fb-b424-4a15a7a30423")
 	)
 	(wire
 		(pts
@@ -12424,6 +12424,26 @@
 			"kAKCAQAAQAoIBgAAACn+P3Eja2Bn2TQYAAAAAElFTkSuQmCC"
 		)
 	)
+	(label "Reset_Button_INT_Status"
+		(at 190.5 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "000e186f-bd48-4602-8eb8-6ae269f8479e")
+	)
+	(label "Manual_Switch_INT_Status"
+		(at 189.23 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "010a0180-85c8-4f52-9a11-52ae4f91a74d")
+	)
 	(label "MODBUS_RW"
 		(at 261.62 115.57 0)
 		(effects
@@ -12534,26 +12554,6 @@
 		)
 		(uuid "280f31e0-1477-4977-b27a-ba1d5a50d579")
 	)
-	(label "Blower_Switch_INT_Status"
-		(at 190.5 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "28b390f4-a851-402d-9cfc-1d13d4f493a8")
-	)
-	(label "Reset_Button_INT_Status"
-		(at 190.5 92.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2c43bd5a-00f0-4a73-b03f-b4135a43ad9b")
-	)
 	(label "SOL5_INT_Enable"
 		(at 189.23 146.05 180)
 		(effects
@@ -12594,16 +12594,6 @@
 		)
 		(uuid "3e074f31-74b6-4f30-a9e7-c9f1a2c347ed")
 	)
-	(label "Light_Lens_INT_Status"
-		(at 189.23 107.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3eb55005-c559-4443-be40-dd3451ca0fa9")
-	)
 	(label "SAS_INT_Enable"
 		(at 189.23 128.27 180)
 		(effects
@@ -12643,6 +12633,16 @@
 			(justify left bottom)
 		)
 		(uuid "48254b30-946e-4832-acca-554f79a53774")
+	)
+	(label "Door_Switch_INT_Status"
+		(at 189.23 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5325fe0c-6ad9-430e-aaee-49a514a6bffc")
 	)
 	(label "I2C1_SDA"
 		(at 180.34 105.41 0)
@@ -12774,16 +12774,6 @@
 		)
 		(uuid "a5d61c9c-e363-4b47-a956-28dad5f9b90e")
 	)
-	(label "Manual_Switch_INT_Status"
-		(at 189.23 113.03 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a9067000-81f0-47f7-9143-1f35e91dcef4")
-	)
 	(label "SOL5_INT_Enable"
 		(at 109.22 148.59 180)
 		(effects
@@ -12804,6 +12794,16 @@
 		)
 		(uuid "b022b137-b525-473e-8447-f6880fe33b24")
 	)
+	(label "Auto_Switch_INT_Status"
+		(at 189.23 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b134b253-f829-4c32-ab20-9293997eda7b")
+	)
 	(label "Blower_Switch_INT_Status"
 		(at 91.44 72.39 0)
 		(effects
@@ -12814,16 +12814,6 @@
 		)
 		(uuid "b1ea7fbf-f53b-48e7-b201-ec1c333cb72a")
 	)
-	(label "Auto_Switch_INT_Status"
-		(at 189.23 115.57 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b3041413-2d16-44ad-b006-ab4ba5cad008")
-	)
 	(label "Any_SOL_INT_Status"
 		(at 92.71 106.68 0)
 		(effects
@@ -12833,16 +12823,6 @@
 			(justify left bottom)
 		)
 		(uuid "b6e170d5-22ba-40a7-b59b-e6053faa1331")
-	)
-	(label "Door_Switch_INT_Status"
-		(at 189.23 110.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b7dc5728-b9df-4be9-9667-26e26ac36b1a")
 	)
 	(label "{UI_Interlocks_INT_BUS}"
 		(at 153.67 67.31 180)
@@ -12873,6 +12853,16 @@
 			(justify left bottom)
 		)
 		(uuid "ba85cca7-f4a7-434f-96fe-ebfebf6b24cb")
+	)
+	(label "Blower_Switch_INT_Status"
+		(at 190.5 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c3e37bfd-179b-4202-b908-86df91fb9a4b")
 	)
 	(label "SOL6_INT_Enable"
 		(at 109.22 151.13 180)
@@ -13013,6 +13003,16 @@
 			(justify left bottom)
 		)
 		(uuid "f0d21ccc-1df7-4de3-bb67-85c93a9269ec")
+	)
+	(label "Light_Lens_INT_Status"
+		(at 189.23 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f19ac592-5ecf-4b9d-a481-71ec373cc14f")
 	)
 	(label "Auto_Switch_INT_Status"
 		(at 91.44 77.47 0)
